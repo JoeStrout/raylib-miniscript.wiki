@@ -1,4 +1,3 @@
-# RawData
 
 The `RawData` class represents a blob of binary data.
 

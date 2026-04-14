@@ -1,8 +1,9 @@
-# http
 
 The `http` module provides simple, blocking access to making HTTP requests.  It's useful for interacting with REST services, etc.
 
 `http` is a raylib-miniscript extension, not part of standard Raylib.
+
+## Methods in the `http` module
 
 |Name | Parameters | Purpose |
 |-----|------------|---------|
