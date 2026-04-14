@@ -6,5 +6,5 @@ The `http` module provides simple, blocking access to making HTTP requests.  It'
 
 |Name | Parameters | Purpose |
 |-----|------------|---------|
-|[/http/post](post) |**url**="", **data**, **headers** |Send an HTTP POST request; returns the response body as a string |
+|[post](http.post) |**url**="", **data**, **headers** |Send an HTTP POST request; returns the response body as a string |
 

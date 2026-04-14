@@ -4,4 +4,4 @@ The intent here is to have a page for every API provided by raylib-miniscript.  
 
 We'll auto-generate those pages initially from the source code, but then we can all contribute additional notes, examples, etc. on a per-function basis.
 
-Here are some example links: [/RawData/Overview](RawData), [http/Overview.md](http).
+Here are some example links: [RawData](RawData), [http](http).
