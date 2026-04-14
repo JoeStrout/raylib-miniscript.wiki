@@ -3,6 +3,7 @@ The `RawData` class represents a blob of binary data.
 
 `RawData` is a raylib-miniscript extension, not part of standard Raylib.
 
+## Methods in the `RawData` class
 
 |Name | Parameters | Purpose |
 |-----|------------|---------|
