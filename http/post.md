@@ -1,0 +1,18 @@
+# http.post
+
+Send an HTTP POST request.
+
+|Parameter | Default Value | Note |
+|-----|------------|---------|
+|url | "" | |
+|data | null | POST data, as string or map |
+|headers | null | optional request headers |
+
+|Condition |Return Value|
+|------|------|
+|success |result body as a string|
+|failure |error value based on `http.error`|
+
+## Notes
+
+See [/RawData/Overview.md](RawData) for something else (because I'm just testing the wiki).
