@@ -1,9 +1,4 @@
-
-The `RawData` class represents a blob of binary data.
-
-`RawData` is a raylib-miniscript extension, not part of standard Raylib.
-
-## Methods in the `RawData` class
+## RawData
 
 |Name | Parameters | Purpose |
 |-----|------------|---------|
@@ -27,3 +22,4 @@ The `RawData` class represents a blob of binary data.
 |[setDouble](RawData.setDouble) |**offset**=0, **value**=0 |set 64-bit double at the given byte offset |
 |[utf8](RawData.utf8) |**offset**=0, **bytes**=-1 |get UTF-8 string from the given byte offset (bytes=-1 reads to end) |
 |[setUtf8](RawData.setUtf8) |**offset**=0, **value**="" |write a UTF-8 string at the given byte offset; returns bytes written |
+
