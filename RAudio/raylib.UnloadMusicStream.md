@@ -1,0 +1,14 @@
+Unload music stream
+
+## Parameters
+
+|Parameter | Default Value | Note |
+|-----|------------|---------|
+|music |  | |
+
+## Return value
+
+None.
+
+## Notes
+

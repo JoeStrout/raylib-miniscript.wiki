@@ -1,0 +1,19 @@
+Load Font from TTF or BDF font file with generation parameters NOTE: You can pass an array with desired characters, those characters should be available in the font if array is NULL, default char set is selected 32..126
+
+## Parameters
+
+|Parameter | Default Value | Note |
+|-----|------------|---------|
+|fileName |  | |
+|fontSize | 20 | |
+|codepoints | null | |
+|codepointCount | 0 | |
+
+## Return value
+
+|Condition |Return Value|
+|------|------|
+|(always) |map|
+
+## Notes
+
