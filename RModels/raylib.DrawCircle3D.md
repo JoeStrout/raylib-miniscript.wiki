@@ -20,5 +20,5 @@ None.
 
 ```miniscript
 // Inside BeginMode3D / EndMode3D:
-raylib.DrawCircle3D([0,0,0], 1.5, [0,1,0], 0, raylib.RED)
+raylib.DrawCircle3D [0,0,0], 1.5, [0,1,0], 0, raylib.RED
 ```

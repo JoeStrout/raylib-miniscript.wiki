@@ -21,5 +21,5 @@ None.
 
 ```miniscript
 // Inside BeginMode3D / EndMode3D:
-raylib.DrawCapsule([0,0,0], [0,2,0], 0.5, 16, 8, raylib.BLUE)
+raylib.DrawCapsule [0,0,0], [0,2,0], 0.5, 16, 8, raylib.BLUE
 ```

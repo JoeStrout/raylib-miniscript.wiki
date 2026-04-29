@@ -21,5 +21,5 @@ None.
 
 ```miniscript
 // Draw the outline of a pie-slice from 0 to 270 degrees
-raylib.DrawCircleSectorLines([300, 250], 80, 0, 270, 36, raylib.GRAY)
+raylib.DrawCircleSectorLines [300, 250], 80, 0, 270, 36, raylib.GRAY
 ```

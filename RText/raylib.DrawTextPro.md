@@ -24,5 +24,5 @@ None.
 ```miniscript
 // Draw rotated text centered at (200, 150)
 font = raylib.GetFontDefault
-raylib.DrawTextPro(font, "Rotated!", [200, 150], [40, 10], 45, 24, 2, raylib.RED)
+raylib.DrawTextPro font, "Rotated!", [200, 150], [40, 10], 45, 24, 2, raylib.RED
 ```

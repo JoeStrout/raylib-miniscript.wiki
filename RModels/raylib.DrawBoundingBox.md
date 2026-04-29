@@ -18,5 +18,5 @@ None.
 ```miniscript
 // Inside BeginMode3D / EndMode3D:
 box = {min:[-1,-1,-1], max:[1,1,1]}
-raylib.DrawBoundingBox(box, raylib.GREEN)
+raylib.DrawBoundingBox box, raylib.GREEN
 ```

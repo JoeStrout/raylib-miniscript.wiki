@@ -23,6 +23,6 @@ data = file.open("explosion.gif").read
 result = raylib.LoadImageAnimFromMemory(".gif", data)
 print "Frames: " + result.frames
 if raylib.IsImageValid(result.image) then
-    raylib.UnloadImage(result.image)
+    raylib.UnloadImage result.image
 end if
 ```

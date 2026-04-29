@@ -26,5 +26,5 @@ img = raylib.LoadImageRaw("pixels.raw", 64, 64, raylib.PIXELFORMAT_UNCOMPRESSED_
 if raylib.IsImageValid(img) then
     tex = raylib.LoadTextureFromImage(img)
 end if
-raylib.UnloadImage(img)
+raylib.UnloadImage img
 ```

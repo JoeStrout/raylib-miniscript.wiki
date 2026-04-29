@@ -18,5 +18,5 @@ None.
 ## Example
 
 ```miniscript
-raylib.DrawLineBezier([50, 300], [750, 300], 3, raylib.YELLOW)
+raylib.DrawLineBezier [50, 300], [750, 300], 3, raylib.YELLOW
 ```

@@ -21,5 +21,5 @@ Encode text codepoint into UTF-8 text REQUIRES: memcpy() WARNING: Allocated memo
 codepoints = [72, 101, 108, 108, 111]  // "Hello"
 s = raylib.LoadUTF8(codepoints)
 print s  // "Hello"
-raylib.UnloadUTF8(s)
+raylib.UnloadUTF8 s
 ```

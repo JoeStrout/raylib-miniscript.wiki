@@ -18,5 +18,5 @@ None.
 img = raylib.LoadImage("sprite.png")
 tex = raylib.LoadTextureFromImage(img)
 // Free CPU-side image data once uploaded to GPU
-raylib.UnloadImage(img)
+raylib.UnloadImage img
 ```

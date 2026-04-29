@@ -16,8 +16,8 @@ None.
 
 ```miniscript
 raylib.BeginDrawing
-raylib.ClearBackground(raylib.BLACK)
-raylib.BeginBlendMode(raylib.BLEND_ADDITIVE)
+raylib.ClearBackground raylib.BLACK
+raylib.BeginBlendMode raylib.BLEND_ADDITIVE
 // draw additive sprites here
 raylib.EndBlendMode
 raylib.EndDrawing

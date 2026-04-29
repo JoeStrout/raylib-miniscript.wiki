@@ -21,5 +21,5 @@ img = raylib.LoadImage("background.png")
 if raylib.IsImageValid(img) then
     tex = raylib.LoadTextureFromImage(img)
 end if
-raylib.UnloadImage(img)
+raylib.UnloadImage img
 ```

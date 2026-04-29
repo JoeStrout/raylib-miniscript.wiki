@@ -18,6 +18,6 @@ None.
 img = raylib.LoadImage("sprite.png")
 colors = raylib.LoadImageColors(img)
 print "Pixel count: " + colors.len
-raylib.UnloadImageColors(colors)
-raylib.UnloadImage(img)
+raylib.UnloadImageColors colors
+raylib.UnloadImage img
 ```

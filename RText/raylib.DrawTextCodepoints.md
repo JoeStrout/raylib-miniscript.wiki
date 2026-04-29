@@ -23,5 +23,5 @@ None.
 // Draw a sequence of codepoints spelling "Hi!"
 font = raylib.GetFontDefault
 codepoints = [72, 105, 33]  // 'H', 'i', '!'
-raylib.DrawTextCodepoints(font, codepoints, [100, 200], 32, 2, raylib.GREEN)
+raylib.DrawTextCodepoints font, codepoints, [100, 200], 32, 2, raylib.GREEN
 ```

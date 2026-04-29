@@ -22,7 +22,7 @@ img = raylib.LoadImage("skybox_panorama.png")
 cubemap = raylib.LoadTextureCubemap(img, raylib.CUBEMAP_LAYOUT_AUTO_DETECT)
 if raylib.IsTextureValid(cubemap) then
     print "Cubemap loaded"
-    raylib.UnloadTexture(cubemap)
+    raylib.UnloadTexture cubemap
 end if
-raylib.UnloadImage(img)
+raylib.UnloadImage img
 ```

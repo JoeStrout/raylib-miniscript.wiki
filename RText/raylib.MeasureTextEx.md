@@ -25,6 +25,6 @@ font = raylib.LoadFont("resources/myfont.ttf")
 if raylib.IsFontValid(font) then
     size = raylib.MeasureTextEx(font, "Hello!", 24, 1)
     print "Width: " + size[0] + "  Height: " + size[1]
-    raylib.UnloadFont(font)
+    raylib.UnloadFont font
 end if
 ```

@@ -20,6 +20,6 @@ Check if an image is ready
 img = raylib.LoadImage("sprite.png")
 if raylib.IsImageValid(img) then
     print "Image loaded successfully"
-    raylib.UnloadImage(img)
+    raylib.UnloadImage img
 end if
 ```

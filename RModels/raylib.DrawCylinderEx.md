@@ -21,5 +21,5 @@ None.
 
 ```miniscript
 // Inside BeginMode3D / EndMode3D:
-raylib.DrawCylinderEx([0,0,0], [0,3,0], 0.5, 0.5, 16, raylib.BLUE)
+raylib.DrawCylinderEx [0,0,0], [0,3,0], 0.5, 0.5, 16, raylib.BLUE
 ```

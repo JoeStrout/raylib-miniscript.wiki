@@ -20,5 +20,5 @@ None.
 
 ```miniscript
 // Draw a glowing yellow-to-transparent circle
-raylib.DrawCircleGradient(400, 300, 80, raylib.YELLOW, raylib.BLACK)
+raylib.DrawCircleGradient 400, 300, 80, raylib.YELLOW, raylib.BLACK
 ```

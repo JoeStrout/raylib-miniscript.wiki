@@ -21,7 +21,7 @@ tex = raylib.LoadTexture("sprite.png")
 img = raylib.LoadImageFromTexture(tex)
 if raylib.IsImageValid(img) then
     print "Read back image: " + img.width + "x" + img.height
-    raylib.UnloadImage(img)
+    raylib.UnloadImage img
 end if
-raylib.UnloadTexture(tex)
+raylib.UnloadTexture tex
 ```

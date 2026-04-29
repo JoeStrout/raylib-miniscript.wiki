@@ -18,5 +18,5 @@ None.
 ## Example
 
 ```miniscript
-raylib.DrawEllipseV([400, 300], 120, 60, raylib.YELLOW)
+raylib.DrawEllipseV [400, 300], 120, 60, raylib.YELLOW
 ```

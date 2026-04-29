@@ -20,6 +20,6 @@ Check if a render texture is valid (loaded in GPU)
 rt = raylib.LoadRenderTexture(800, 600)
 if raylib.IsRenderTextureValid(rt) then
     print "Render texture ready"
-    raylib.UnloadRenderTexture(rt)
+    raylib.UnloadRenderTexture rt
 end if
 ```

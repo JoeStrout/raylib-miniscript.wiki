@@ -18,6 +18,6 @@ None.
 img = raylib.LoadImage("sprite.png")
 palette = raylib.LoadImagePalette(img, 256)
 print "Colors in palette: " + palette.len
-raylib.UnloadImagePalette(palette)
-raylib.UnloadImage(img)
+raylib.UnloadImagePalette palette
+raylib.UnloadImage img
 ```

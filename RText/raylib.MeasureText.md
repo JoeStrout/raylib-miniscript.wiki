@@ -22,5 +22,5 @@ Measure string width for default font
 screenW = 800
 msg = "Game Over"
 w = raylib.MeasureText(msg, 40)
-raylib.DrawText(msg, (screenW - w) / 2, 300, 40, raylib.RED)
+raylib.DrawText(msg,  screenW - w) / 2, 300, 40, raylib.RED
 ```

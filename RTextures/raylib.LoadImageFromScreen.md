@@ -19,6 +19,6 @@ None.
 screenshot = raylib.LoadImageFromScreen
 if raylib.IsImageValid(screenshot) then
     print "Screenshot captured: " + screenshot.width + "x" + screenshot.height
-    raylib.UnloadImage(screenshot)
+    raylib.UnloadImage screenshot
 end if
 ```

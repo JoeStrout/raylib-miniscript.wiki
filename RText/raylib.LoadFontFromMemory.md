@@ -25,7 +25,7 @@ Load font from memory buffer, fileType refers to extension: i.e. ".ttf"
 fileData = file.loadRaw("resources/myfont.ttf")
 font = raylib.LoadFontFromMemory(".ttf", fileData, 32, null, 0)
 if raylib.IsFontValid(font) then
-    raylib.DrawTextEx(font, "From memory!", [10, 10], 32, 1, raylib.WHITE)
-    raylib.UnloadFont(font)
+    raylib.DrawTextEx font, "From memory!", [10, 10], 32, 1, raylib.WHITE
+    raylib.UnloadFont font
 end if
 ```

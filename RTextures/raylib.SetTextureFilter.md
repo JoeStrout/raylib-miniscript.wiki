@@ -17,7 +17,7 @@ None.
 
 ```miniscript
 tex = raylib.LoadTexture("sprite.png")
-raylib.SetTextureFilter(tex, raylib.TEXTURE_FILTER_LINEAR)
-raylib.DrawTexture(tex, 0, 0, raylib.WHITE)
-raylib.UnloadTexture(tex)
+raylib.SetTextureFilter tex, raylib.TEXTURE_FILTER_LINEAR
+raylib.DrawTexture tex, 0, 0, raylib.WHITE
+raylib.UnloadTexture tex
 ```

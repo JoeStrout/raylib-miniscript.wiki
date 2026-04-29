@@ -19,5 +19,5 @@ None.
 ## Example
 
 ```miniscript
-raylib.DrawLine(50, 50, 350, 250, raylib.WHITE)
+raylib.DrawLine 50, 50, 350, 250, raylib.WHITE
 ```

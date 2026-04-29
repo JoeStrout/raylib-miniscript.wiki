@@ -17,8 +17,8 @@ None.
 ```miniscript
 device = raylib.LoadVrStereoConfig(raylib.GetVrDeviceInfo(raylib.HMD_OCULUS_RIFT_CV1))
 raylib.BeginDrawing
-raylib.ClearBackground(raylib.BLACK)
-raylib.BeginVrStereoMode(device)
+raylib.ClearBackground raylib.BLACK
+raylib.BeginVrStereoMode device
 // draw VR scene here
 raylib.EndVrStereoMode
 raylib.EndDrawing

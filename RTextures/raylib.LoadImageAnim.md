@@ -21,6 +21,6 @@ Load animated image data  - Image.data buffer includes all frames: [image#0][ima
 result = raylib.LoadImageAnim("explosion.gif")
 print "Frames: " + result.frames
 if raylib.IsImageValid(result.image) then
-    raylib.UnloadImage(result.image)
+    raylib.UnloadImage result.image
 end if
 ```

@@ -21,7 +21,7 @@ Check if a font is valid (font data loaded) WARNING: GPU texture not checked
 font = raylib.LoadFont("resources/myfont.ttf")
 if raylib.IsFontValid(font) then
     print "Font loaded OK"
-    raylib.UnloadFont(font)
+    raylib.UnloadFont font
 else
     print "Font failed to load"
 end if

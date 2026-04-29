@@ -21,6 +21,6 @@ Load Font from file into GPU memory (VRAM)
 font = raylib.LoadFont("resources/myfont.ttf")
 if raylib.IsFontValid(font) then
     print "Loaded OK, base size: " + font.baseSize
-    raylib.UnloadFont(font)
+    raylib.UnloadFont font
 end if
 ```

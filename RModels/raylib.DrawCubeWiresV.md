@@ -18,5 +18,5 @@ None.
 
 ```miniscript
 // Inside BeginMode3D / EndMode3D:
-raylib.DrawCubeWiresV([0,1,0], [2,2,2], raylib.GRAY)
+raylib.DrawCubeWiresV [0,1,0], [2,2,2], raylib.GRAY
 ```

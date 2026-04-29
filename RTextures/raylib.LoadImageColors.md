@@ -20,6 +20,6 @@ Load color data from image as a Color array (RGBA - 32bit) NOTE: Memory allocate
 img = raylib.LoadImage("sprite.png")
 colors = raylib.LoadImageColors(img)
 print "First pixel: " + colors[0]
-raylib.UnloadImageColors(colors)
-raylib.UnloadImage(img)
+raylib.UnloadImageColors colors
+raylib.UnloadImage img
 ```

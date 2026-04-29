@@ -14,7 +14,7 @@ None.
 
 ```miniscript
 raylib.BeginDrawing
-raylib.ClearBackground(raylib.BLACK)
+raylib.ClearBackground raylib.BLACK
 // draw things here
 raylib.EndDrawing
 ```

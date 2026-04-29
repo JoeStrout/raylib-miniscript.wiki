@@ -20,5 +20,5 @@ None.
 
 ```miniscript
 // Draw a simple string using the default font
-raylib.DrawText("Hello, World!", 100, 200, 24, raylib.WHITE)
+raylib.DrawText "Hello, World!", 100, 200, 24, raylib.WHITE
 ```

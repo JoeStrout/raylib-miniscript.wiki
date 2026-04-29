@@ -25,6 +25,6 @@ MakeFont
 // (glyphs, recs, and tex are typically obtained from LoadFontData + GenImageFontAtlas)
 font = raylib.MakeFont(32, glyphs, recs, tex, 4)
 if raylib.IsFontValid(font) then
-    raylib.DrawTextEx(font, "Custom font", [10, 10], 32, 1, raylib.WHITE)
+    raylib.DrawTextEx font, "Custom font", [10, 10], 32, 1, raylib.WHITE
 end if
 ```

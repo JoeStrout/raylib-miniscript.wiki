@@ -25,5 +25,5 @@ Load font data for further use NOTE: Requires TTF font memory data and can gener
 fileData = file.loadRaw("resources/myfont.ttf")
 glyphs = raylib.LoadFontData(fileData, 32, null, 0, 0)
 print "Loaded " + glyphs.len + " glyphs"
-raylib.UnloadFontData(glyphs)
+raylib.UnloadFontData glyphs
 ```

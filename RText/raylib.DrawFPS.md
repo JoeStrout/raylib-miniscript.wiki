@@ -17,5 +17,5 @@ None.
 
 ```miniscript
 // Draw frame rate counter in the top-left corner
-raylib.DrawFPS(10, 10)
+raylib.DrawFPS 10, 10
 ```

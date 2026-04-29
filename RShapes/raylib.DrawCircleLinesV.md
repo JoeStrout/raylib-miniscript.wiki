@@ -17,5 +17,5 @@ None.
 ## Example
 
 ```miniscript
-raylib.DrawCircleLinesV([400, 300], 50, raylib.BLUE)
+raylib.DrawCircleLinesV [400, 300], 50, raylib.BLUE
 ```
