@@ -20,7 +20,7 @@ None.
 ## Example
 
 ```miniscript
-// GL constants: SRC_ALPHA=0x0302, ONE_MINUS_SRC_ALPHA=0x0303, ONE=1, FUNC_ADD=0x8006
+// GL constants: SRC_ALPHA=770, ONE_MINUS_SRC_ALPHA=771, ONE=1, FUNC_ADD=32774
 raylib.BeginBlendMode raylib.BLEND_CUSTOM_SEPARATE
-raylib.rlSetBlendFactorsSeparate 0x0302, 0x0303, 1, 0x0303, 0x8006, 0x8006
+raylib.rlSetBlendFactorsSeparate 770, 771, 1, 771, 32774, 32774
 ```

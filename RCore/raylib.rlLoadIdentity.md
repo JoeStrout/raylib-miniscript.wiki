@@ -13,6 +13,6 @@ None.
 ## Example
 
 ```miniscript
-raylib.rlMatrixMode 0x1700  // RL_MODELVIEW
+raylib.rlMatrixMode 5888  // RL_MODELVIEW (0x1700)
 raylib.rlLoadIdentity
 ```
