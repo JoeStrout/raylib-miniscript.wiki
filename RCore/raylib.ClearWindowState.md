@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Remove the resizable flag after it was set
+raylib.ClearWindowState raylib.FLAG_WINDOW_RESIZABLE
+```

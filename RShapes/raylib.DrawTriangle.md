@@ -15,3 +15,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a filled triangle (vertices in counter-clockwise order)
+raylib.DrawTriangle [200, 50], [100, 200], [300, 200], raylib.RED
+```

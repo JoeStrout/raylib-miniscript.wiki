@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+w = raylib.GetScreenWidth
+print "Screen width: " + w
+```

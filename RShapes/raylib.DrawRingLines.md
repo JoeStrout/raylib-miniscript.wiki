@@ -18,3 +18,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw the outline of a ring centered at (200, 200)
+raylib.DrawRingLines [200, 200], 40, 70, 0, 360, 36, raylib.WHITE
+```

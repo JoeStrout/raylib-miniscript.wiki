@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("photo.png")
+// Boost contrast by 30
+raylib.ImageColorContrast img, 30
+raylib.ExportImage img, "photo_contrast.png"
+raylib.UnloadImage img
+```

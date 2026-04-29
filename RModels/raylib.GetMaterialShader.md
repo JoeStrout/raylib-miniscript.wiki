@@ -14,3 +14,11 @@ GetMaterialShader
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.LoadMaterialDefault
+shader = raylib.GetMaterialShader(mat)
+print "Shader id: " + shader.id
+raylib.UnloadMaterial mat
+```

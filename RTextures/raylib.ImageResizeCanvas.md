@@ -17,3 +17,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("sprite.png")
+// Add a 16px border of black around the image
+raylib.ImageResizeCanvas img, img.width + 32, img.height + 32, 16, 16, raylib.BLACK
+raylib.ExportImage img, "sprite_bordered.png"
+raylib.UnloadImage img
+```

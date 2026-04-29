@@ -13,3 +13,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Set a custom texture for shapes rendering
+tex = raylib.LoadTexture("atlas.png")
+source = {x:0, y:0, width:1, height:1}
+raylib.SetShapesTexture tex, source
+```

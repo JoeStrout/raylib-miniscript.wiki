@@ -15,3 +15,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+shader = raylib.LoadShader(null, "shaders/wave.glsl")
+loc = raylib.GetShaderLocation(shader, "time")
+raylib.SetShaderValue shader, loc, raylib.GetTime, raylib.SHADER_UNIFORM_FLOAT
+```

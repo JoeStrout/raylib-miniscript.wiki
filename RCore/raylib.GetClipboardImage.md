@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GetClipboardImage
+if img != null then
+    print "Clipboard image size: " + img.width + "x" + img.height
+end if
+```

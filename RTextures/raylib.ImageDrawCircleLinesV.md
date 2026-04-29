@@ -15,3 +15,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(128, 128, raylib.BLACK)
+raylib.ImageDrawCircleLinesV img, [64, 64], 32, raylib.WHITE
+raylib.ExportImage img, "circle_outline_v.png"
+raylib.UnloadImage img
+```

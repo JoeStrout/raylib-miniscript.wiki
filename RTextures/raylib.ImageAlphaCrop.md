@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("sprite.png")
+// Crop away all transparent border pixels (threshold 10%)
+raylib.ImageAlphaCrop img, 0.1
+raylib.ExportImage img, "sprite_cropped.png"
+raylib.UnloadImage img
+```

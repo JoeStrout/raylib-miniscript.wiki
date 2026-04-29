@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+dt = raylib.GetFrameTime
+playerX = playerX + speed * dt
+```

@@ -14,3 +14,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+shader = raylib.LoadShader(null, "shaders/transform.glsl")
+loc = raylib.GetShaderLocation(shader, "mvp")
+mat = raylib.rlGetMatrixModelview
+raylib.SetShaderValueMatrix shader, loc, mat
+```

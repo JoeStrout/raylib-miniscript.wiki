@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+delta = raylib.GetMouseDelta
+cameraYaw = cameraYaw + delta[0] * sensitivity
+cameraPitch = cameraPitch + delta[1] * sensitivity
+```

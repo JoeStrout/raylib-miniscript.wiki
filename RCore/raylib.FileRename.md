@@ -15,3 +15,8 @@ Rename file (if exists) NOTE: Only rename file name required, not full path
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.FileRename "oldname.txt", "newname.txt"
+```

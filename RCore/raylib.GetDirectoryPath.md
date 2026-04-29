@@ -14,3 +14,9 @@ GetDirectoryPath
 
 ## Notes
 
+## Example
+
+```miniscript
+dir = raylib.GetDirectoryPath("assets/sprites/hero.png")
+print "Directory: " + dir   // prints "assets/sprites"
+```

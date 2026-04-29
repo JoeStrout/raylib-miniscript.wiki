@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+codepoints = raylib.LoadCodepoints("hello")
+text = raylib.LoadUTF8(codepoints)
+print text   // "hello"
+raylib.UnloadUTF8 text
+```

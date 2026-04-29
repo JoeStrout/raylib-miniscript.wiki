@@ -14,3 +14,9 @@ Get selected monitor physical height in millimetres
 
 ## Notes
 
+## Example
+
+```miniscript
+ph = raylib.GetMonitorPhysicalHeight(0)
+print "Physical height: " + ph + " mm"
+```

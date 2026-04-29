@@ -16,3 +16,10 @@ Get a Color from HSV values Implementation reference: https://en.wikipedia.org/w
 
 ## Notes
 
+## Example
+
+```miniscript
+// Get a red color from HSV values (hue=0, full saturation and value)
+c = raylib.ColorFromHSV(0, 1, 1)
+print c  // same as raylib.RED
+```

@@ -13,3 +13,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.SetConfigFlags raylib.FLAG_WINDOW_RESIZABLE
+raylib.InitWindow 800, 600, "My Game"
+raylib.SetWindowMaxSize 1920, 1080
+```

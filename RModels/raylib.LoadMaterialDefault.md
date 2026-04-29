@@ -12,3 +12,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.LoadMaterialDefault
+if raylib.IsMaterialValid(mat) then
+    print "Default material loaded"
+end if
+raylib.UnloadMaterial mat
+```

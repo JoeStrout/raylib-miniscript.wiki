@@ -14,3 +14,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(64, 64, raylib.BLACK)
+raylib.ImageDrawPixelV img, [10, 10], raylib.RED
+raylib.ExportImage img, "dot_v.png"
+raylib.UnloadImage img
+```

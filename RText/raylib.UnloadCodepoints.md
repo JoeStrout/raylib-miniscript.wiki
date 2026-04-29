@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+codepoints = raylib.LoadCodepoints("hello")
+raylib.UnloadCodepoints codepoints
+```

@@ -14,3 +14,9 @@ Get Camel case notation version of provided string WARNING: Limited functionalit
 
 ## Notes
 
+## Example
+
+```miniscript
+result = raylib.TextToCamel("HelloWorld")
+print result   // "helloWorld"
+```

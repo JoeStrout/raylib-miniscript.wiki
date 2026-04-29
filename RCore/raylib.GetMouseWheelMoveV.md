@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+wheelV = raylib.GetMouseWheelMoveV
+scrollX = scrollX + wheelV[0]
+scrollY = scrollY + wheelV[1]
+```

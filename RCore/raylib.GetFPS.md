@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+fps = raylib.GetFPS
+raylib.DrawText "FPS: " + fps, 10, 10, 20, raylib.WHITE
+```

@@ -10,3 +10,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.MinimizeWindow
+// ... later, restore it
+raylib.RestoreWindow
+```

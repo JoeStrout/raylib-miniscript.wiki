@@ -14,3 +14,9 @@ GetGamepadName
 
 ## Notes
 
+## Example
+
+```miniscript
+name = raylib.GetGamepadName(0)
+print "Gamepad 0: " + name
+```

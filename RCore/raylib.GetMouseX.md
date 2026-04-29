@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+x = raylib.GetMouseX
+print "Mouse X: " + x
+```

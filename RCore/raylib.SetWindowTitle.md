@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+score = 42
+raylib.SetWindowTitle "My Game - Score: " + score
+```

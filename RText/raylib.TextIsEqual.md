@@ -15,3 +15,8 @@ Check if two text string are equal REQUIRES: strcmp()
 
 ## Notes
 
+## Example
+
+```miniscript
+if raylib.TextIsEqual("hello", "hello") then print "equal" else print "not equal"
+```

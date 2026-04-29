@@ -15,3 +15,10 @@ Get shader attribute location
 
 ## Notes
 
+## Example
+
+```miniscript
+shader = raylib.LoadShader("glsl/custom.vs", "glsl/custom.fs")
+loc = raylib.GetShaderLocationAttrib(shader, "vertexColor")
+print "Attribute 'vertexColor' at location: " + loc
+```

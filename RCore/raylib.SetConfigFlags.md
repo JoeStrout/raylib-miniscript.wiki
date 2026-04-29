@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Must be called before InitWindow
+raylib.SetConfigFlags raylib.FLAG_WINDOW_RESIZABLE
+raylib.InitWindow 800, 600, "Resizable Window"
+```

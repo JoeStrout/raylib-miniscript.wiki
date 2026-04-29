@@ -13,3 +13,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a triangle strip from a list of points
+pts = [[50, 200], [100, 50], [200, 200], [300, 50], [350, 200]]
+raylib.DrawTriangleStrip pts, raylib.YELLOW
+```

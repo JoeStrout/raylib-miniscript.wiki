@@ -10,3 +10,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Switch to continuous polling (default behaviour for games)
+raylib.DisableEventWaiting
+```

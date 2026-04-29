@@ -17,3 +17,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(128, 128, raylib.BLACK)
+// Draw a diagonal line from top-left to bottom-right
+raylib.ImageDrawLine img, 0, 0, 127, 127, raylib.WHITE
+raylib.ExportImage img, "line.png"
+raylib.UnloadImage img
+```

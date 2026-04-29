@@ -14,3 +14,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("sprite.png")
+// Make pixels with alpha < 10% fully transparent
+raylib.ImageAlphaClear img, raylib.BLANK, 0.1
+raylib.ExportImage img, "sprite_clean.png"
+raylib.UnloadImage img
+```

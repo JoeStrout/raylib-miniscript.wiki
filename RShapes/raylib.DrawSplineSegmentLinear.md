@@ -15,3 +15,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a single straight spline segment between two points
+raylib.DrawSplineSegmentLinear [50, 100], [300, 250], 2, raylib.WHITE
+```

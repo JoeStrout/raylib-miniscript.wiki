@@ -15,3 +15,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(128, 128, raylib.BLACK)
+raylib.ImageDrawLineV img, [0, 0], [127, 127], raylib.WHITE
+raylib.ExportImage img, "line_v.png"
+raylib.UnloadImage img
+```

@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Make the window semi-transparent
+raylib.SetWindowOpacity 0.8
+```

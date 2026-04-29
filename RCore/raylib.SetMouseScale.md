@@ -13,3 +13,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Scale mouse coordinates to match a render texture half the window size
+raylib.SetMouseScale 2.0, 2.0
+```

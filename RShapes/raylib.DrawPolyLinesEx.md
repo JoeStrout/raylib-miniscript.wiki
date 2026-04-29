@@ -17,3 +17,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a thick outlined octagon centered at (200, 200)
+raylib.DrawPolyLinesEx [200, 200], 8, 60, 0, 3, raylib.RED
+```

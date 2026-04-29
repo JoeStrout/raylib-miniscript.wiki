@@ -14,3 +14,8 @@ Remove file (if exists)
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.FileRemove "temp/scratch.txt"
+```

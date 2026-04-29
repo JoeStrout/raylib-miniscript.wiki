@@ -15,3 +15,11 @@ ExportImageToMemory
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(32, 32, raylib.BLUE)
+data = raylib.ExportImageToMemory(img, ".png")
+print "PNG bytes: " + data.len
+raylib.UnloadImage img
+```

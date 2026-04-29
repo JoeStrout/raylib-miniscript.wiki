@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+wheel = raylib.GetMouseWheelMove
+zoom = zoom + wheel * 0.1
+```

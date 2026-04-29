@@ -16,3 +16,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+shader = raylib.LoadShader(null, "shaders/lights.glsl")
+loc = raylib.GetShaderLocation(shader, "lightPos")
+positions = [100.0, 200.0, 300.0, 400.0]
+raylib.SetShaderValueV shader, loc, positions, raylib.SHADER_UNIFORM_VEC2, 2
+```

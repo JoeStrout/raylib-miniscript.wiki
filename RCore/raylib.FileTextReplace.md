@@ -16,3 +16,9 @@ Replace text in an existing file WARNING: DEPENDENCY: [rtext] module
 
 ## Notes
 
+## Example
+
+```miniscript
+result = raylib.FileTextReplace("hello world", "world", "there")
+print result   // prints "hello there"
+```

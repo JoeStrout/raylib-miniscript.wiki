@@ -16,3 +16,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw the outline of a pentagon centered at (200, 200)
+raylib.DrawPolyLines [200, 200], 5, 60, 0, raylib.GREEN
+```

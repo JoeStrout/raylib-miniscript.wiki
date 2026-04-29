@@ -14,3 +14,9 @@ Get selected monitor width (currently used by monitor)
 
 ## Notes
 
+## Example
+
+```miniscript
+w = raylib.GetMonitorWidth(0)
+print "Primary monitor width: " + w + " px"
+```

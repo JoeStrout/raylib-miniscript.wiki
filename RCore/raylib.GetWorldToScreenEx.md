@@ -17,3 +17,20 @@ Get size position for a 3d world space position (useful for texture drawing)
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitWindow 800, 600, "World To Screen Ex Demo"
+cam = {position:[0,5,10], target:[0,0,0], up:[0,1,0], fovy:45, projection:raylib.CAMERA_PERSPECTIVE}
+while not raylib.WindowShouldClose
+    raylib.BeginDrawing
+    raylib.ClearBackground color.white
+    raylib.BeginMode3D cam
+    raylib.DrawGrid 10, 1
+    raylib.EndMode3D
+    screenPos = raylib.GetWorldToScreenEx([0,0,0], cam, 800, 600)
+    raylib.DrawCircle screenPos[0], screenPos[1], 8, color.green
+    raylib.EndDrawing
+end while
+raylib.CloseWindow
+```

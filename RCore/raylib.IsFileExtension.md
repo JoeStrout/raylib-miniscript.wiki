@@ -15,3 +15,13 @@ Check file extension
 
 ## Notes
 
+## Example
+
+```miniscript
+fileName = "image.png"
+if raylib.IsFileExtension(fileName, ".png") then
+    print "It's a PNG file."
+else
+    print "Not a PNG file."
+end if
+```

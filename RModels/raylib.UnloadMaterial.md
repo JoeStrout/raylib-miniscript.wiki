@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.LoadMaterialDefault
+// use mat for rendering...
+raylib.UnloadMaterial mat
+```

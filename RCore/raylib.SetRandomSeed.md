@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.SetRandomSeed 42
+print raylib.GetRandomValue(1, 100)  // reproducible result
+```

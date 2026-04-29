@@ -15,3 +15,10 @@ ComputeCRC32
 
 ## Notes
 
+## Example
+
+```miniscript
+data = "Hello, world!"
+crc = raylib.ComputeCRC32(data)
+print "CRC32: " + crc
+```

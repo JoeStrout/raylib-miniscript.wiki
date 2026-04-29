@@ -15,3 +15,10 @@ Get a random value between min and max included
 
 ## Notes
 
+## Example
+
+```miniscript
+// Roll a six-sided die
+roll = raylib.GetRandomValue(1, 6)
+print "You rolled: " + roll
+```

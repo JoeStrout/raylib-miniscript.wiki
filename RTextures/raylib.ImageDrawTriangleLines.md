@@ -16,3 +16,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(128, 128, raylib.BLACK)
+// Draw just the outline of a triangle
+raylib.ImageDrawTriangleLines img, [64, 0], [127, 127], [0, 127], raylib.WHITE
+raylib.ExportImage img, "triangle_outline.png"
+raylib.UnloadImage img
+```

@@ -14,3 +14,9 @@ Get selected monitor physical width in millimetres
 
 ## Notes
 
+## Example
+
+```miniscript
+pw = raylib.GetMonitorPhysicalWidth(0)
+print "Physical width: " + pw + " mm"
+```

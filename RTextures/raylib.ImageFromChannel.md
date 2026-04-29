@@ -15,3 +15,13 @@ Create an image from a selected channel of another image
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("photo.png")
+// Extract the red channel (channel 0) as a grayscale image
+redChannel = raylib.ImageFromChannel(img, 0)
+raylib.ExportImage redChannel, "red_channel.png"
+raylib.UnloadImage redChannel
+raylib.UnloadImage img
+```

@@ -14,3 +14,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a rectangle using Vector2 position and size
+raylib.DrawRectangleV [50, 50], [200, 100], raylib.GREEN
+```

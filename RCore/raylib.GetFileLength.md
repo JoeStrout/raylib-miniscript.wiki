@@ -14,3 +14,9 @@ Get file length in bytes NOTE: GetFileSize() conflicts with windows.h
 
 ## Notes
 
+## Example
+
+```miniscript
+len = raylib.GetFileLength("data.bin")
+print "File size: " + len + " bytes"
+```

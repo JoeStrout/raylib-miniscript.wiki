@@ -15,3 +15,14 @@ Check model animation skeleton match NOTE: Only number of bones and parent conne
 
 ## Notes
 
+## Example
+
+```miniscript
+model = raylib.LoadModel("character.glb")
+anims = raylib.LoadModelAnimations("character.glb")
+if raylib.IsModelAnimationValid(model, anims[0]) then
+    print "Animation matches model skeleton"
+end if
+raylib.UnloadModelAnimations anims
+raylib.UnloadModel model
+```

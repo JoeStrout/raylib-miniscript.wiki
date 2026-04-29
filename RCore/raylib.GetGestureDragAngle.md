@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+if raylib.GetGestureDetected == raylib.GESTURE_DRAG then
+    angle = raylib.GetGestureDragAngle
+    print "Drag angle: " + angle + " degrees"
+end if
+```

@@ -17,3 +17,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a single cubic Bezier segment: p1, ctrl1, ctrl2, p2
+raylib.DrawSplineSegmentBezierCubic [50, 200], [100, 50], [250, 350], [350, 200], 2, raylib.BLUE
+```

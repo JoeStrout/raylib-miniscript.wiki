@@ -14,3 +14,12 @@ Load directory filepaths NOTE: Base path is prepended to the scanned filepaths W
 
 ## Notes
 
+## Example
+
+```miniscript
+files = raylib.LoadDirectoryFiles(".")
+for i in range(0, files.count - 1)
+    print files.paths[i]
+end for
+raylib.UnloadDirectoryFiles files
+```

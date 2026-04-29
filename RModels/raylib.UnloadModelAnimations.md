@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+anims = raylib.LoadModelAnimations("character.glb")
+// use animations...
+raylib.UnloadModelAnimations anims
+```

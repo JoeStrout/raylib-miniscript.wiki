@@ -15,3 +15,10 @@ Export image as code file (.h) defining an array of bytes
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageChecked(64, 64, 8, 8, raylib.WHITE, raylib.BLACK)
+raylib.ExportImageAsCode img, "checkerboard.h"
+raylib.UnloadImage img
+```

@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+icon = raylib.LoadImage("icon.png")
+raylib.SetWindowIcon icon
+raylib.UnloadImage icon
+```

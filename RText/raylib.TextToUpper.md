@@ -14,3 +14,9 @@ Get upper case version of provided string WARNING: Limited functionality, only b
 
 ## Notes
 
+## Example
+
+```miniscript
+result = raylib.TextToUpper("hello")
+print result   // "HELLO"
+```

@@ -17,3 +17,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a single B-Spline segment defined by four control points
+raylib.DrawSplineSegmentBasis [50, 200], [100, 50], [200, 250], [300, 150], 2, raylib.RED
+```

@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+if raylib.GetGestureDetected == raylib.GESTURE_PINCH_IN then
+    a = raylib.GetGesturePinchAngle
+    print "Pinch angle: " + a + " degrees"
+end if
+```

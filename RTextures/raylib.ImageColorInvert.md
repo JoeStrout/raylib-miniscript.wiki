@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("photo.png")
+raylib.ImageColorInvert img
+raylib.ExportImage img, "photo_inverted.png"
+raylib.UnloadImage img
+```

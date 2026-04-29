@@ -14,3 +14,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a thick linear spline (straight segments) through four points
+pts = [[50, 200], [150, 100], [250, 200], [350, 100]]
+raylib.DrawSplineLinear pts, 2, raylib.WHITE
+```

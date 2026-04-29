@@ -14,3 +14,9 @@ GetFileNameWithoutExt
 
 ## Notes
 
+## Example
+
+```miniscript
+base = raylib.GetFileNameWithoutExt("assets/sprites/hero.png")
+print "Base name: " + base   // prints "hero"
+```

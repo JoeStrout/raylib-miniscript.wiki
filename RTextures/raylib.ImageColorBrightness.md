@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("photo.png")
+// Increase brightness by 50 steps
+raylib.ImageColorBrightness img, 50
+raylib.ExportImage img, "photo_bright.png"
+raylib.UnloadImage img
+```

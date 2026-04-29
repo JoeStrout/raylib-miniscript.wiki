@@ -13,3 +13,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Position the window at coordinates (100, 100) on the desktop
+raylib.SetWindowPosition 100, 100
+```

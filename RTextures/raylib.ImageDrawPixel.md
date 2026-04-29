@@ -15,3 +15,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(64, 64, raylib.BLACK)
+// Set pixel at (10, 10) to red
+raylib.ImageDrawPixel img, 10, 10, raylib.RED
+raylib.ExportImage img, "dot.png"
+raylib.UnloadImage img
+```

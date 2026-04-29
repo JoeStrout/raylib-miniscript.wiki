@@ -14,3 +14,13 @@ Check if a given path point to a file
 
 ## Notes
 
+## Example
+
+```miniscript
+path = raylib.GetWorkingDirectory
+if raylib.IsPathFile(path) then
+    print path + " is a file"
+else
+    print path + " is a directory"
+end if
+```

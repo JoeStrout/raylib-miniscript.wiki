@@ -15,3 +15,10 @@ ComputeSHA1
 
 ## Notes
 
+## Example
+
+```miniscript
+data = "Hello, world!"
+hash = raylib.ComputeSHA1(data)
+print "SHA1 bytes: " + hash.len
+```

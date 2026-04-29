@@ -14,3 +14,11 @@ Load VR stereo config for VR simulator device parameters
 
 ## Notes
 
+## Example
+
+```miniscript
+device = raylib.GetVrDeviceInfo(raylib.HMD_DEFAULT_DEVICE)
+config = raylib.LoadVrStereoConfig(device)
+// ... render in VR stereo mode ...
+raylib.UnloadVrStereoConfig config
+```

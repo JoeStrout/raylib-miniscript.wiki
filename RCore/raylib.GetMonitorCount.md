@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+n = raylib.GetMonitorCount
+print "Number of monitors: " + n
+```

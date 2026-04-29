@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Move the window to the second monitor (index 1)
+if raylib.GetMonitorCount >= 2 then
+    raylib.SetWindowMonitor 1
+end if
+```

@@ -16,3 +16,9 @@ Insert text in a specific position, moves all text forward WARNING: Allocated me
 
 ## Notes
 
+## Example
+
+```miniscript
+result = raylib.TextInsertAlloc("Hello World", " Beautiful", 5)
+print result   // "Hello Beautiful World"
+```

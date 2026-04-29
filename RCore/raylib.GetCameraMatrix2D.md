@@ -14,3 +14,10 @@ Get camera 2d transform matrix
 
 ## Notes
 
+## Example
+
+```miniscript
+cam = {offset:[400,300], target:[0,0], rotation:0, zoom:1}
+mat = raylib.GetCameraMatrix2D(cam)
+print "2D camera matrix obtained."
+```

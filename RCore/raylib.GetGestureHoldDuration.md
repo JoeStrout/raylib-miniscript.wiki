@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+if raylib.GetGestureDetected == raylib.GESTURE_HOLD then
+    t = raylib.GetGestureHoldDuration
+    print "Holding for " + t + " seconds"
+end if
+```

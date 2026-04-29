@@ -17,3 +17,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a rectangle that fades from white at the top to black at the bottom
+raylib.DrawRectangleGradientV 50, 50, 200, 100, raylib.WHITE, raylib.BLACK
+```

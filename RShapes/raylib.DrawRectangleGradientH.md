@@ -17,3 +17,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a rectangle that fades from red on the left to blue on the right
+raylib.DrawRectangleGradientH 50, 50, 200, 100, raylib.RED, raylib.BLUE
+```

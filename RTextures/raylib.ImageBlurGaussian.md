@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("photo.png")
+// Apply a blur with radius 4
+raylib.ImageBlurGaussian img, 4
+raylib.ExportImage img, "photo_blurred.png"
+raylib.UnloadImage img
+```

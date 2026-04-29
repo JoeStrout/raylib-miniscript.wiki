@@ -18,3 +18,16 @@ Generate image: radial gradient
 
 ## Notes
 
+## Example
+
+```miniscript
+// White center fading to black at the edges
+img = raylib.GenImageGradientRadial(128, 128, 0.0, raylib.WHITE, raylib.BLACK)
+tex = raylib.LoadTextureFromImage(img)
+raylib.UnloadImage img
+raylib.BeginDrawing
+  raylib.ClearBackground raylib.BLACK
+  raylib.DrawTexture tex, 0, 0, raylib.WHITE
+raylib.EndDrawing
+raylib.UnloadTexture tex
+```

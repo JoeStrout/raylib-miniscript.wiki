@@ -14,3 +14,9 @@ Get selected monitor refresh rate
 
 ## Notes
 
+## Example
+
+```miniscript
+rate = raylib.GetMonitorRefreshRate(0)
+print "Refresh rate: " + rate + " Hz"
+```

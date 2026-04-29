@@ -16,3 +16,9 @@ Export data to code (.h), returns true on success
 
 ## Notes
 
+## Example
+
+```miniscript
+data = "Hello, world!"
+raylib.ExportDataAsCode data, data.len, "data.h"
+```

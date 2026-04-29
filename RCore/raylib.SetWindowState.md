@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Make the window resizable after creation
+raylib.SetWindowState raylib.FLAG_WINDOW_RESIZABLE
+```

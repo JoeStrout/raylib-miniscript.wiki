@@ -14,3 +14,13 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.LoadMaterialDefault
+tex = raylib.LoadTexture("diffuse.png")
+raylib.SetMaterialTexture mat, raylib.MATERIAL_MAP_DIFFUSE, tex
+// mat now uses tex as its diffuse texture
+raylib.UnloadMaterial mat
+raylib.UnloadTexture tex
+```

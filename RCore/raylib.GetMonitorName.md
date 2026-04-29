@@ -14,3 +14,9 @@ GetMonitorName
 
 ## Notes
 
+## Example
+
+```miniscript
+name = raylib.GetMonitorName(0)
+print "Primary monitor: " + name
+```

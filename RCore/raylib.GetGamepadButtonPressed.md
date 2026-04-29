@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+btn = raylib.GetGamepadButtonPressed
+if btn != raylib.GAMEPAD_BUTTON_UNKNOWN then
+    print "Button pressed: " + btn
+end if
+```

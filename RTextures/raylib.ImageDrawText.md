@@ -17,3 +17,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(200, 40, raylib.BLACK)
+raylib.ImageDrawText img, "Hello, World!", 5, 5, 20, raylib.WHITE
+raylib.ExportImage img, "label.png"
+raylib.UnloadImage img
+```

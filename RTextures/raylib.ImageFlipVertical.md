@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("sprite.png")
+raylib.ImageFlipVertical img
+raylib.ExportImage img, "sprite_flipped_v.png"
+raylib.UnloadImage img
+```

@@ -19,3 +19,16 @@ Generate image: checked
 
 ## Notes
 
+## Example
+
+```miniscript
+// 128x128 checkerboard with 16x16 squares
+img = raylib.GenImageChecked(128, 128, 8, 8, raylib.WHITE, raylib.BLACK)
+tex = raylib.LoadTextureFromImage(img)
+raylib.UnloadImage img
+raylib.BeginDrawing
+  raylib.ClearBackground raylib.BLACK
+  raylib.DrawTexture tex, 0, 0, raylib.WHITE
+raylib.EndDrawing
+raylib.UnloadTexture tex
+```

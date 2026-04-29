@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+h = raylib.GetRenderHeight
+print "Render height (DPI-scaled): " + h
+```

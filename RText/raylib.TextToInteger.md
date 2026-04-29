@@ -14,3 +14,9 @@ Get integer value from text NOTE: This function replaces atoi() [stdlib.h]
 
 ## Notes
 
+## Example
+
+```miniscript
+val = raylib.TextToInteger("42")
+print val   // 42
+```

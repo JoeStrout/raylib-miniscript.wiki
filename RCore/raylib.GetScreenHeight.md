@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+h = raylib.GetScreenHeight
+print "Screen height: " + h
+```

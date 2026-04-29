@@ -16,3 +16,15 @@ Generate image: grayscale image from text data
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageText("Hello", 20, raylib.WHITE)
+tex = raylib.LoadTextureFromImage(img)
+raylib.UnloadImage img
+raylib.BeginDrawing
+  raylib.ClearBackground raylib.BLACK
+  raylib.DrawTexture tex, 10, 10, raylib.WHITE
+raylib.EndDrawing
+raylib.UnloadTexture tex
+```

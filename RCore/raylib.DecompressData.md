@@ -15,3 +15,11 @@ DecompressData
 
 ## Notes
 
+## Example
+
+```miniscript
+data = "Hello, world!"
+compressed = raylib.CompressData(data)
+original = raylib.DecompressData(compressed)
+print "Decompressed bytes: " + original.len
+```

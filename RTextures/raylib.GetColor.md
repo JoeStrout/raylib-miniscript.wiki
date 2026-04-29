@@ -14,3 +14,10 @@ Get a Color struct from hexadecimal value
 
 ## Notes
 
+## Example
+
+```miniscript
+// Build a color from a packed hex integer (RGBA)
+c = raylib.GetColor(0xFF0000FF)
+print c  // opaque red
+```

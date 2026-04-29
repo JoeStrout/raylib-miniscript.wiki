@@ -16,3 +16,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a blue rectangle at (50, 50) with size 200x100
+raylib.DrawRectangle 50, 50, 200, 100, raylib.BLUE
+```

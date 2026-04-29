@@ -18,3 +18,10 @@ Get spline point for a given t [0.0f .. 1.0f], Cubic Bezier
 
 ## Notes
 
+## Example
+
+```miniscript
+// Get the midpoint on a cubic Bezier segment
+pt = raylib.GetSplinePointBezierCubic([50,200], [100,50], [250,350], [350,200], 0.5)
+print "Point: " + pt[0] + ", " + pt[1]
+```

@@ -16,3 +16,11 @@ Get image pixel color at (x, y) position
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(64, 64, raylib.GREEN)
+c = raylib.GetImageColor(img, 10, 10)
+print c  // should be GREEN
+raylib.UnloadImage img
+```

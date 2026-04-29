@@ -15,3 +15,10 @@ Get axis movement vector for a gamepad
 
 ## Notes
 
+## Example
+
+```miniscript
+// Read left stick horizontal axis on gamepad 0
+lx = raylib.GetGamepadAxisMovement(0, raylib.GAMEPAD_AXIS_LEFT_X)
+print "Left stick X: " + lx
+```

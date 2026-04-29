@@ -13,3 +13,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Offset mouse coordinates when rendering to a sub-region
+raylib.SetMouseOffset 100, 50
+```

@@ -18,3 +18,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a full ring (donut shape) centered at (200, 200)
+raylib.DrawRing [200, 200], 40, 70, 0, 360, 36, raylib.SKYBLUE
+```

@@ -14,3 +14,12 @@ Check if the file exists
 
 ## Notes
 
+## Example
+
+```miniscript
+if raylib.FileExists("save.dat") then
+    print "Save file found."
+else
+    print "No save file."
+end if
+```

@@ -14,3 +14,9 @@ Get Pascal case notation version of provided string WARNING: Limited functionali
 
 ## Notes
 
+## Example
+
+```miniscript
+result = raylib.TextToPascal("hello world")
+print result   // "HelloWorld"
+```

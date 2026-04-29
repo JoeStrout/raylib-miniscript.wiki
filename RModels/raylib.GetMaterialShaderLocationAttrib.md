@@ -15,3 +15,14 @@ GetMaterialShaderLocationAttrib
 
 ## Notes
 
+## Example
+
+```miniscript
+shader = raylib.LoadShader("vert.glsl", "frag.glsl")
+mat = raylib.LoadMaterialDefault
+raylib.SetMaterialShader mat, shader
+loc = raylib.GetMaterialShaderLocationAttrib(mat, "vertexTexCoord2")
+print "Attrib location: " + loc
+raylib.UnloadMaterial mat
+raylib.UnloadShader shader
+```

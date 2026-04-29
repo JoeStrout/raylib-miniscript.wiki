@@ -13,3 +13,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Center the mouse on a 800x600 window
+raylib.SetMousePosition 400, 300
+```

@@ -16,3 +16,15 @@ Generate image: cellular algorithm. Bigger tileSize means bigger cells
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageCellular(128, 128, 16)
+tex = raylib.LoadTextureFromImage(img)
+raylib.UnloadImage img
+raylib.BeginDrawing
+  raylib.ClearBackground raylib.BLACK
+  raylib.DrawTexture tex, 0, 0, raylib.WHITE
+raylib.EndDrawing
+raylib.UnloadTexture tex
+```

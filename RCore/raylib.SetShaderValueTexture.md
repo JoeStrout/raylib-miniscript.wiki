@@ -14,3 +14,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+shader = raylib.LoadShader(null, "shaders/blend.glsl")
+tex = raylib.LoadTexture("mask.png")
+loc = raylib.GetShaderLocation(shader, "mask")
+raylib.SetShaderValueTexture shader, loc, tex
+```

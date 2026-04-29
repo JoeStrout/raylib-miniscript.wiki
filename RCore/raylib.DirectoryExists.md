@@ -14,3 +14,12 @@ Check if a directory path exists
 
 ## Notes
 
+## Example
+
+```miniscript
+if raylib.DirectoryExists("output") then
+    print "Output directory found."
+else
+    print "Output directory missing."
+end if
+```

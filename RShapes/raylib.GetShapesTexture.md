@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Get the current shapes texture (e.g. to inspect or reassign it)
+tex = raylib.GetShapesTexture
+print "Shapes texture id: " + tex.id
+```

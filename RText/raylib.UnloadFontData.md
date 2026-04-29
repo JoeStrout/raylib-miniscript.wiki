@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+glyphs = raylib.LoadFontData(fileData, 32, null, 0)
+// ... use glyphs ...
+raylib.UnloadFontData glyphs
+```

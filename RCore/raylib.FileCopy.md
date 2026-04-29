@@ -15,3 +15,8 @@ Copy file from one path to another NOTE: If destination path does not exist, it 
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.FileCopy "assets/config.txt", "backup/config.txt"
+```

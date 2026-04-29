@@ -18,3 +18,10 @@ Get spline point for a given t [0.0f .. 1.0f], Catmull-Rom
 
 ## Notes
 
+## Example
+
+```miniscript
+// Get the midpoint on a Catmull-Rom spline segment
+pt = raylib.GetSplinePointCatmullRom([50,200], [150,50], [250,250], [350,100], 0.5)
+print "Point: " + pt[0] + ", " + pt[1]
+```

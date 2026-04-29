@@ -16,3 +16,12 @@ Load directory filepaths with extension filtering and recursive directory scan U
 
 ## Notes
 
+## Example
+
+```miniscript
+files = raylib.LoadDirectoryFilesEx("assets", "*.png", false)
+for i in range(0, files.count - 1)
+    print files.paths[i]
+end for
+raylib.UnloadDirectoryFiles files
+```

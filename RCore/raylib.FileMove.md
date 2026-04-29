@@ -15,3 +15,8 @@ Move file from one directory to another NOTE: If dst directories do not exists t
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.FileMove "temp/draft.txt", "final/draft.txt"
+```

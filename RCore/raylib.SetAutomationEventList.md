@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+list = raylib.LoadAutomationEventList("")
+raylib.SetAutomationEventList list
+raylib.StartAutomationEventRecording
+```

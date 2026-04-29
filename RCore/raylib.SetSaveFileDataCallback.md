@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.SetSaveFileDataCallback function(fileName, data, size)
+    print "Saving binary: " + fileName + " (" + size + " bytes)"
+end function
+```

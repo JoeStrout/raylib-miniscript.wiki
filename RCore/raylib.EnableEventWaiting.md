@@ -10,3 +10,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Useful for GUI-only apps that do not need to redraw every frame
+raylib.EnableEventWaiting
+```

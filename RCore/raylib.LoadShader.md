@@ -15,3 +15,11 @@ Load shader from files and bind default locations NOTE: If shader filename is NU
 
 ## Notes
 
+## Example
+
+```miniscript
+// Load a custom fragment shader (use null for default vertex shader)
+shader = raylib.LoadShader(null, "shaders/glow.glsl")
+// ... use shader in draw calls ...
+raylib.UnloadShader shader
+```

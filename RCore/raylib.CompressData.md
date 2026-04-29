@@ -15,3 +15,10 @@ CompressData
 
 ## Notes
 
+## Example
+
+```miniscript
+data = "Hello, world!"
+compressed = raylib.CompressData(data)
+print "Compressed size: " + compressed.len
+```

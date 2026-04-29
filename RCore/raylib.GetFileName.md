@@ -14,3 +14,9 @@ GetFileName
 
 ## Notes
 
+## Example
+
+```miniscript
+name = raylib.GetFileName("assets/sprites/hero.png")
+print "File name: " + name   // prints "hero.png"
+```

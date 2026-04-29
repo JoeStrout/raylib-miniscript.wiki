@@ -14,3 +14,10 @@ LoadFileData
 
 ## Notes
 
+## Example
+
+```miniscript
+data = raylib.LoadFileData("sprite.bin")
+print "Loaded " + data.len + " bytes"
+raylib.UnloadFileData data
+```

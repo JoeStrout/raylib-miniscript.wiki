@@ -12,3 +12,13 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("sprite.png")
+// Generate all mipmap levels in image data
+raylib.ImageMipmaps img
+tex = raylib.LoadTextureFromImage(img)
+raylib.UnloadImage img
+raylib.UnloadTexture tex
+```

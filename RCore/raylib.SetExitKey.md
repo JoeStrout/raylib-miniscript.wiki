@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Disable the default ESC exit key
+raylib.SetExitKey raylib.KEY_NULL
+// Now only closing the window button will end the program
+```

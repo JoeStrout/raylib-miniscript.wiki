@@ -14,3 +14,9 @@ Get selected monitor position
 
 ## Notes
 
+## Example
+
+```miniscript
+pos = raylib.GetMonitorPosition(0)
+print "Monitor 0 position: " + pos[0] + ", " + pos[1]
+```

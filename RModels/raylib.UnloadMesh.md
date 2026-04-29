@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+mesh = raylib.GenMeshCube(1, 1, 1)
+// use mesh...
+raylib.UnloadMesh mesh
+```

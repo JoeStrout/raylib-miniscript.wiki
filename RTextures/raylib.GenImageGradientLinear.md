@@ -18,3 +18,16 @@ Generate image: linear gradient The direction value specifies the direction of t
 
 ## Notes
 
+## Example
+
+```miniscript
+// Vertical gradient from black (top) to white (bottom)
+img = raylib.GenImageGradientLinear(128, 128, 0, raylib.BLACK, raylib.WHITE)
+tex = raylib.LoadTextureFromImage(img)
+raylib.UnloadImage img
+raylib.BeginDrawing
+  raylib.ClearBackground raylib.BLACK
+  raylib.DrawTexture tex, 0, 0, raylib.WHITE
+raylib.EndDrawing
+raylib.UnloadTexture tex
+```

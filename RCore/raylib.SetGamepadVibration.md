@@ -15,3 +15,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Vibrate gamepad 0 at full intensity for 0.5 seconds
+raylib.SetGamepadVibration 0, 1.0, 1.0, 0.5
+```

@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+m = raylib.GetCurrentMonitor
+print "Window is on monitor " + m
+```

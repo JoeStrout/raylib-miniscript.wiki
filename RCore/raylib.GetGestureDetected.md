@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+g = raylib.GetGestureDetected
+if g == raylib.GESTURE_TAP then
+    print "Tap detected!"
+end if
+```

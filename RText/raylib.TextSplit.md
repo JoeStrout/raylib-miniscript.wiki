@@ -15,3 +15,9 @@ TextSplit
 
 ## Notes
 
+## Example
+
+```miniscript
+parts = raylib.TextSplit("one,two,three", ",")
+print parts   // ["one", "two", "three"]
+```

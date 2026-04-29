@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.SetLoadFileTextCallback function(fileName)
+    print "Loading text: " + fileName
+    return ""
+end function
+```

@@ -14,3 +14,9 @@ GetPrevDirectoryPath
 
 ## Notes
 
+## Example
+
+```miniscript
+parent = raylib.GetPrevDirectoryPath("assets/sprites")
+print "Parent: " + parent   // prints "assets"
+```

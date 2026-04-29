@@ -10,3 +10,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Manual frame presentation (advanced usage, bypasses EndDrawing)
+raylib.SwapScreenBuffer
+raylib.PollInputEvents
+```

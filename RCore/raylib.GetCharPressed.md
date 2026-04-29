@@ -12,3 +12,13 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Drain the character queue each frame
+ch = raylib.GetCharPressed
+while ch != 0
+    print "Character pressed: " + char(ch)
+    ch = raylib.GetCharPressed
+end while
+```

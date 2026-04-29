@@ -14,3 +14,9 @@ TextLength
 
 ## Notes
 
+## Example
+
+```miniscript
+n = raylib.TextLength("hello")
+print n   // 5
+```

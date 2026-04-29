@@ -16,3 +16,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a single quadratic Bezier segment: p1, ctrl, p2
+raylib.DrawSplineSegmentBezierQuadratic [50, 200], [200, 50], [350, 200], 2, raylib.GREEN
+```

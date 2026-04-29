@@ -14,3 +14,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a single red pixel at position (100, 150)
+raylib.DrawPixel 100, 150, raylib.RED
+```

@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.SetLoadFileDataCallback function(fileName)
+    print "Loading binary: " + fileName
+    return ""
+end function
+```

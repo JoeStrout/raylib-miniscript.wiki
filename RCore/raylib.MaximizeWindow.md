@@ -10,3 +10,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitWindow 800, 600, "My Game"
+raylib.MaximizeWindow
+```

@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitWindow 800, 600, "Window Handle Demo"
+handle = raylib.GetWindowHandle
+print "Native window handle: " + handle
+raylib.CloseWindow
+```

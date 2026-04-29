@@ -13,3 +13,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a triangle fan — first point is the shared center
+pts = [[200, 150], [150, 50], [250, 50], [300, 150], [250, 250], [150, 250]]
+raylib.DrawTriangleFan pts, raylib.SKYBLUE
+```

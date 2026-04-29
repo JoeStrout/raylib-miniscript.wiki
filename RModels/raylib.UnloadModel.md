@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+mesh = raylib.GenMeshCube(1, 1, 1)
+model = raylib.LoadModelFromMesh(mesh)
+// use model for rendering...
+raylib.UnloadModel model
+```

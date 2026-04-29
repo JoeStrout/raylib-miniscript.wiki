@@ -14,3 +14,10 @@ Get color from normalized values [0..1]
 
 ## Notes
 
+## Example
+
+```miniscript
+// Build a color from normalized [r, g, b, a] components
+c = raylib.ColorFromNormalized([1, 0, 0, 1])
+print c  // opaque red
+```

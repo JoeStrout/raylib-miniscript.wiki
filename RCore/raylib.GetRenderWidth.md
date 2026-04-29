@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+w = raylib.GetRenderWidth
+print "Render width (DPI-scaled): " + w
+```

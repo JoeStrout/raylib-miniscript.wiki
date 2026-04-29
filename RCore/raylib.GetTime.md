@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+t = raylib.GetTime
+// Animate a sine wave based on elapsed time
+y = 300 + sin(t * 2) * 100
+```

@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Get the source rectangle used for shapes drawing
+rec = raylib.GetShapesTextureRectangle
+print "Shapes source rect: " + rec.x + ", " + rec.y + ", " + rec.width + "x" + rec.height
+```

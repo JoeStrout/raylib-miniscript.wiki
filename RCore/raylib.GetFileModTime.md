@@ -14,3 +14,9 @@ Get file modification time (last write time)
 
 ## Notes
 
+## Example
+
+```miniscript
+t = raylib.GetFileModTime("config.txt")
+print "Last modified (unix time): " + t
+```

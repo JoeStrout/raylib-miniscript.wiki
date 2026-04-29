@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+tex = raylib.LoadTexture("sprite.png")
+raylib.GenTextureMipmaps tex
+// tex now has GPU mipmaps generated
+raylib.UnloadTexture tex
+```

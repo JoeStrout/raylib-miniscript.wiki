@@ -16,3 +16,9 @@ Replace text string REQUIRES: strstr(), strncpy() WARNING: Allocated memory must
 
 ## Notes
 
+## Example
+
+```miniscript
+result = raylib.TextReplaceAlloc("Hello World", "World", "MiniScript")
+print result   // "Hello MiniScript"
+```

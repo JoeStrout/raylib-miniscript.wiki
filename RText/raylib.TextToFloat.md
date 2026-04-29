@@ -14,3 +14,9 @@ Get float value from text NOTE: This function replaces atof() [stdlib.h] WARNING
 
 ## Notes
 
+## Example
+
+```miniscript
+val = raylib.TextToFloat("3.14")
+print val   // 3.14
+```

@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+pos = raylib.GetMousePosition
+print "Mouse at: " + pos[0] + ", " + pos[1]
+```

@@ -14,3 +14,9 @@ Get gamepad axis count
 
 ## Notes
 
+## Example
+
+```miniscript
+n = raylib.GetGamepadAxisCount(0)
+print "Gamepad 0 has " + n + " axes"
+```

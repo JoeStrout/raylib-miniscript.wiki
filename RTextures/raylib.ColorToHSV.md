@@ -14,3 +14,10 @@ Get HSV values for a Color NOTE: Hue is returned as degrees [0..360]
 
 ## Notes
 
+## Example
+
+```miniscript
+// Convert RED to HSV — hue should be 0 degrees
+hsv = raylib.ColorToHSV(raylib.RED)
+print hsv  // [0, 1, 1]
+```

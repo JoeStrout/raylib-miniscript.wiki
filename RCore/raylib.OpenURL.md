@@ -12,3 +12,8 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.OpenURL "https://www.raylib.com"
+```

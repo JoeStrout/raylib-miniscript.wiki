@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+appDir = raylib.GetApplicationDirectory
+print "Running from: " + appDir
+```

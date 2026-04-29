@@ -16,3 +16,9 @@ Replace text string REQUIRES: strstr(), strncpy() NOTE: Limited text replace fun
 
 ## Notes
 
+## Example
+
+```miniscript
+result = raylib.TextReplace("Hello World", "World", "MiniScript")
+print result   // "Hello MiniScript"
+```

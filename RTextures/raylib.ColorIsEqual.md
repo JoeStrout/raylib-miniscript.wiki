@@ -15,3 +15,11 @@ Check if two colors are equal
 
 ## Notes
 
+## Example
+
+```miniscript
+equal = raylib.ColorIsEqual(raylib.RED, raylib.RED)
+print equal  // 1 (true)
+notEqual = raylib.ColorIsEqual(raylib.RED, raylib.BLUE)
+print notEqual  // 0 (false)
+```

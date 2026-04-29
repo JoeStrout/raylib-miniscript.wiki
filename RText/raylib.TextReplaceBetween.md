@@ -17,3 +17,9 @@ Replace text between two specific strings REQUIRES: strncpy() NOTE: If (replacem
 
 ## Notes
 
+## Example
+
+```miniscript
+result = raylib.TextReplaceBetween("Hello [name] World", "[", "]", "Joe")
+print result   // "Hello Joe World"
+```

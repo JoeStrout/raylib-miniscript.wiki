@@ -14,3 +14,9 @@ Create directories (including full path requested), returns 0 on success
 
 ## Notes
 
+## Example
+
+```miniscript
+result = raylib.MakeDirectory("saves/slot1")
+if result == 0 then print "Directory created"
+```

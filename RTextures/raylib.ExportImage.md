@@ -15,3 +15,10 @@ Export image data to file NOTE: File format depends on fileName extension
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(64, 64, raylib.RED)
+raylib.ExportImage img, "red.png"
+raylib.UnloadImage img
+```

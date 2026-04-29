@@ -15,3 +15,10 @@ Join text strings with delimiter REQUIRES: memset(), memcpy()
 
 ## Notes
 
+## Example
+
+```miniscript
+words = ["one", "two", "three"]
+result = raylib.TextJoin(words, ", ")
+print result   // "one, two, three"
+```

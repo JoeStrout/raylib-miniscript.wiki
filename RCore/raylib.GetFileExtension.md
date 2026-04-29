@@ -14,3 +14,9 @@ GetFileExtension
 
 ## Notes
 
+## Example
+
+```miniscript
+ext = raylib.GetFileExtension("assets/hero.png")
+print "Extension: " + ext   // prints ".png"
+```

@@ -14,3 +14,13 @@ Load automation events list from file, NULL for empty list, capacity = MAX_AUTOM
 
 ## Notes
 
+## Example
+
+```miniscript
+list = raylib.LoadAutomationEventList("events.csv")
+raylib.SetAutomationEventList list
+raylib.StartAutomationEventRecording
+// ... run game loop ...
+raylib.StopAutomationEventRecording
+raylib.UnloadAutomationEventList list
+```

@@ -16,3 +16,10 @@ Save data to file from buffer
 
 ## Notes
 
+## Example
+
+```miniscript
+data = raylib.LoadFileData("original.bin")
+raylib.SaveFileData "backup.bin", data, data.len
+raylib.UnloadFileData data
+```

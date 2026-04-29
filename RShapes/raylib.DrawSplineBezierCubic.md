@@ -14,3 +14,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a cubic Bezier spline: start, ctrl1, ctrl2, end
+pts = [[50, 200], [100, 50], [250, 350], [350, 200]]
+raylib.DrawSplineBezierCubic pts, 2, raylib.BLUE
+```

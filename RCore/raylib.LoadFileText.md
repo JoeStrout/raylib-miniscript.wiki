@@ -14,3 +14,10 @@ Load text data from file, returns a '\0' terminated string NOTE: text chars arra
 
 ## Notes
 
+## Example
+
+```miniscript
+text = raylib.LoadFileText("config.txt")
+print text
+raylib.UnloadFileText text
+```

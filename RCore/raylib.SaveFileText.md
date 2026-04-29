@@ -15,3 +15,8 @@ Save text data to file (write), string must be '\0' terminated
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.SaveFileText "highscore.txt", "Player1:9999"
+```

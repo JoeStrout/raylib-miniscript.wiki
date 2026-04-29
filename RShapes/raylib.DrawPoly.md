@@ -16,3 +16,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a filled hexagon centered at (200, 200)
+raylib.DrawPoly [200, 200], 6, 60, 0, raylib.SKYBLUE
+```

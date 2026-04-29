@@ -15,3 +15,10 @@ Get shader uniform location
 
 ## Notes
 
+## Example
+
+```miniscript
+shader = raylib.LoadShader("", "glsl/wave.fs")
+loc = raylib.GetShaderLocation(shader, "time")
+print "Uniform 'time' at location: " + loc
+```

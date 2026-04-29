@@ -14,3 +14,9 @@ GetKeyName
 
 ## Notes
 
+## Example
+
+```miniscript
+name = raylib.GetKeyName(raylib.KEY_SPACE)
+print "Key name: " + name   // prints "SPACE"
+```

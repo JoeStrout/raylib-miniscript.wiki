@@ -10,3 +10,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+if raylib.IsKeyPressed(raylib.KEY_F11) then
+    raylib.ToggleBorderlessWindowed
+end if
+```

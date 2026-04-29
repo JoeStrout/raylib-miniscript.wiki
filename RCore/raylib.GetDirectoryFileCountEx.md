@@ -16,3 +16,9 @@ GetDirectoryFileCountEx
 
 ## Notes
 
+## Example
+
+```miniscript
+n = raylib.GetDirectoryFileCountEx("assets", "*.png", false)
+print "PNG files in assets: " + n
+```

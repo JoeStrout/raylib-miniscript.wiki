@@ -15,3 +15,9 @@ Export automation events list as text file
 
 ## Notes
 
+## Example
+
+```miniscript
+// Save a recorded automation event list to a file
+raylib.ExportAutomationEventList eventList, "recording.csv"
+```

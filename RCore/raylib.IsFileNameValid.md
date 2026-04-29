@@ -14,3 +14,15 @@ Check if fileName is valid for the platform/OS
 
 ## Notes
 
+## Example
+
+```miniscript
+names = ["my_save.dat", "bad/name", "score.txt"]
+for name in names
+    if raylib.IsFileNameValid(name) then
+        print name + " is valid"
+    else
+        print name + " is INVALID"
+    end if
+end for
+```

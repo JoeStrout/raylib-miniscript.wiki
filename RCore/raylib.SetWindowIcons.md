@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img16 = raylib.LoadImage("icon16.png")
+img32 = raylib.LoadImage("icon32.png")
+raylib.SetWindowIcons [img16, img32]
+raylib.UnloadImage img16
+raylib.UnloadImage img32
+```

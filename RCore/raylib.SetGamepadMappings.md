@@ -14,3 +14,12 @@ Set internal gamepad mappings
 
 ## Notes
 
+## Example
+
+```miniscript
+// Load an SDL-format gamepad mapping string and apply it
+mapping = raylib.LoadFileText("gamecontrollerdb.txt")
+result = raylib.SetGamepadMappings(mapping)
+print result + " mappings applied"
+raylib.UnloadFileText mapping
+```

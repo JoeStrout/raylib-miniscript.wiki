@@ -16,3 +16,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("photo.png")
+// Dither to 4-bit per channel (Floyd-Steinberg)
+raylib.ImageDither img, 4, 4, 4, 4
+raylib.ExportImage img, "photo_dithered.png"
+raylib.UnloadImage img
+```

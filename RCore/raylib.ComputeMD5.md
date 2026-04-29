@@ -15,3 +15,10 @@ ComputeMD5
 
 ## Notes
 
+## Example
+
+```miniscript
+data = "Hello, world!"
+hash = raylib.ComputeMD5(data)
+print "MD5 bytes: " + hash.len
+```

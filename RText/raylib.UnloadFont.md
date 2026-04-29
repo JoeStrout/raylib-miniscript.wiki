@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+font = raylib.LoadFont("font.ttf")
+// ... use font ...
+raylib.UnloadFont font
+```

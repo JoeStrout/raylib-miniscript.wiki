@@ -16,3 +16,10 @@ Get color lerp interpolation between two colors, factor [0.0f..1.0f]
 
 ## Notes
 
+## Example
+
+```miniscript
+// Interpolate halfway between black and white
+c = raylib.ColorLerp(raylib.BLACK, raylib.WHITE, 0.5)
+print c  // a mid-gray color
+```

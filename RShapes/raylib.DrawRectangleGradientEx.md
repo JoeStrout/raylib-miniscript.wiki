@@ -16,3 +16,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a rectangle with a different color at each corner
+rec = {x:50, y:50, width:200, height:150}
+raylib.DrawRectangleGradientEx rec, raylib.RED, raylib.BLUE, raylib.GREEN, raylib.YELLOW
+```

@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+text = raylib.GetClipboardText
+print "Clipboard contains: " + text
+```

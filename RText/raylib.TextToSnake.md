@@ -14,3 +14,9 @@ Get snake case notation version of provided string WARNING: Limited functionalit
 
 ## Notes
 
+## Example
+
+```miniscript
+result = raylib.TextToSnake("helloWorld")
+print result   // "hello_world"
+```

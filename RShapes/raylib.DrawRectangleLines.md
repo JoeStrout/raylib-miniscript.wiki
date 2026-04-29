@@ -16,3 +16,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw the outline of a rectangle
+raylib.DrawRectangleLines 50, 50, 200, 100, raylib.WHITE
+```

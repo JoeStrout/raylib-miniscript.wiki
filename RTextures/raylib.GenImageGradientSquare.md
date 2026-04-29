@@ -18,3 +18,16 @@ Generate image: square gradient
 
 ## Notes
 
+## Example
+
+```miniscript
+// White center with black corners, square gradient
+img = raylib.GenImageGradientSquare(128, 128, 0.0, raylib.WHITE, raylib.BLACK)
+tex = raylib.LoadTextureFromImage(img)
+raylib.UnloadImage img
+raylib.BeginDrawing
+  raylib.ClearBackground raylib.BLACK
+  raylib.DrawTexture tex, 0, 0, raylib.WHITE
+raylib.EndDrawing
+raylib.UnloadTexture tex
+```

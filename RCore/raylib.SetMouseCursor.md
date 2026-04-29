@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Show a pointing-hand cursor when hovering a button area
+raylib.SetMouseCursor raylib.MOUSE_CURSOR_POINTING_HAND
+```

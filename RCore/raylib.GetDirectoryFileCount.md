@@ -14,3 +14,9 @@ GetDirectoryFileCount
 
 ## Notes
 
+## Example
+
+```miniscript
+n = raylib.GetDirectoryFileCount("assets")
+print "Files in assets: " + n
+```

@@ -14,3 +14,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a quadratic Bezier spline: start, ctrl, end
+pts = [[50, 200], [200, 50], [350, 200]]
+raylib.DrawSplineBezierQuadratic pts, 2, raylib.GREEN
+```

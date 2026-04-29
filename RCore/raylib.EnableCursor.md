@@ -10,3 +10,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Show the cursor again after disabling it
+raylib.EnableCursor
+```
