@@ -1,15 +1,12 @@
-Welcome to the raylib-miniscript wiki!
+Welcome to the **raylib-miniscript wiki**!
 
-The intent here is to have a page for every API provided by raylib-miniscript.  Most of those are in the `raylib` module, though we have a couple of extra modules like `file` and `http` which many users might need.
+We have here a page for every API provided by [raylib-miniscript](https://github.com/JoeStrout/raylib-miniscript).  Most of those are in the `raylib` module, though we have a couple of extra modules like `file` and `http` which many users might need.  The `raylib` module is conceptually divided into groups: RAudio, RCore, RMath, etc.; but in MiniScript, all of those functions are accessed under `raylib`.
 
-We'll auto-generate those pages initially from the source code, but then we can all contribute additional notes, examples, etc. on a per-function basis.
+Use the navigation panel at right to browse the wiki, or the search field above to find exactly the function you're looking for.
 
-Here are some example links: [RawData](RawData), [http](http).
+## Contributions Welcome!
 
-## Implementation Notes
+Every page has, between the syntax tables and the example code, a **Notes** section.  This is a place for us, the community, to add our own usage notes for any API.  That can include links to related APIs, "gotchas" or surprising functionality, important details, clever ways to apply it, or anything else that will help future users out.
 
-GitHub wiki does not support any sort of folders in identifying pages; every page must have a globally unique filename.  So, even though we sort files into folders under the hood (for our own sanity), we'll name files by these rules:
+Contribute your notes by cloning this wiki, editing the page, and then submitting a PR.  Or you can just open an [Issue](https://github.com/JoeStrout/raylib-miniscript/issues) with a link to the page, and your suggested note, and I'll edit the page for you.
 
-- An "overview" page for any section is just the section name plus ".md", e.g. `http.md`, `RawData.md`, `RMath.md`, etc.
-- Any particular function should be prefixed with whatever class or module it's found in, in actual use, which is `raylib.` for all the standard Raylib functions, or `http.` for the HTTP methods, etc.
-- Link to these with the file name (minus extension), e.g. "http.post" to link to the `http.post` page.
