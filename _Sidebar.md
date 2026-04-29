@@ -1,5 +1,6 @@
 ## Raylib
 
+- [Raylib Types](Raylib_Types)
 - [RMath](RMath)
 - [RShapes](RShapes)
 - [RModels](RModels)
