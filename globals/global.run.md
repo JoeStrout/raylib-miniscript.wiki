@@ -12,3 +12,8 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+run "helpers/setup.ms"   // loads and runs setup.ms in the current interpreter context
+```

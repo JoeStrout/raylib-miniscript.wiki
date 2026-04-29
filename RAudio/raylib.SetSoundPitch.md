@@ -13,3 +13,13 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+sound = raylib.LoadSound("resources/beep.wav")
+raylib.SetSoundPitch sound, 2.0  // double pitch
+raylib.PlaySound sound
+raylib.UnloadSound sound
+raylib.CloseAudioDevice
+```

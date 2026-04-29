@@ -14,3 +14,10 @@ Normalize provided quaternion
 
 ## Notes
 
+## Example
+
+```miniscript
+q = [0, 0, 0, 5]
+n = raylib.QuaternionNormalize(q)
+print raylib.QuaternionLength(n)  // 1
+```

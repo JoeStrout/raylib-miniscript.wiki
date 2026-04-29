@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "RawData"
+data = new RawData
+data.resize 8
+data.setDouble 0, 3.14159265358979
+print data.double(0)   // 3.14159265358979
+```

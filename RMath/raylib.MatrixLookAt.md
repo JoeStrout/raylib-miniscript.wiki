@@ -16,3 +16,11 @@ Get camera look-at matrix (view matrix)
 
 ## Notes
 
+## Example
+
+```miniscript
+eye    = [0, 5, 10]
+target = [0, 0,  0]
+up     = [0, 1,  0]
+view = raylib.MatrixLookAt(eye, target, up)
+```

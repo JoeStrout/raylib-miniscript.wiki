@@ -14,3 +14,12 @@ Checks if a sound is valid (data loaded and buffers initialized)
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+sound = raylib.LoadSound("resources/beep.wav")
+if raylib.IsSoundValid(sound) then print "Sound loaded successfully"
+raylib.UnloadSound sound
+raylib.CloseAudioDevice
+```

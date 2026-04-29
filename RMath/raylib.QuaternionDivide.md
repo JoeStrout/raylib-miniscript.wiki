@@ -15,3 +15,10 @@ Divide two quaternions
 
 ## Notes
 
+## Example
+
+```miniscript
+q1 = raylib.QuaternionFromAxisAngle([0,1,0], 90*(pi/180))
+q2 = raylib.QuaternionFromAxisAngle([0,1,0], 45*(pi/180))
+result = raylib.QuaternionDivide(q1, q2)
+```

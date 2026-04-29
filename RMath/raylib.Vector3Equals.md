@@ -15,3 +15,12 @@ Check whether two given vectors are almost equal
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [1, 2, 3]
+v2 = [1, 2, 3]
+v3 = [1, 2, 4]
+print raylib.Vector3Equals(v1, v2)  // 1 (true)
+print raylib.Vector3Equals(v1, v3)  // 0 (false)
+```

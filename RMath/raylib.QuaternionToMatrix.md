@@ -14,3 +14,9 @@ Get a matrix for a given quaternion
 
 ## Notes
 
+## Example
+
+```miniscript
+q = raylib.QuaternionFromAxisAngle([0,1,0], 45*(pi/180))
+mat = raylib.QuaternionToMatrix(q)
+```

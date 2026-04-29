@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "RawData"
+data = new RawData
+data.resize 16
+print data.len   // 16
+```

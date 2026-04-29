@@ -15,3 +15,11 @@ Get next codepoint in a UTF-8 encoded text, scanning until '\0' is found When an
 
 ## Notes
 
+## Example
+
+```miniscript
+// Get the first codepoint from a UTF-8 string
+result = raylib.GetCodepoint("Hello", null)
+print result.codepoint   // 72 (= 'H')
+print result.bytesProcessed
+```

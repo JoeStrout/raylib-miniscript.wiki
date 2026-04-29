@@ -14,3 +14,9 @@ Get the parent directory of the given path
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+print file.parent("/home/user/docs/report.txt")   // "/home/user/docs"
+```

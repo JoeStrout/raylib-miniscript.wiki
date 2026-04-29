@@ -15,3 +15,9 @@ Copy a file
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+file.copy "data.txt", "data_backup.txt"
+```

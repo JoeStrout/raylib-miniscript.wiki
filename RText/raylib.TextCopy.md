@@ -15,3 +15,10 @@ Copy one string to another, returns bytes copied NOTE: Alternative implementatio
 
 ## Notes
 
+## Example
+
+```miniscript
+// Copy one string to another
+bytesCopied = raylib.TextCopy("destination", "Hello!")
+print bytesCopied  // 6
+```

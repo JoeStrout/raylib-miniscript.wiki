@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+v = raylib.Vector4Zero
+print v  // [0, 0, 0, 0]
+```

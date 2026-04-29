@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "RawData"
+data = new RawData
+data.resize 4
+data.setUshort 0, 60000
+print data.ushort(0)   // 60000
+```

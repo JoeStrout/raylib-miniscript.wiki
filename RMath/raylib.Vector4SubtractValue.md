@@ -15,3 +15,10 @@ Vector4SubtractValue
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [5, 7, 9, 11]
+result = raylib.Vector4SubtractValue(v, 4)
+print result  // [1, 3, 5, 7]
+```

@@ -14,3 +14,13 @@ Check if any music is playing
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+music = raylib.LoadMusicStream("resources/music.ogg")
+raylib.PlayMusicStream music
+print "Music playing: " + raylib.IsMusicStreamPlaying(music)
+raylib.UnloadMusicStream music
+raylib.CloseAudioDevice
+```

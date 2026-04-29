@@ -14,3 +14,12 @@ Checks if wave data is valid (data loaded and parameters)
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+wave = raylib.LoadWave("resources/beep.wav")
+if raylib.IsWaveValid(wave) then print "Wave loaded successfully"
+raylib.UnloadWave wave
+raylib.CloseAudioDevice
+```

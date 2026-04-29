@@ -14,3 +14,14 @@ Clone sound from existing sound data, clone does not own wave data NOTE: Wave da
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+sound = raylib.LoadSound("resources/beep.wav")
+alias = raylib.LoadSoundAlias(sound)
+raylib.PlaySound alias
+raylib.UnloadSoundAlias alias
+raylib.UnloadSound sound
+raylib.CloseAudioDevice
+```

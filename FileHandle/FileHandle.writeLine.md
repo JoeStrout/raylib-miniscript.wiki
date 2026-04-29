@@ -14,3 +14,12 @@ Write a string followed by a newline to the file
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+fh = file.open("log.txt", "w")
+fh.writeLine "first line"
+fh.writeLine "second line"
+fh.close
+```

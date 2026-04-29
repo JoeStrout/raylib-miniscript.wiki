@@ -14,3 +14,11 @@ Load a binary file, returning a RawData object
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+import "RawData"
+data = file.loadRaw("sprite.bin")
+print data.len   // file size in bytes
+```

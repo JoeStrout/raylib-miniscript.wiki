@@ -15,3 +15,11 @@ Calculate angle defined by a two vectors line NOTE: Parameters need to be normal
 
 ## Notes
 
+## Example
+
+```miniscript
+startPt = [0, 0]
+endPt = [1, 0]
+angle = raylib.Vector2LineAngle(startPt, endPt)
+print angle  // 0 (horizontal line pointing right)
+```

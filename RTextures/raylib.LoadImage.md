@@ -14,3 +14,12 @@ Load image from file into CPU memory (RAM)
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("background.png")
+if raylib.IsImageValid(img) then
+    tex = raylib.LoadTextureFromImage(img)
+end if
+raylib.UnloadImage(img)
+```

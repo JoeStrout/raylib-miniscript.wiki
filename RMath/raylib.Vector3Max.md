@@ -15,3 +15,11 @@ Get max value for each pair of components
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [1, 5, 2]
+v2 = [3, 2, 4]
+result = raylib.Vector3Max(v1, v2)
+print result  // [3, 5, 4]
+```

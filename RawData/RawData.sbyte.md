@@ -14,3 +14,12 @@ get signed byte (-128 to 127) at the given byte offset
 
 ## Notes
 
+## Example
+
+```miniscript
+import "RawData"
+data = new RawData
+data.resize 4
+data.setSbyte 0, -1
+print data.sbyte(0)   // -1
+```

@@ -14,3 +14,9 @@ Transposes provided matrix
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.MatrixRotateX(0.3)
+transposed = raylib.MatrixTranspose(mat)
+```

@@ -15,3 +15,10 @@ Subtract vector by float value
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [5, 7, 9]
+result = raylib.Vector3SubtractValue(v, 4)
+print result  // [1, 3, 5]
+```

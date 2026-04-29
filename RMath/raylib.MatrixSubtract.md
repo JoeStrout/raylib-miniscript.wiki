@@ -15,3 +15,11 @@ Subtract two matrices (left - right)
 
 ## Notes
 
+## Example
+
+```miniscript
+a = raylib.MatrixIdentity
+b = raylib.MatrixIdentity
+result = raylib.MatrixSubtract(a, b)
+// Result is the zero matrix (identity minus itself)
+```

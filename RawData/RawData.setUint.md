@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "RawData"
+data = new RawData
+data.resize 4
+data.setUint 0, 3000000000
+print data.uint(0)   // 3000000000
+```

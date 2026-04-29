@@ -14,3 +14,10 @@ Get Vector3 as float array
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 2, 3]
+floats = raylib.Vector3ToFloatV(v)
+print floats  // [1, 2, 3] as a plain list of floats
+```

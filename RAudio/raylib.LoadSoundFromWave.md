@@ -14,3 +14,14 @@ Load sound from wave data NOTE: Wave data must be unallocated manually
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+wave = raylib.LoadWave("resources/beep.wav")
+sound = raylib.LoadSoundFromWave(wave)
+raylib.PlaySound sound
+raylib.UnloadSound sound
+raylib.UnloadWave wave
+raylib.CloseAudioDevice
+```

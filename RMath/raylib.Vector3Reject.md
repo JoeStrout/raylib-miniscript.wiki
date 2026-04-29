@@ -15,3 +15,11 @@ Vector3Reject
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [3, 4, 0]
+onto = [1, 0, 0]  // reject from the X axis (remove X component)
+result = raylib.Vector3Reject(v, onto)
+print result  // [0, 4, 0]
+```

@@ -13,3 +13,16 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+stream = raylib.LoadAudioStream(44100, 32, 1)
+raylib.PlayAudioStream stream
+// each frame, when buffer needs refill:
+if raylib.IsAudioStreamProcessed(stream) then
+    raylib.UpdateAudioStream stream, audioData
+end if
+raylib.UnloadAudioStream stream
+raylib.CloseAudioDevice
+```

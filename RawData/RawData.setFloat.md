@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "RawData"
+data = new RawData
+data.resize 4
+data.setFloat 0, 3.14
+print data.float(0)   // approximately 3.14
+```

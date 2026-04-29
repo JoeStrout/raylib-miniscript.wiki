@@ -15,3 +15,13 @@ Get color with brightness correction, brightness factor goes from -1.0f to 1.0f
 
 ## Notes
 
+## Example
+
+```miniscript
+// Brighten red by 50%
+brighter = raylib.ColorBrightness(raylib.RED, 0.5)
+print brighter
+// Darken it
+darker = raylib.ColorBrightness(raylib.RED, -0.5)
+print darker
+```

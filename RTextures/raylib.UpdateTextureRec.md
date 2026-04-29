@@ -14,3 +14,14 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+tex = raylib.LoadTexture("sprite.png")
+rec = {x:0, y:0, width:32, height:32}
+// RGBA data for the 32x32 region (all red)
+pixels = char(255) + char(0) + char(0) + char(255)
+pixels = pixels * (32 * 32)
+raylib.UpdateTextureRec(tex, rec, pixels)
+raylib.UnloadTexture(tex)
+```

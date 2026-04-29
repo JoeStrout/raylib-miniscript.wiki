@@ -12,3 +12,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+vol = raylib.GetMasterVolume
+print "Master volume: " + vol
+raylib.CloseAudioDevice
+```

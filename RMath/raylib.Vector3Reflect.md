@@ -15,3 +15,11 @@ Calculate reflected vector to normal
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, -1, 0]       // incoming direction
+normal = [0, 1, 0]   // surface normal pointing up
+result = raylib.Vector3Reflect(v, normal)
+print result  // [1, 1, 0]
+```

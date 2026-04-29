@@ -15,3 +15,10 @@ Vector4AddValue
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 2, 3, 4]
+result = raylib.Vector4AddValue(v, 10)
+print result  // [11, 12, 13, 14]
+```

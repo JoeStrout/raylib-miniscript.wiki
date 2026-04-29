@@ -13,3 +13,13 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+music = raylib.LoadMusicStream("resources/music.ogg")
+raylib.PlayMusicStream music
+raylib.SeekMusicStream music, 30  // jump to 30 seconds in
+raylib.UnloadMusicStream music
+raylib.CloseAudioDevice
+```

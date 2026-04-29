@@ -16,3 +16,11 @@ Normalize input value within input range
 
 ## Notes
 
+## Example
+
+```miniscript
+// Map a health value (0-200) to the 0-1 range
+health = 150
+t = raylib.Normalize(health, 0, 200)
+print t  // 0.75
+```

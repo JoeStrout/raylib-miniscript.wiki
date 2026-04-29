@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "RawData"
+data = new RawData
+data.resize 4
+data.setInt 0, 123456
+print data.int(0)   // 123456
+```

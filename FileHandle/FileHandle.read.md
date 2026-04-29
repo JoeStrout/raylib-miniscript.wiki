@@ -14,3 +14,12 @@ Read up to byteCount bytes from the file (or all remaining if -1)
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+fh = file.open("data.txt", "r")
+chunk = fh.read(4)   // read 4 bytes as a string
+print chunk
+fh.close
+```

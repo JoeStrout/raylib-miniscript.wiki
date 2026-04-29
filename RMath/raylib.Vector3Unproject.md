@@ -16,3 +16,13 @@ Projects a Vector3 from screen space into object space NOTE: Self-contained func
 
 ## Notes
 
+## Example
+
+```miniscript
+// Unproject a screen-space point into world space
+source = [400, 300, 0]       // screen position + depth
+projection = raylib.MatrixIdentity
+view = raylib.MatrixIdentity
+result = raylib.Vector3Unproject(source, projection, view)
+print result
+```

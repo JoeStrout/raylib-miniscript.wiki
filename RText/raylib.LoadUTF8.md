@@ -14,3 +14,12 @@ Encode text codepoint into UTF-8 text REQUIRES: memcpy() WARNING: Allocated memo
 
 ## Notes
 
+## Example
+
+```miniscript
+// Convert a list of codepoints back into a UTF-8 string
+codepoints = [72, 101, 108, 108, 111]  // "Hello"
+s = raylib.LoadUTF8(codepoints)
+print s  // "Hello"
+raylib.UnloadUTF8(s)
+```

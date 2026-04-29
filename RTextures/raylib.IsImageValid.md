@@ -14,3 +14,12 @@ Check if an image is ready
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.LoadImage("sprite.png")
+if raylib.IsImageValid(img) then
+    print "Image loaded successfully"
+    raylib.UnloadImage(img)
+end if
+```

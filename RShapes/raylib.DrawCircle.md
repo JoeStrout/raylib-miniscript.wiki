@@ -15,3 +15,8 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.DrawCircle(400, 300, 50, raylib.RED)
+```

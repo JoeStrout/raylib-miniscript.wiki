@@ -14,3 +14,10 @@ Get the trace of the matrix (sum of the values along the diagonal)
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.MatrixIdentity
+t = raylib.MatrixTrace(mat)
+print t  // 4 (sum of diagonal of 4x4 identity)
+```

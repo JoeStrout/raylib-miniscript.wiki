@@ -14,3 +14,10 @@ Normalize provided vector
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [3, 4]
+result = raylib.Vector2Normalize(v)
+print result  // [0.6, 0.8]
+```

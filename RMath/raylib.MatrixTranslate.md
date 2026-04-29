@@ -16,3 +16,9 @@ Get translation matrix
 
 ## Notes
 
+## Example
+
+```miniscript
+// Move an object 5 units along X and 3 units along Y
+t = raylib.MatrixTranslate(5, 3, 0)
+```

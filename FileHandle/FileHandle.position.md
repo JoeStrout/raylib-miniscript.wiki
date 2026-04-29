@@ -12,3 +12,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+fh = file.open("data.txt", "r")
+fh.read 10   // advance 10 bytes
+print fh.position   // 10
+fh.close
+```

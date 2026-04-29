@@ -10,3 +10,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+// ... use audio ...
+raylib.CloseAudioDevice
+```

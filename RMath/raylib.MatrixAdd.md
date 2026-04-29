@@ -15,3 +15,11 @@ Add two matrices
 
 ## Notes
 
+## Example
+
+```miniscript
+a = raylib.MatrixIdentity
+b = raylib.MatrixIdentity
+result = raylib.MatrixAdd(a, b)
+// Each diagonal element is now 2 (identity + identity)
+```

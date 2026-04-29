@@ -14,3 +14,10 @@ Compute matrix determinant
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.MatrixIdentity
+d = raylib.MatrixDeterminant(mat)
+print d  // 1 (determinant of identity matrix)
+```

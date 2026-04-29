@@ -16,3 +16,8 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.DrawEllipse(400, 300, 120, 60, raylib.YELLOW)
+```

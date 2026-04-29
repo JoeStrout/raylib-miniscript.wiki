@@ -15,3 +15,10 @@ Add quaternion and float value
 
 ## Notes
 
+## Example
+
+```miniscript
+q = [0, 0, 0, 1]
+result = raylib.QuaternionAddValue(q, 0.5)
+// Each component of q has 0.5 added to it
+```

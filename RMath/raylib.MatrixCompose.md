@@ -16,3 +16,11 @@ Compose a transformation matrix from rotational, translational and scaling compo
 
 ## Notes
 
+## Example
+
+```miniscript
+translation = [1, 2, 3]
+rotation = raylib.QuaternionIdentity
+scale = [1, 1, 1]
+mat = raylib.MatrixCompose(translation, rotation, scale)
+```

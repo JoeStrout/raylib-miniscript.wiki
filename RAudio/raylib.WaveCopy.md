@@ -14,3 +14,13 @@ Copy a wave to a new wave
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+wave = raylib.LoadWave("resources/beep.wav")
+copy = raylib.WaveCopy(wave)
+raylib.UnloadWave copy
+raylib.UnloadWave wave
+raylib.CloseAudioDevice
+```

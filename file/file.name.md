@@ -14,3 +14,9 @@ Get the filename (last path component) of a path string
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+print file.name("/home/user/docs/report.txt")   // "report.txt"
+```

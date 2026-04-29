@@ -15,3 +15,11 @@ Subtract two vectors
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [5, 7, 9]
+v2 = [1, 2, 3]
+result = raylib.Vector3Subtract(v1, v2)
+print result  // [4, 5, 6]
+```

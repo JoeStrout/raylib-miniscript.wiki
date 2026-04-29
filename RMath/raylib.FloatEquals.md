@@ -15,3 +15,11 @@ Check whether two given floats are almost equal
 
 ## Notes
 
+## Example
+
+```miniscript
+a = 0.1 + 0.2
+b = 0.3
+print raylib.FloatEquals(a, b)  // 1 (true — within epsilon)
+print raylib.FloatEquals(1.0, 2.0)  // 0 (false)
+```

@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+counts = resourceCounts
+print counts   // e.g. {Image: 0, Texture: 2, Font: 1, Sound: 0, ...}
+```

@@ -16,3 +16,10 @@ Get text between two strings
 
 ## Notes
 
+## Example
+
+```miniscript
+// Extract the text between two delimiter strings
+result = raylib.GetTextBetween("Hello [World] Goodbye", "[", "]")
+print result  // "World"
+```

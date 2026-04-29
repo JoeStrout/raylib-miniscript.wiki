@@ -14,3 +14,10 @@ Negate provided vector (invert direction)
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, -2, 3]
+result = raylib.Vector3Negate(v)
+print result  // [-1, 2, -3]
+```

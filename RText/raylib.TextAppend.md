@@ -15,3 +15,10 @@ Append text at specific position and move cursor WARNING: It's up to the user to
 
 ## Notes
 
+## Example
+
+```miniscript
+// Append " World" to "Hello"
+result = raylib.TextAppend("Hello", " World")
+print result  // "Hello World"
+```

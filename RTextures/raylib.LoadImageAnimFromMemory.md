@@ -16,3 +16,13 @@ Load animated image data  - Image.data buffer includes all frames: [image#0][ima
 
 ## Notes
 
+## Example
+
+```miniscript
+data = file.open("explosion.gif").read
+result = raylib.LoadImageAnimFromMemory(".gif", data)
+print "Frames: " + result.frames
+if raylib.IsImageValid(result.image) then
+    raylib.UnloadImage(result.image)
+end if
+```

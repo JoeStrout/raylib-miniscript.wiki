@@ -14,3 +14,10 @@ Calculate vector square length
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 2, 2]
+lenSqr = raylib.Vector3LengthSqr(v)
+print lenSqr  // 9
+```

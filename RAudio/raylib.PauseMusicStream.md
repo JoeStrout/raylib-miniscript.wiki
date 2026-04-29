@@ -12,3 +12,13 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+music = raylib.LoadMusicStream("resources/music.ogg")
+raylib.PlayMusicStream music
+raylib.PauseMusicStream music
+raylib.UnloadMusicStream music
+raylib.CloseAudioDevice
+```

@@ -16,3 +16,10 @@ Calculate linear interpolation between two floats
 
 ## Notes
 
+## Example
+
+```miniscript
+// Interpolate halfway between 0 and 100
+mid = raylib.Lerp(0, 100, 0.5)
+print mid  // 50
+```

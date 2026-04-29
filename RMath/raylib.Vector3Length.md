@@ -14,3 +14,10 @@ Calculate vector length
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 2, 2]
+len = raylib.Vector3Length(v)
+print len  // 3
+```

@@ -17,3 +17,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw text with a custom font loaded from file
+font = raylib.LoadFont("resources/myfont.ttf")
+if raylib.IsFontValid(font) then
+    raylib.DrawTextEx(font, "Hello!", [100, 200], 32, 2, raylib.WHITE)
+end if
+```

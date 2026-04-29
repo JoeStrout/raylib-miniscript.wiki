@@ -14,3 +14,12 @@ Get list of file and directory names in the given directory
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+names = file.children(".")
+for n in names
+    print n
+end for
+```

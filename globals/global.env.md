@@ -10,3 +10,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+envMap = env
+print envMap["PATH"]   // prints the system PATH environment variable
+```

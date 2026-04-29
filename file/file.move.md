@@ -15,3 +15,9 @@ Move (rename) a file or directory
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+file.move "old_name.txt", "new_name.txt"
+```

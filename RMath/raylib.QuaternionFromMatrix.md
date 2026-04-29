@@ -14,3 +14,9 @@ Get a quaternion for a given rotation matrix
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.MatrixRotateY(45 * (pi / 180))
+q = raylib.QuaternionFromMatrix(mat)
+```

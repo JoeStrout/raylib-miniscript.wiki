@@ -15,3 +15,10 @@ Write a list of strings (or a single string) to a text file
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+lines = ["line one", "line two", "line three"]
+file.writeLines "output.txt", lines
+```

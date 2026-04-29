@@ -14,3 +14,10 @@ Vector4LengthSqr
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 2, 2, 0]
+lenSqr = raylib.Vector4LengthSqr(v)
+print lenSqr  // 9
+```

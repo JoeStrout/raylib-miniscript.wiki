@@ -13,3 +13,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+tex = raylib.LoadTexture("sprite.png")
+// Build raw RGBA pixel data and push it to the GPU
+pixels = char(255) * 4 * tex.width * tex.height  // all white
+raylib.UpdateTexture(tex, pixels)
+raylib.UnloadTexture(tex)
+```

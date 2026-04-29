@@ -14,3 +14,14 @@ Load samples data from wave as a floats array NOTE 1: Returned sample values are
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+wave = raylib.LoadWave("resources/beep.wav")
+samples = raylib.LoadWaveSamples(wave)
+print "Sample count: " + samples.len
+raylib.UnloadWaveSamples samples
+raylib.UnloadWave wave
+raylib.CloseAudioDevice
+```

@@ -16,3 +16,11 @@ Calculate linear interpolation between two vectors
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [0, 0, 0, 0]
+v2 = [10, 20, 30, 40]
+result = raylib.Vector4Lerp(v1, v2, 0.5)
+print result  // [5, 10, 15, 20]
+```

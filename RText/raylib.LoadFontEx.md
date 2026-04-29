@@ -17,3 +17,13 @@ Load Font from TTF or BDF font file with generation parameters NOTE: You can pas
 
 ## Notes
 
+## Example
+
+```miniscript
+// Load a TTF font at 48px with the default character set
+font = raylib.LoadFontEx("resources/myfont.ttf", 48, null, 0)
+if raylib.IsFontValid(font) then
+    raylib.DrawTextEx(font, "Big text!", [50, 100], 48, 2, raylib.WHITE)
+    raylib.UnloadFont(font)
+end if
+```

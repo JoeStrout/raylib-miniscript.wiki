@@ -15,3 +15,12 @@ get UTF-8 string from the given byte offset (bytes=-1 reads to end)
 
 ## Notes
 
+## Example
+
+```miniscript
+import "RawData"
+data = new RawData
+data.resize 16
+data.setUtf8 0, "hello"
+print data.utf8(0, 5)   // "hello"
+```

@@ -15,3 +15,10 @@ Scale quaternion by float value
 
 ## Notes
 
+## Example
+
+```miniscript
+q = raylib.QuaternionIdentity
+scaled = raylib.QuaternionScale(q, 2.0)
+// Each component multiplied by 2
+```

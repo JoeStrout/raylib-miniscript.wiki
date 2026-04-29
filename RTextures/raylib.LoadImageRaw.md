@@ -18,3 +18,13 @@ Load an image from RAW file data
 
 ## Notes
 
+## Example
+
+```miniscript
+// Load a 64x64 RGBA raw file with no header
+img = raylib.LoadImageRaw("pixels.raw", 64, 64, raylib.PIXELFORMAT_UNCOMPRESSED_R8G8B8A8, 0)
+if raylib.IsImageValid(img) then
+    tex = raylib.LoadTextureFromImage(img)
+end if
+raylib.UnloadImage(img)
+```

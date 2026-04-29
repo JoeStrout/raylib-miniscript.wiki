@@ -15,3 +15,11 @@ Get glyph rectangle in font atlas for a codepoint (unicode character) NOTE: If c
 
 ## Notes
 
+## Example
+
+```miniscript
+// Get the atlas rectangle for the character 'A' (codepoint 65)
+font = raylib.GetFontDefault
+rec = raylib.GetGlyphAtlasRec(font, 65)
+print rec.x, rec.y, rec.width, rec.height
+```

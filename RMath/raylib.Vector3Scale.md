@@ -15,3 +15,10 @@ Multiply vector by scalar
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 2, 3]
+result = raylib.Vector3Scale(v, 3)
+print result  // [3, 6, 9]
+```

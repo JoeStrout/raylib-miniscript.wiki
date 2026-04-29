@@ -14,3 +14,13 @@ Get whether a file or directory exists at the given path
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+if file.exists("data.txt") then
+    print "found it"
+else
+    print "not found"
+end if
+```

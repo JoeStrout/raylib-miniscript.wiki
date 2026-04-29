@@ -16,3 +16,12 @@ Compute the direction of a refracted ray v: normalized direction of the incoming
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [0, -1]      // normalized incoming ray (straight down)
+n = [0, 1]       // surface normal pointing up
+r = 0.9          // ratio of refractive indices
+result = raylib.Vector2Refract(v, n, r)
+print result
+```

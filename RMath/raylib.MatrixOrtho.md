@@ -19,3 +19,9 @@ Get orthographic projection matrix
 
 ## Notes
 
+## Example
+
+```miniscript
+// Orthographic projection for a 2D view covering 0-800 x 0-600
+proj = raylib.MatrixOrtho(0, 800, 600, 0, -1, 1)
+```

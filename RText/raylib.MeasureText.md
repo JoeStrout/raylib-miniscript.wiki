@@ -15,3 +15,12 @@ Measure string width for default font
 
 ## Notes
 
+## Example
+
+```miniscript
+// Centre text horizontally on a 800-pixel-wide window
+screenW = 800
+msg = "Game Over"
+w = raylib.MeasureText(msg, 40)
+raylib.DrawText(msg, (screenW - w) / 2, 300, 40, raylib.RED)
+```

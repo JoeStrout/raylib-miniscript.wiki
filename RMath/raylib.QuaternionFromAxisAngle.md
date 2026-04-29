@@ -15,3 +15,11 @@ Get rotation quaternion for an angle and axis NOTE: Angle must be provided in ra
 
 ## Notes
 
+## Example
+
+```miniscript
+// 90-degree rotation around the Y axis
+axis = [0, 1, 0]
+angle = 90 * (pi / 180)
+q = raylib.QuaternionFromAxisAngle(axis, angle)
+```

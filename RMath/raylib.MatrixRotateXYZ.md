@@ -14,3 +14,10 @@ Get xyz-rotation matrix NOTE: Angle must be provided in radians
 
 ## Notes
 
+## Example
+
+```miniscript
+// Rotate 10° around X, 45° around Y, 30° around Z (in radians)
+angles = [10*(pi/180), 45*(pi/180), 30*(pi/180)]
+r = raylib.MatrixRotateXYZ(angles)
+```

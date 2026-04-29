@@ -17,3 +17,10 @@ Check the collision between two lines defined by two points each, returns collis
 
 ## Notes
 
+## Example
+
+```miniscript
+// result is [hit, collisionPoint] where hit is 0 or 1
+result = raylib.CheckCollisionLines([0, 100], [400, 100], [200, 0], [200, 300])
+if result[0] then print "Lines cross at: " + result[1]
+```

@@ -18,3 +18,12 @@ CreateWave
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+wave = raylib.CreateWave(1, 44100, 16)
+if raylib.IsWaveValid(wave) then print "Wave created successfully"
+raylib.UnloadWave wave
+raylib.CloseAudioDevice
+```

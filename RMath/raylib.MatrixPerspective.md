@@ -17,3 +17,10 @@ Get perspective projection matrix NOTE: Fovy angle must be provided in radians
 
 ## Notes
 
+## Example
+
+```miniscript
+// 60-degree field-of-view perspective with 16:9 aspect ratio
+fovY = 60 * (pi / 180)
+proj = raylib.MatrixPerspective(fovY, 16/9, 0.1, 1000)
+```

@@ -15,3 +15,10 @@ MatrixMultiplyValue
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.MatrixIdentity
+scaled = raylib.MatrixMultiplyValue(mat, 2.0)
+// Every element of the identity matrix is multiplied by 2
+```

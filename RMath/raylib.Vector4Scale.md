@@ -15,3 +15,10 @@ Vector4Scale
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 2, 3, 4]
+result = raylib.Vector4Scale(v, 3)
+print result  // [3, 6, 9, 12]
+```

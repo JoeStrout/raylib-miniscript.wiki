@@ -15,3 +15,10 @@ Find first text occurrence within a string REQUIRES: strstr()
 
 ## Notes
 
+## Example
+
+```miniscript
+// Find the byte index of "World" within a string
+idx = raylib.TextFindIndex("Hello World", "World")
+print idx  // 6
+```

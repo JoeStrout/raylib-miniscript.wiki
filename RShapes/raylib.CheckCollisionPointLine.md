@@ -17,3 +17,10 @@ Check if point belongs to line created between two points [p1] and [p2] with def
 
 ## Notes
 
+## Example
+
+```miniscript
+// Check if a point is within 5 pixels of the line
+hit = raylib.CheckCollisionPointLine([205, 150], [100, 100], [300, 200], 5)
+if hit then print "Point is near the line!"
+```

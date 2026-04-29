@@ -17,3 +17,14 @@ Compute barycenter coordinates (u, v, w) for point p with respect to triangle (a
 
 ## Notes
 
+## Example
+
+```miniscript
+// Point at the centroid of the triangle
+a = [0, 0, 0]
+b = [3, 0, 0]
+c = [0, 3, 0]
+p = [1, 1, 0]
+bary = raylib.Vector3Barycenter(p, a, b, c)
+print bary  // barycentric coordinates of p in triangle abc
+```

@@ -14,3 +14,10 @@ Vector4Length
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 2, 2, 0]
+len = raylib.Vector4Length(v)
+print len  // 3
+```

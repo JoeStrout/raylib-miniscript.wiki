@@ -15,3 +15,15 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+wave = raylib.LoadWave("resources/beep.wav")
+raylib.WaveFormat wave, 44100, 16, 2  // convert to 44100 Hz, 16-bit, stereo
+sound = raylib.LoadSoundFromWave(wave)
+raylib.PlaySound sound
+raylib.UnloadSound sound
+raylib.UnloadWave wave
+raylib.CloseAudioDevice
+```

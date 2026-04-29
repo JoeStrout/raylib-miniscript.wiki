@@ -14,3 +14,10 @@ Get z-rotation matrix NOTE: Angle must be provided in radians
 
 ## Notes
 
+## Example
+
+```miniscript
+// Rotate 45 degrees around the Z axis
+angle = 45 * (pi / 180)
+r = raylib.MatrixRotateZ(angle)
+```

@@ -15,3 +15,10 @@ Add two quaternions
 
 ## Notes
 
+## Example
+
+```miniscript
+q1 = [0, 0, 0, 1]
+q2 = [0.1, 0, 0, 0]
+result = raylib.QuaternionAdd(q1, q2)
+```

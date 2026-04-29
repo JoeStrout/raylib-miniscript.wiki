@@ -14,3 +14,9 @@ Create a directory at the given path
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+if not file.exists("output") then file.makedir "output"
+```

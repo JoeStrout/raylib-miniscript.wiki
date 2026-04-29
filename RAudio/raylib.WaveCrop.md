@@ -14,3 +14,15 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+wave = raylib.LoadWave("resources/beep.wav")
+raylib.WaveCrop wave, 0, 4000  // keep only first 4000 frames
+sound = raylib.LoadSoundFromWave(wave)
+raylib.PlaySound sound
+raylib.UnloadSound sound
+raylib.UnloadWave wave
+raylib.CloseAudioDevice
+```

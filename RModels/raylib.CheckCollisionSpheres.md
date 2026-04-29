@@ -17,3 +17,11 @@ Check collision between two spheres
 
 ## Notes
 
+## Example
+
+```miniscript
+c1 = [0, 0, 0]
+c2 = [1.5, 0, 0]
+hit = raylib.CheckCollisionSpheres(c1, 1.0, c2, 1.0)
+if hit then print "Spheres overlap!" else print "No collision."
+```

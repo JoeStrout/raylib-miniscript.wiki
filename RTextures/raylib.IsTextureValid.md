@@ -14,3 +14,12 @@ Check if a texture is valid (loaded in GPU)
 
 ## Notes
 
+## Example
+
+```miniscript
+tex = raylib.LoadTexture("sprite.png")
+if raylib.IsTextureValid(tex) then
+    print "Texture loaded successfully"
+    raylib.UnloadTexture(tex)
+end if
+```

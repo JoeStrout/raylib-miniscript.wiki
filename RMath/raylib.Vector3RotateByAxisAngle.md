@@ -16,3 +16,12 @@ Rotates a vector around an axis
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 0, 0]
+axis = [0, 1, 0]   // rotate around Y axis
+angle = pi / 2     // 90 degrees
+result = raylib.Vector3RotateByAxisAngle(v, axis, angle)
+print result  // approximately [0, 0, -1]
+```

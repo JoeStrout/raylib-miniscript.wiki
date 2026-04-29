@@ -15,3 +15,11 @@ Calculate two vectors dot product
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [1, 0]
+v2 = [0, 1]
+dot = raylib.Vector2DotProduct(v1, v2)
+print dot  // 0 (perpendicular vectors)
+```

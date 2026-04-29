@@ -14,3 +14,10 @@ Invert the given vector
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [2, 4, 8]
+result = raylib.Vector3Invert(v)
+print result  // [0.5, 0.25, 0.125]
+```

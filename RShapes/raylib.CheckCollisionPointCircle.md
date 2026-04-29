@@ -16,3 +16,10 @@ Check if point is inside circle
 
 ## Notes
 
+## Example
+
+```miniscript
+mousePos = raylib.GetMousePosition
+hit = raylib.CheckCollisionPointCircle(mousePos, [200, 200], 50)
+if hit then print "Mouse is inside the circle!"
+```

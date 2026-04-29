@@ -15,3 +15,11 @@ Get two matrix multiplication NOTE: When multiplying matrices... the order matte
 
 ## Notes
 
+## Example
+
+```miniscript
+// Combine a translation and a rotation
+t = raylib.MatrixTranslate(5, 0, 0)
+r = raylib.MatrixRotateY(0.5)
+combined = raylib.MatrixMultiply(t, r)
+```

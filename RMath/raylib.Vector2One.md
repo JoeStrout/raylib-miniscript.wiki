@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+v = raylib.Vector2One
+print v  // [1, 1]
+```

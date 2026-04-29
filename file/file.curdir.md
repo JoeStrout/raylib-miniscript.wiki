@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+print file.curdir   // e.g. "/home/user/projects/mygame"
+```

@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+errorCode = 0
+// ... do work; set errorCode on failure ...
+if errorCode != 0 then exit errorCode
+```

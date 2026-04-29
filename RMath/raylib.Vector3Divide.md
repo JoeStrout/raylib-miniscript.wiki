@@ -15,3 +15,11 @@ Divide vector by vector
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [6, 9, 12]
+v2 = [2, 3, 4]
+result = raylib.Vector3Divide(v1, v2)
+print result  // [3, 3, 3]
+```

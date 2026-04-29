@@ -14,3 +14,10 @@ Get total number of characters(codepoints) in a UTF-8 encoded text, until '\0' i
 
 ## Notes
 
+## Example
+
+```miniscript
+// Count the number of codepoints in a UTF-8 string
+count = raylib.GetCodepointCount("Hello!")
+print count  // 6
+```

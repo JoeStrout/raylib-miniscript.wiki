@@ -15,3 +15,11 @@ Transform a vector by quaternion rotation
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 0, 0]
+q = [0, 0, 0, 1]   // identity quaternion (no rotation)
+result = raylib.Vector3RotateByQuaternion(v, q)
+print result  // [1, 0, 0]
+```

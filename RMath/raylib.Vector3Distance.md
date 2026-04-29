@@ -15,3 +15,11 @@ Calculate distance between two vectors
 
 ## Notes
 
+## Example
+
+```miniscript
+a = [0, 0, 0]
+b = [1, 2, 2]
+dist = raylib.Vector3Distance(a, b)
+print dist  // 3
+```

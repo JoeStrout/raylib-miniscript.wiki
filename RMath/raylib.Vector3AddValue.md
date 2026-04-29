@@ -15,3 +15,10 @@ Add vector and float value
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 2, 3]
+result = raylib.Vector3AddValue(v, 10)
+print result  // [11, 12, 13]
+```

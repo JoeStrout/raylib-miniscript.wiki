@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "stringUtil"   // loads stringUtil from MS_IMPORT_PATH
+print "hello world".upper   // stringUtil adds .upper to strings
+```

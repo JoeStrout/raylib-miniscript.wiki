@@ -16,3 +16,10 @@ Clamp float value
 
 ## Notes
 
+## Example
+
+```miniscript
+speed = 15
+speed = raylib.Clamp(speed, 0, 10)
+print speed  // 10
+```

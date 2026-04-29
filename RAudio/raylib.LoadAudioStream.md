@@ -16,3 +16,12 @@ Load audio stream (to stream audio pcm data)
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+stream = raylib.LoadAudioStream(44100, 32, 1)
+if raylib.IsAudioStreamValid(stream) then print "Stream ready"
+raylib.UnloadAudioStream stream
+raylib.CloseAudioDevice
+```

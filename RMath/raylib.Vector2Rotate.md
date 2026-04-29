@@ -15,3 +15,11 @@ Rotate vector by angle
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 0]
+angle = pi / 2   // 90 degrees in radians
+result = raylib.Vector2Rotate(v, angle)
+print result  // approximately [0, 1]
+```

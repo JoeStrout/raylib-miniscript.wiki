@@ -14,3 +14,10 @@ Get x-rotation matrix NOTE: Angle must be provided in radians
 
 ## Notes
 
+## Example
+
+```miniscript
+// Rotate 30 degrees around the X axis
+angle = 30 * (pi / 180)
+r = raylib.MatrixRotateX(angle)
+```

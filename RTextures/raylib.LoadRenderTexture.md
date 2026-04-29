@@ -15,3 +15,14 @@ Load texture for rendering (framebuffer) NOTE: Render texture is loaded by defau
 
 ## Notes
 
+## Example
+
+```miniscript
+rt = raylib.LoadRenderTexture(800, 600)
+if raylib.IsRenderTextureValid(rt) then
+    raylib.BeginTextureMode(rt)
+    raylib.ClearBackground(raylib.BLACK)
+    raylib.EndTextureMode
+end if
+raylib.UnloadRenderTexture(rt)
+```

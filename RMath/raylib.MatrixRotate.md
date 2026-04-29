@@ -15,3 +15,11 @@ Create rotation matrix from axis and angle NOTE: Angle should be provided in rad
 
 ## Notes
 
+## Example
+
+```miniscript
+// Rotate 45 degrees around the Z axis
+axis = [0, 0, 1]
+angle = 45 * (pi / 180)
+r = raylib.MatrixRotate(axis, angle)
+```

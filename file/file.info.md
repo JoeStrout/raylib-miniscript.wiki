@@ -14,3 +14,11 @@ Get a map of info (path, isDirectory, size, date) about the given path
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+info = file.info("data.txt")
+print info.size        // file size in bytes
+print info.isDirectory // 0 for files, 1 for directories
+```

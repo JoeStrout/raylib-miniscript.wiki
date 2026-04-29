@@ -14,3 +14,11 @@ Decompose a transformation matrix into its rotational, translational and scaling
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.MatrixTranslate(5, 0, 0)
+parts = raylib.MatrixDecompose(mat)
+print parts.translation  // [5, 0, 0]
+print parts.scale        // [1, 1, 1]
+```

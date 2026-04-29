@@ -14,3 +14,9 @@ Computes the length of a quaternion
 
 ## Notes
 
+## Example
+
+```miniscript
+q = raylib.QuaternionIdentity
+print raylib.QuaternionLength(q)  // 1 (identity is already unit length)
+```

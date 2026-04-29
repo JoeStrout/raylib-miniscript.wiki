@@ -15,3 +15,11 @@ Vector4Add
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [1, 2, 3, 4]
+v2 = [5, 6, 7, 8]
+result = raylib.Vector4Add(v1, v2)
+print result  // [6, 8, 10, 12]
+```

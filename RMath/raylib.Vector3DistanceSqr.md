@@ -15,3 +15,11 @@ Calculate square distance between two vectors
 
 ## Notes
 
+## Example
+
+```miniscript
+a = [0, 0, 0]
+b = [1, 2, 2]
+distSqr = raylib.Vector3DistanceSqr(a, b)
+print distSqr  // 9
+```

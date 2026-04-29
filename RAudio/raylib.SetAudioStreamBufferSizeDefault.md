@@ -12,3 +12,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+raylib.SetAudioStreamBufferSizeDefault 4096
+stream = raylib.LoadAudioStream(44100, 32, 1)
+raylib.UnloadAudioStream stream
+raylib.CloseAudioDevice
+```

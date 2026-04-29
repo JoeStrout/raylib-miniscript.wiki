@@ -12,3 +12,14 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+music = raylib.LoadMusicStream("resources/music.ogg")
+raylib.PlayMusicStream music
+// call every frame while music is playing:
+raylib.UpdateMusicStream music
+raylib.UnloadMusicStream music
+raylib.CloseAudioDevice
+```

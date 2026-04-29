@@ -15,3 +15,11 @@ Calculate two vectors cross product
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [1, 0, 0]
+v2 = [0, 1, 0]
+cross = raylib.Vector3CrossProduct(v1, v2)
+print cross  // [0, 0, 1] (Z-axis)
+```

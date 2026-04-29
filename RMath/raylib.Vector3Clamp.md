@@ -16,3 +16,12 @@ Clamp the components of the vector between min and max values specified by the g
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [5, -2, 3]
+minV = [0, 0, 0]
+maxV = [4, 4, 4]
+result = raylib.Vector3Clamp(v, minV, maxV)
+print result  // [4, 0, 3]
+```

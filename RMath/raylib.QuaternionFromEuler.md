@@ -16,3 +16,9 @@ Get the quaternion equivalent to Euler angles NOTE: Rotation order is ZYX
 
 ## Notes
 
+## Example
+
+```miniscript
+// 30° pitch, 45° yaw, 0° roll (in radians)
+q = raylib.QuaternionFromEuler(30*(pi/180), 45*(pi/180), 0)
+```

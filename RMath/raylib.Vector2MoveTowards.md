@@ -16,3 +16,11 @@ Move Vector towards target
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [0, 0]
+target = [10, 0]
+result = raylib.Vector2MoveTowards(v, target, 3)
+print result  // [3, 0]
+```

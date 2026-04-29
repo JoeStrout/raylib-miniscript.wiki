@@ -16,3 +16,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Inside BeginMode3D / EndMode3D:
+raylib.DrawCube([0,0,0], 2, 2, 2, raylib.RED)
+```

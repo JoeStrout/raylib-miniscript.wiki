@@ -14,3 +14,12 @@ Load sound from file NOTE: The entire file is loaded to memory to be played (no-
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+sound = raylib.LoadSound("resources/beep.wav")
+raylib.PlaySound sound
+raylib.UnloadSound sound
+raylib.CloseAudioDevice
+```

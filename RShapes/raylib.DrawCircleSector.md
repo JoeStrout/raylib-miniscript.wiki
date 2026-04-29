@@ -17,3 +17,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Draw a pie-slice from 0 to 270 degrees
+raylib.DrawCircleSector([300, 250], 80, 0, 270, 36, raylib.SKYBLUE)
+```

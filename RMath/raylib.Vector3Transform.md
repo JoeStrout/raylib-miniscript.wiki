@@ -15,3 +15,11 @@ Transforms a Vector3 by a given Matrix
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [1, 0, 0]
+mat = raylib.MatrixIdentity
+result = raylib.Vector3Transform(v, mat)
+print result  // [1, 0, 0] (identity transform, unchanged)
+```

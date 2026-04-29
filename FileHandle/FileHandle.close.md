@@ -12,3 +12,13 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+fh = file.open("data.txt", "r")
+if fh != null then
+    print fh.readLine
+    fh.close
+end if
+```

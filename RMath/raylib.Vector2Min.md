@@ -15,3 +15,11 @@ Get min value for each pair of components
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [1, 5]
+v2 = [3, 2]
+result = raylib.Vector2Min(v1, v2)
+print result  // [1, 2]
+```

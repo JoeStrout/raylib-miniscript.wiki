@@ -15,3 +15,17 @@ Open a file; returns a FileHandle, or null on failure
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+fh = file.open("data.txt", "r")
+if fh == null then
+    print "failed to open file"
+else
+    while not fh.atEnd
+        print fh.readLine
+    end while
+    fh.close
+end if
+```

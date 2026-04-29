@@ -15,3 +15,11 @@ Multiply vector by vector
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [2, 3]
+v2 = [4, 5]
+result = raylib.Vector2Multiply(v1, v2)
+print result  // [8, 15]
+```

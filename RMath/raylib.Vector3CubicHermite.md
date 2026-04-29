@@ -18,3 +18,13 @@ Calculate cubic hermite interpolation between two vectors and their tangents as 
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [0, 0, 0]
+tg1 = [1, 0, 0]
+v2 = [1, 0, 0]
+tg2 = [1, 0, 0]
+result = raylib.Vector3CubicHermite(v1, tg1, v2, tg2, 0.5)
+print result  // interpolated position at t=0.5
+```

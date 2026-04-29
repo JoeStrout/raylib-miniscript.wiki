@@ -14,3 +14,10 @@ Get float array of matrix data
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.MatrixIdentity
+floats = raylib.MatrixToFloatV(mat)
+print floats.len  // 16
+```

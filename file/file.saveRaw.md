@@ -13,3 +13,13 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+import "RawData"
+data = new RawData
+data.resize 4
+data.setInt 0, 42
+file.saveRaw "output.bin", data
+```

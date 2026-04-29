@@ -15,3 +15,11 @@ Calculate the signed angle from v1 to v2, relative to the origin (0, 0) NOTE: Co
 
 ## Notes
 
+## Example
+
+```miniscript
+v1 = [1, 0]
+v2 = [0, 1]
+angle = raylib.Vector2Angle(v1, v2)
+print angle  // approximately 1.5708 (pi/2 radians)
+```

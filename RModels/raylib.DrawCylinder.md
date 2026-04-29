@@ -17,3 +17,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Inside BeginMode3D / EndMode3D:
+raylib.DrawCylinder([0,0,0], 0.5, 0.5, 2.0, 16, raylib.GREEN)
+```

@@ -14,3 +14,12 @@ Load music stream from file
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+music = raylib.LoadMusicStream("resources/music.ogg")
+raylib.PlayMusicStream music
+raylib.UnloadMusicStream music
+raylib.CloseAudioDevice
+```

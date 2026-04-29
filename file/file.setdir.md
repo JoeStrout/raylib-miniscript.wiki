@@ -14,3 +14,10 @@ Change current working directory
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+file.setdir "/home/user/projects"
+print file.curdir   // "/home/user/projects"
+```

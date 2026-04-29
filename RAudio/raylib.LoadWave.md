@@ -14,3 +14,12 @@ Load wave data from file
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+wave = raylib.LoadWave("resources/beep.wav")
+if raylib.IsWaveValid(wave) then print "Wave loaded"
+raylib.UnloadWave wave
+raylib.CloseAudioDevice
+```

@@ -16,3 +16,9 @@ Get scaling matrix
 
 ## Notes
 
+## Example
+
+```miniscript
+// Double the size on X, halve on Y, unchanged on Z
+s = raylib.MatrixScale(2, 0.5, 1)
+```

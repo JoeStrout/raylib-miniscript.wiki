@@ -13,3 +13,13 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+stream = raylib.LoadAudioStream(44100, 32, 1)
+raylib.SetAudioStreamPan stream, 0.0  // pan left
+raylib.PlayAudioStream stream
+raylib.UnloadAudioStream stream
+raylib.CloseAudioDevice
+```

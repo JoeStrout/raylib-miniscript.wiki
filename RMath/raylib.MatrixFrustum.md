@@ -19,3 +19,8 @@ Get perspective projection matrix
 
 ## Notes
 
+## Example
+
+```miniscript
+proj = raylib.MatrixFrustum(-1, 1, -1, 1, 0.1, 100)
+```

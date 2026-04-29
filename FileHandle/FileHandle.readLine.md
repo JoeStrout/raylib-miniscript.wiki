@@ -12,3 +12,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+fh = file.open("data.txt", "r")
+line = fh.readLine
+print line
+fh.close
+```

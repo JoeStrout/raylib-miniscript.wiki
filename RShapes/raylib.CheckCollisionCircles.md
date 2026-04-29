@@ -17,3 +17,9 @@ Check collision between two circles
 
 ## Notes
 
+## Example
+
+```miniscript
+hit = raylib.CheckCollisionCircles([100, 100], 30, [150, 110], 25)
+if hit then print "Circles are overlapping!"
+```

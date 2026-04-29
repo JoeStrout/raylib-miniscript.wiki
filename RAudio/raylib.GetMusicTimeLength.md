@@ -14,3 +14,12 @@ Get music time length (in seconds)
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitAudioDevice
+music = raylib.LoadMusicStream("resources/music.ogg")
+print "Duration: " + raylib.GetMusicTimeLength(music) + " seconds"
+raylib.UnloadMusicStream music
+raylib.CloseAudioDevice
+```

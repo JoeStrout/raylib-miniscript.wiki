@@ -16,3 +16,10 @@ Send an HTTP POST request; returns the response body as a string
 
 ## Notes
 
+## Example
+
+```miniscript
+import "http"
+response = http.post("https://httpbin.org/post", "hello=world", {})
+print response
+```

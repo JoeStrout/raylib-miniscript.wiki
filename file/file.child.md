@@ -15,3 +15,10 @@ Combine a parent path and child name into a single path
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+p = file.child("/home/user", "docs")
+print p   // "/home/user/docs"
+```

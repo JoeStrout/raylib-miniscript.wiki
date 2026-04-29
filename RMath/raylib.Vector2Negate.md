@@ -14,3 +14,10 @@ Negate vector
 
 ## Notes
 
+## Example
+
+```miniscript
+v = [3, -4]
+result = raylib.Vector2Negate(v)
+print result  // [-3, 4]
+```

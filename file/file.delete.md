@@ -14,3 +14,9 @@ Delete a file or empty directory
 
 ## Notes
 
+## Example
+
+```miniscript
+import "file"
+if file.exists("temp.txt") then file.delete "temp.txt"
+```

@@ -15,3 +15,13 @@ Check whether two given quaternions are almost equal
 
 ## Notes
 
+## Example
+
+```miniscript
+q1 = raylib.QuaternionIdentity
+q2 = raylib.QuaternionIdentity
+print raylib.QuaternionEquals(q1, q2)  // 1 (true)
+
+q3 = raylib.QuaternionFromAxisAngle([0,1,0], 45*(pi/180))
+print raylib.QuaternionEquals(q1, q3)  // 0 (false)
+```

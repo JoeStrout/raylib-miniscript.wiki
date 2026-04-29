@@ -15,3 +15,9 @@ Calculate quaternion based on the rotation from one vector to another
 
 ## Notes
 
+## Example
+
+```miniscript
+// Quaternion that rotates from +X to +Y
+q = raylib.QuaternionFromVector3ToVector3([1,0,0], [0,1,0])
+```
