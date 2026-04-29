@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+text = raylib.LoadFileText("readme.txt")
+print text
+raylib.UnloadFileText text
+```

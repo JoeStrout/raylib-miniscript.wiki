@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+proj = raylib.rlGetMatrixProjection()
+print proj
+```

@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(60, 40, raylib.RED)
+raylib.ImageToPOT img, raylib.BLACK   // pads to 64x64
+raylib.UnloadImage img
+```

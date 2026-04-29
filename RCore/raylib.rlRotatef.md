@@ -15,3 +15,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.rlPushMatrix
+raylib.rlRotatef 45, 0, 0, 1  // rotate 45 degrees around Z axis
+// draw rotated object
+raylib.rlPopMatrix
+```

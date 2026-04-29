@@ -14,3 +14,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.rlPushMatrix
+raylib.rlTranslatef 100, 50, 0
+// draw object offset by (100, 50)
+raylib.rlPopMatrix
+```

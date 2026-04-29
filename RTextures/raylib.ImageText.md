@@ -16,3 +16,12 @@ Create an image from text (default font)
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.ImageText("Hello", 20, raylib.WHITE)
+tex = raylib.LoadTextureFromImage(img)
+raylib.UnloadImage img
+// ... use tex, then unload ...
+raylib.UnloadTexture tex
+```

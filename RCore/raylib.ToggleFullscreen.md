@@ -10,3 +10,8 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+if raylib.IsKeyPressed(raylib.KEY_F) then raylib.ToggleFullscreen
+```

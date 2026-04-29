@@ -12,3 +12,14 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.InitWindow 800, 600, "Demo"
+while not raylib.WindowShouldClose
+    raylib.BeginDrawing
+    raylib.ClearBackground raylib.RAYWHITE
+    raylib.EndDrawing
+end while
+raylib.CloseWindow
+```

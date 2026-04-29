@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+mat = raylib.rlGetMatrixModelview()
+raylib.rlMultMatrixf mat
+```

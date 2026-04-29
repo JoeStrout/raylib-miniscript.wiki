@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+w = raylib.rlGetLineWidth()
+print "Current line width: " + w
+```

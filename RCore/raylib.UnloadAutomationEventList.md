@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+list = raylib.LoadAutomationEventList("events.csv")
+// ... use list ...
+raylib.UnloadAutomationEventList list
+```

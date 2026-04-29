@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+img = raylib.GenImageColor(64, 32, raylib.RED)
+raylib.ImageRotateCW img
+raylib.UnloadImage img
+```

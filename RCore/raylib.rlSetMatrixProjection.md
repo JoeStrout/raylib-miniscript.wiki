@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+savedProj = raylib.rlGetMatrixProjection()
+// modify projection...
+raylib.rlSetMatrixProjection savedProj  // restore
+```

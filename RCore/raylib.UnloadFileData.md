@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+data = raylib.LoadFileData("sprite.bin")
+// ... use data ...
+raylib.UnloadFileData data
+```

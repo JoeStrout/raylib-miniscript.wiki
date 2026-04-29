@@ -12,3 +12,12 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+files = raylib.LoadDirectoryFiles(".")
+for path in files.paths
+    print path
+end for
+raylib.UnloadDirectoryFiles files
+```

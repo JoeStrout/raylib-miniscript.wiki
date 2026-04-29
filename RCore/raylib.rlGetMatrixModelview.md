@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+mv = raylib.rlGetMatrixModelview()
+print mv
+```

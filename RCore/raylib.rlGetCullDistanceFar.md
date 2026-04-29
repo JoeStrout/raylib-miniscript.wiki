@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+farDist = raylib.rlGetCullDistanceFar()
+print "Far cull distance: " + farDist
+```

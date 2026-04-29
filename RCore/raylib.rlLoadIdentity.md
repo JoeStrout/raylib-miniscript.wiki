@@ -10,3 +10,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.rlMatrixMode 0x1700  // RL_MODELVIEW
+raylib.rlLoadIdentity
+```

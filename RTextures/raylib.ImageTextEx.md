@@ -18,3 +18,11 @@ Create an image from text (custom sprite font) WARNING: Module required: rtext
 
 ## Notes
 
+## Example
+
+```miniscript
+font = raylib.LoadFont("font.ttf")
+img = raylib.ImageTextEx(font, "Hello", 20, 2, raylib.WHITE)
+raylib.UnloadImage img
+raylib.UnloadFont font
+```

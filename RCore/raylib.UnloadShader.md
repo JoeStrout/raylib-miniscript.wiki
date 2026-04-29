@@ -12,3 +12,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+shader = raylib.LoadShader("", "resources/bloom.fs")
+raylib.UnloadShader shader
+```

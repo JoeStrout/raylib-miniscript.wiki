@@ -10,3 +10,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.rlEnableWireMode
+// draw wireframe
+raylib.rlDisableWireMode
+// draw filled
+```

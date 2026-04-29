@@ -14,3 +14,11 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.rlPushMatrix
+raylib.rlScalef 2, 2, 1  // double size in X and Y
+// draw scaled object
+raylib.rlPopMatrix
+```

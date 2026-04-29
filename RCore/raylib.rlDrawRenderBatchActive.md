@@ -10,3 +10,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+// Flush all pending draw calls to the GPU
+raylib.rlDrawRenderBatchActive
+```

@@ -12,3 +12,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+print "Waiting 0.5 seconds..."
+raylib.WaitTime 0.5
+print "Done."
+```

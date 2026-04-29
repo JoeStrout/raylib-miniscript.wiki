@@ -13,3 +13,8 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.rlSetClipPlanes 0.1, 1000
+```

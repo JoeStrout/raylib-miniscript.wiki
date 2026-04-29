@@ -10,3 +10,10 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.rlDisableBackfaceCulling
+// draw double-sided geometry
+raylib.rlEnableBackfaceCulling
+```

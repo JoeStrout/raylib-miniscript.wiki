@@ -13,3 +13,9 @@ None.
 
 ## Notes
 
+## Example
+
+```miniscript
+raylib.TraceLog raylib.LOG_INFO, "Score: %d", score
+raylib.TraceLog raylib.LOG_WARNING, "Low health!"
+```
