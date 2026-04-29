@@ -19,7 +19,7 @@ Load texture from file into GPU memory (VRAM)
 ```miniscript
 tex = raylib.LoadTexture("sprite.png")
 if raylib.IsTextureValid(tex) then
-    raylib.DrawTexture(tex, 0, 0, raylib.WHITE)
-    raylib.UnloadTexture(tex)
+    raylib.DrawTexture tex, 0, 0, raylib.WHITE
+    raylib.UnloadTexture tex
 end if
 ```
