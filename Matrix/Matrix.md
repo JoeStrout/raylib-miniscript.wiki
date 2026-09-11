@@ -13,7 +13,7 @@
 |[setRow](Matrix.setRow) |**row**, **values** |Set one row from a list of numbers, or set every element in it to one number |
 |[getColumn](Matrix.getColumn) |**column** |Get one column as a list of numbers |
 |[setColumn](Matrix.setColumn) |**column**, **values** |Set one column from a list of numbers, or set every element in it to one number |
-|[getSub](Matrix.getSub) |**row**=0, **col**=0, **rows**, **columns** |Copy a rectangular block out into a new matrix |
+|[getSub](Matrix.getSub) |**row**=0, **col**=0, **rows**, **columns**, **out** |Copy a rectangular block out into a new matrix (or into out) |
 |[setSub](Matrix.setSub) |**row**=0, **col**=0, **m2** |Copy another matrix into this one at the given row and column |
 |[reshape](Matrix.reshape) |**rows**, **columns** |Change the shape without moving any elements (this is not a transpose) |
 |[resize](Matrix.resize) |**rows**, **columns** |Change the shape, keeping the top-left block and zero-filling any new elements |
@@ -46,6 +46,7 @@
 |[swapRows](Matrix.swapRows) |**row1**, **row2** |Swap two rows in place |
 |[swapColumns](Matrix.swapColumns) |**column1**, **column2** |Swap two columns in place |
 |[rowCross](Matrix.rowCross) |**m2** |Get the cross product of each row with the matching row of m2 (both 3 columns wide) |
+|[convolve](Matrix.convolve) |**kernel**, **out** |Apply a kernel (correlation) at every position where it fits, into a same-sized matrix |
 |[sigmoid](Matrix.sigmoid) | |Apply the sigmoid function to each element, in place |
 |[tanh](Matrix.tanh) | |Apply the tanh function to each element, in place |
 |[softmax](Matrix.softmax) |**axis**=1 |Apply softmax in place, across each row by default |

@@ -1,4 +1,4 @@
-Copy a rectangular block out into a new matrix
+Copy a rectangular block out into a new matrix (or into out)
 
 ## Parameters
 
@@ -8,6 +8,7 @@ Copy a rectangular block out into a new matrix
 |col | 0 | |
 |rows |  | |
 |columns |  | |
+|out |  | |
 
 ## Return value
 
