@@ -7,4 +7,5 @@
 |[env](global.env) | |Get a map of all environment variables |
 |[run](global.run) |**path**="" |Load and run a MiniScript file in the current interpreter context |
 |[resourceCounts](global.resourceCounts) | |Get a map of currently loaded resource counts by type (Image, Texture, Font, etc.) |
+|[hostMemory](global.hostMemory) | |see HostBytesInUse above. |
 

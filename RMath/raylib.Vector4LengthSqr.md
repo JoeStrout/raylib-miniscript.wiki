@@ -1,4 +1,4 @@
-Vector4LengthSqr
+Vector square length
 
 ## Parameters
 

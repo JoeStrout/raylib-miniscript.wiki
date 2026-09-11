@@ -150,6 +150,7 @@
 |[rlSetClipPlanes](raylib.rlSetClipPlanes) |**nearPlane**, **farPlane** |Set clip planes distances |
 |[rlGetCullDistanceNear](raylib.rlGetCullDistanceNear) | |Get cull plane distance near |
 |[rlGetCullDistanceFar](raylib.rlGetCullDistanceFar) | |Get cull plane distance far |
+|[rlGetActiveFramebuffer](raylib.rlGetActiveFramebuffer) | |Get the currently active render texture (fbo); 0 for the default framebuffer |
 |[rlEnableBackfaceCulling](raylib.rlEnableBackfaceCulling) | | |
 |[rlDisableBackfaceCulling](raylib.rlDisableBackfaceCulling) | | |
 |[rlEnableDepthTest](raylib.rlEnableDepthTest) | | |
@@ -218,8 +219,8 @@
 |[ChangeDirectory](raylib.ChangeDirectory) |**dirPath** |Change working directory, returns true on success |
 |[IsPathFile](raylib.IsPathFile) |**path** |Check if a given path point to a file |
 |[IsFileNameValid](raylib.IsFileNameValid) |**fileName** |Check if fileName is valid for the platform/OS |
-|[LoadDirectoryFiles](raylib.LoadDirectoryFiles) |**dirPath** |Load directory filepaths NOTE: Base path is prepended to the scanned filepaths WARNING: Directory is scanned twice, first time to get files count No recursive scanning is done! |
-|[LoadDirectoryFilesEx](raylib.LoadDirectoryFilesEx) |**basePath**, **filter**, **scanSubdirs**=0 |Load directory filepaths with extension filtering and recursive directory scan Use 'DIR*' to include directories on directory scan Use '*.*' to include all file types and directories on directory scan WARNING: Directory is scanned twice, first time to get files count |
+|[LoadDirectoryFiles](raylib.LoadDirectoryFiles) |**dirPath** |Load directory filepaths NOTE: Base path is prepended to the scanned filepaths WARNING: Directory is scanned twice, first time to get paths count Scanneed files and directories, no recursive/subdirs scanning |
+|[LoadDirectoryFilesEx](raylib.LoadDirectoryFilesEx) |**basePath**, **filter**, **scanSubdirs**=0 |Load directory filepaths with extension filtering and recursive directory scan Use "*.*" to include all files and directories on scan Use "FILES*" to include only files on scan Use "DIRS*" to include only directories on scan WARNING: Directory is scanned twice, first time to get paths count |
 |[UnloadDirectoryFiles](raylib.UnloadDirectoryFiles) |**files** |Unload directory filepaths WARNING: files.count is not reseted to 0 after unloading |
 |[IsFileDropped](raylib.IsFileDropped) | |Check if a file has been dropped into window |
 |[LoadDroppedFiles](raylib.LoadDroppedFiles) | |Load dropped filepaths |

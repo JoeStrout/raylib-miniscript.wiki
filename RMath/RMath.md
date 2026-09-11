@@ -78,18 +78,18 @@
 |[Vector3ClampValue](raylib.Vector3ClampValue) |**v**=[0, 0, 0], **min**=0, **max**=1 |Clamp the magnitude of the vector between two values |
 |[Vector3Equals](raylib.Vector3Equals) |**p**=[0, 0, 0], **q**=[0, 0, 0] |Check whether two given vectors are almost equal |
 |[Vector3Refract](raylib.Vector3Refract) |**v**=[0, 0, 0], **n**=[0, 1, 0], **r**=1 |Compute the direction of a refracted ray v: normalized direction of the incoming ray n: normalized normal vector of the interface of two optical media r: ratio of the refractive index of the medium from where the ray comes to the refractive index of the medium on the other side of the surface |
-|[Vector4Zero](raylib.Vector4Zero) | |Vector4 math |
-|[Vector4One](raylib.Vector4One) | | |
-|[Vector4Add](raylib.Vector4Add) |**v1**=[0, 0, 0, 0], **v2**=[0, 0, 0, 0] | |
-|[Vector4AddValue](raylib.Vector4AddValue) |**v**=[0, 0, 0, 0], **add**=0 | |
-|[Vector4Subtract](raylib.Vector4Subtract) |**v1**=[0, 0, 0, 0], **v2**=[0, 0, 0, 0] | |
-|[Vector4SubtractValue](raylib.Vector4SubtractValue) |**v**=[0, 0, 0, 0], **sub**=0 | |
-|[Vector4Length](raylib.Vector4Length) |**v**=[0, 0, 0, 0] | |
-|[Vector4LengthSqr](raylib.Vector4LengthSqr) |**v**=[0, 0, 0, 0] | |
-|[Vector4DotProduct](raylib.Vector4DotProduct) |**v1**=[0, 0, 0, 0], **v2**=[0, 0, 0, 0] | |
+|[Vector4Zero](raylib.Vector4Zero) | |Get  vector zero |
+|[Vector4One](raylib.Vector4One) | |Get vector one |
+|[Vector4Add](raylib.Vector4Add) |**v1**=[0, 0, 0, 0], **v2**=[0, 0, 0, 0] |Add two vectors |
+|[Vector4AddValue](raylib.Vector4AddValue) |**v**=[0, 0, 0, 0], **add**=0 |Add value to vector components |
+|[Vector4Subtract](raylib.Vector4Subtract) |**v1**=[0, 0, 0, 0], **v2**=[0, 0, 0, 0] |Substract vectors |
+|[Vector4SubtractValue](raylib.Vector4SubtractValue) |**v**=[0, 0, 0, 0], **sub**=0 |Substract value from vector components |
+|[Vector4Length](raylib.Vector4Length) |**v**=[0, 0, 0, 0] |Vector length |
+|[Vector4LengthSqr](raylib.Vector4LengthSqr) |**v**=[0, 0, 0, 0] |Vector square length |
+|[Vector4DotProduct](raylib.Vector4DotProduct) |**v1**=[0, 0, 0, 0], **v2**=[0, 0, 0, 0] |Vectors dot product |
 |[Vector4Distance](raylib.Vector4Distance) |**v1**=[0, 0, 0, 0], **v2**=[0, 0, 0, 0] |Calculate distance between two vectors |
 |[Vector4DistanceSqr](raylib.Vector4DistanceSqr) |**v1**=[0, 0, 0, 0], **v2**=[0, 0, 0, 0] |Calculate square distance between two vectors |
-|[Vector4Scale](raylib.Vector4Scale) |**v**=[0, 0, 0, 0], **scale**=1 | |
+|[Vector4Scale](raylib.Vector4Scale) |**v**=[0, 0, 0, 0], **scale**=1 |Scale vector components by value (multiply) |
 |[Vector4Multiply](raylib.Vector4Multiply) |**v1**=[0, 0, 0, 0], **v2**=[0, 0, 0, 0] |Multiply vector by vector |
 |[Vector4Negate](raylib.Vector4Negate) |**v**=[0, 0, 0, 0] |Negate vector |
 |[Vector4Divide](raylib.Vector4Divide) |**v1**=[0, 0, 0, 0], **v2**=[1, 1, 1, 1] |Divide vector by vector |
@@ -108,7 +108,7 @@
 |[MatrixAdd](raylib.MatrixAdd) |**left**=MatrixIdentity, **right**=MatrixIdentity |Add two matrices |
 |[MatrixSubtract](raylib.MatrixSubtract) |**left**=MatrixIdentity, **right**=MatrixIdentity |Subtract two matrices (left - right) |
 |[MatrixMultiply](raylib.MatrixMultiply) |**left**=MatrixIdentity, **right**=MatrixIdentity |Get two matrix multiplication NOTE: When multiplying matrices... the order matters! |
-|[MatrixMultiplyValue](raylib.MatrixMultiplyValue) |**left**=MatrixIdentity, **value**=1 | |
+|[MatrixMultiplyValue](raylib.MatrixMultiplyValue) |**left**=MatrixIdentity, **value**=1 |Multiply matrix components by value |
 |[MatrixTranslate](raylib.MatrixTranslate) |**x**=0, **y**=0, **z**=0 |Get translation matrix |
 |[MatrixRotate](raylib.MatrixRotate) |**axis**=[0, 1, 0], **angle**=0 |Create rotation matrix from axis and angle NOTE: Angle should be provided in radians |
 |[MatrixRotateX](raylib.MatrixRotateX) |**angle**=0 |Get x-rotation matrix NOTE: Angle must be provided in radians |

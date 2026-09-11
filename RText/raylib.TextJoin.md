@@ -11,7 +11,7 @@ Join text strings with delimiter REQUIRES: memset(), memcpy()
 
 |Condition |Return Value|
 |------|------|
-|(always) |list|
+|(always) |string|
 
 ## Notes
 

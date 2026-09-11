@@ -1,4 +1,4 @@
-MakeFont
+This is needed for manual font construction, e.g. SDF fonts
 
 ## Parameters
 

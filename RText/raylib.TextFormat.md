@@ -5,7 +5,7 @@ TextFormat
 |Parameter | Default Value | Note |
 |-----|------------|---------|
 |text |  | |
-|args | ValueList( | |
+|args | [] | |
 
 ## Return value
 

@@ -1,4 +1,4 @@
-Vector4Add
+Add two vectors
 
 ## Parameters
 

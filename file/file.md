@@ -19,4 +19,15 @@
 |[writeLines](file.writeLines) |**path**, **lines** |Write a list of strings (or a single string) to a text file |
 |[loadRaw](file.loadRaw) |**path** |Load a binary file, returning a RawData object |
 |[saveRaw](file.saveRaw) |**path**, **data** |Save a RawData object to a binary file |
+|[enterSandbox](file.enterSandbox) | |Enter sandbox mode (one-way; there is no way back) |
+|[mountAppData](file.mountAppData) |**mountName**="usr", **folderName** |Mount a folder of this application's own data as /usr or /usr2 |
+|[unmount](file.unmount) |**mountName**="usr" |Unmount /usr or /usr2 |
+|[droppedFiles](file.droppedFiles) | |Files the user has dropped on the window: [{name, isDirectory}] |
+|[dropPosition](file.dropPosition) | |Where in the window the last drop landed: {x, y} |
+|[mountDropped](file.mountDropped) |**index**=0, **mountName**="usr" |Mount one of those dropped files as /usr or /usr2 |
+|[clearDroppedFiles](file.clearDroppedFiles) | |Forget the dropped files (the next drop clears them anyway) |
+
+Once [enterSandbox](file.enterSandbox) has been called, paths are virtual: they
+are always `/`-separated, name one of the mounted disks, and reach nothing else.
+Before that, they are ordinary host paths.
 

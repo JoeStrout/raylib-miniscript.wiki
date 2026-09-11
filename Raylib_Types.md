@@ -4,6 +4,34 @@ Many raylib functions accept or return structured data such as colors, vectors, 
 
 Some types (like `Color` and `Vector2`) are **value types**: simple maps you can construct by hand, or even supply as a list.  Others (like `Image` and `Texture`) are **handle types**: opaque maps returned by raylib that wrap a native pointer.  You read their properties but should not construct them yourself.
 
+## Where the type classes live
+
+Every handle type has a class (prototype map) that lives **in the `raylib` module**, not in globals.  Name it as `raylib.Image`, `raylib.Sound`, and so on:
+
+```
+img = raylib.LoadImage("logo.png")
+print img isa raylib.Image      // 1
+```
+
+The handle types whose instances carry an `__isa` you can test are `Image`, `Texture`, `Font`, `Wave`, `Music`, `Sound`, `AudioStream`, `RenderTexture`, `Shader`, `Mesh`, `Material`, `Model`, and `ModelAnimation`.  (`raylib.Camera3D` exists as a prototype too, but raylib takes and returns cameras as plain maps, so no camera is an instance of it.)
+
+The value types on this page — `Color`, `Vector2`, `Rectangle`, `Matrix`, and friends — come back as plain maps and lists with no `__isa`, so there is nothing to `isa`-test them against.  The global `Matrix` class is a separate thing: raylib's matrices are matrixUtil-compatible maps, but they are not `Matrix` instances.
+
+Keeping them in the module means your own code is free to define a global class of the same name — an `Image` or `Sound` of your own — without shadowing raylib's.  Printed instances say which is which:
+
+```
+print raylib.GenImageColor(4, 4, "#FF0000")
+// {"__isa": raylib.Image, "_handle": ..., "width": 4, "height": 4, ...}
+```
+
+If you use these names a lot, assign a shortcut once:
+
+```
+rl = raylib
+img = rl.LoadImage("logo.png")
+print img isa rl.Image          // 1
+```
+
 ---
 
 ## AudioStream

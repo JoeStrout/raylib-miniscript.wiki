@@ -1,4 +1,4 @@
-MatrixMultiplyValue
+Multiply matrix components by value
 
 ## Parameters
 

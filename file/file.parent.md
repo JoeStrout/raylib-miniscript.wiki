@@ -10,7 +10,7 @@ Get the parent directory of the given path
 
 |Condition |Return Value|
 |------|------|
-|(always) |number|
+|(always) |string|
 
 ## Notes
 

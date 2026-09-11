@@ -14,4 +14,5 @@
 
 - [globals](globals)
 - [http](http)
+- [Matrix](Matrix)
 - [RawData](RawData)

@@ -1,4 +1,4 @@
-Vector4Subtract
+Substract vectors
 
 ## Parameters
 

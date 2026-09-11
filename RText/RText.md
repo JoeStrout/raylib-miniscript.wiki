@@ -7,7 +7,7 @@
 |[LoadFontFromImage](raylib.LoadFontFromImage) |**image**, **key**=Color{255, 0, 255, 255}, **firstChar**=32 |Load an Image font file (XNA style) |
 |[IsFontValid](raylib.IsFontValid) |**font** |Check if a font is valid (font data loaded) WARNING: GPU texture not checked |
 |[UnloadFont](raylib.UnloadFont) |**font** |Unload Font from GPU memory (VRAM) |
-|[MakeFont](raylib.MakeFont) |**baseSize**, **glyphs**, **recs**, **texture**, **glyphPadding**=0 | |
+|[MakeFont](raylib.MakeFont) |**baseSize**, **glyphs**, **recs**, **texture**, **glyphPadding**=0 |This is needed for manual font construction, e.g. SDF fonts |
 |[DrawFPS](raylib.DrawFPS) |**posX**=0, **posY**=0 |Draw current FPS NOTE: Uses default font |
 |[DrawText](raylib.DrawText) |**text**, **posX**=0, **posY**=0, **fontSize**=20, **color**=BLACK |Draw text (using default font) NOTE: fontSize work like in any drawing program but if fontSize is lower than font-base-size, then font-base-size is used NOTE: chars spacing is proportional to fontSize |
 |[DrawTextEx](raylib.DrawTextEx) |**font**, **text**, **position**=[0, 0], **fontSize**=20, **spacing**=0, **tint**=BLACK |Draw text using Font NOTE: chars spacing is NOT proportional to fontSize |
@@ -37,7 +37,7 @@
 |[UnloadUTF8](raylib.UnloadUTF8) |**text** |Unload UTF-8 text encoded from codepoints array |
 |[DrawTextCodepoints](raylib.DrawTextCodepoints) |**font**, **codepoints**, **position**=[0, 0], **fontSize**=20, **spacing**=0, **tint**=BLACK |Draw multiple character (codepoints) |
 |[GenImageFontAtlas](raylib.GenImageFontAtlas) |**glyphs**, **glyphRecs**, **fontSize**, **padding**, **packMethod** |Generate image font atlas using chars info NOTE: Packing method: 0-Default, 1-Skyline |
-|[TextFormat](raylib.TextFormat) |**text**, **args**=ValueList( | |
+|[TextFormat](raylib.TextFormat) |**text**, **args**=[] | |
 |[TextFindIndex](raylib.TextFindIndex) |**text**, **search** |Find first text occurrence within a string REQUIRES: strstr() |
 |[GetTextBetween](raylib.GetTextBetween) |**text**, **begin**, **end** |Get text between two strings |
 |[TextReplace](raylib.TextReplace) |**text**, **search**, **replacement** |Replace text string REQUIRES: strstr(), strncpy() NOTE: Limited text replace functionality, using static string |

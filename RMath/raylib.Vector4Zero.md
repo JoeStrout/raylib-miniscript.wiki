@@ -1,4 +1,4 @@
-Vector4 math
+Get  vector zero
 
 ## Parameters
 

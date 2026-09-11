@@ -74,7 +74,7 @@
 |[IsRenderTextureValid](raylib.IsRenderTextureValid) |**target** |Check if a render texture is valid (loaded in GPU) |
 |[IsTextureValid](raylib.IsTextureValid) |**texture** |Check if a texture is valid (loaded in GPU) |
 |[LoadImageAnim](raylib.LoadImageAnim) |**fileName**, **frames** |Load animated image data  - Image.data buffer includes all frames: [image#0][image#1][image#2][...]  - Number of frames is returned through 'frames' parameter  - All frames are returned in RGBA format  - Frames delay data is discarded |
-|[LoadImageAnimFromMemory](raylib.LoadImageAnimFromMemory) |**fileType**, **fileData**, **frames** |Load animated image data  - Image.data buffer includes all frames: [image#0][image#1][image#2][...]  - Number of frames is returned through 'frames' parameter  - All frames are returned in RGBA format  - Frames delay data is discarded |
+|[LoadImageAnimFromMemory](raylib.LoadImageAnimFromMemory) |**fileType**, **fileData**, **frames** |Load animated image data from memory  - Image.data buffer includes all frames: [image#0][image#1][image#2][...]  - Number of frames is returned through 'frames' parameter  - All frames are returned in RGBA format  - Frames delay data is discarded |
 |[LoadImageColors](raylib.LoadImageColors) |**image** |Load color data from image as a Color array (RGBA - 32bit) NOTE: Memory allocated should be freed using UnloadImageColors(); |
 |[LoadImageFromMemory](raylib.LoadImageFromMemory) |**fileType**, **fileData** |Load image from memory buffer, fileType refers to extension: i.e. ".png" WARNING: File extension must be provided in lower-case |
 |[LoadImageFromScreen](raylib.LoadImageFromScreen) | |Load image from screen buffer and (screenshot) |

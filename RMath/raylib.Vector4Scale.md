@@ -1,4 +1,4 @@
-Vector4Scale
+Scale vector components by value (multiply)
 
 ## Parameters
 
