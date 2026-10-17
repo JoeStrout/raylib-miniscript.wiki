@@ -1,4 +1,4 @@
-Check if a mouse button is being pressed
+Check if mouse button is being pressed
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Check if a mouse button has been released once
+Check if mouse button has been released once
 
 ## Parameters
 

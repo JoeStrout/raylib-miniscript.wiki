@@ -18,12 +18,14 @@ None.
 
 ## Notes
 
+Renamed from `ImageDrawTriangleEx` in raylib 6.2.
+
 ## Example
 
 ```miniscript
 img = raylib.GenImageColor(128, 128, raylib.BLACK)
 // Draw a triangle with a different color at each vertex
-raylib.ImageDrawTriangleEx img, [64, 0], [127, 127], [0, 127], raylib.RED, raylib.GREEN, raylib.BLUE
-raylib.ExportImage img, "triangle_ex.png"
+raylib.ImageDrawTriangleGradient img, [64, 0], [0, 127], [127, 127], raylib.RED, raylib.GREEN, raylib.BLUE
+raylib.ExportImage img, "triangle_gradient.png"
 raylib.UnloadImage img
 ```

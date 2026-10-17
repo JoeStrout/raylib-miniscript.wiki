@@ -1,4 +1,4 @@
-Draw a texture with extended parameters
+Draw a texture with rotation and scale NOTE: Rotation applied from top-left corner origin
 
 ## Parameters
 

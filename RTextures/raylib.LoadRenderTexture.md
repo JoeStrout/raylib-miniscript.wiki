@@ -1,4 +1,4 @@
-Load texture for rendering (framebuffer) NOTE: Render texture is loaded by default with RGBA color attachment and depth RenderBuffer
+Load RGBA texture for rendering (framebuffer)
 
 ## Parameters
 

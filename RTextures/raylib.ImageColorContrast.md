@@ -13,6 +13,8 @@ None.
 
 ## Notes
 
+`contrast` is an integer from -100 to 100; fractional values are truncated.
+
 ## Example
 
 ```miniscript

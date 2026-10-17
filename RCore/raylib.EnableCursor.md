@@ -1,4 +1,4 @@
-Enables cursor (unlock cursor)
+Enable cursor (unlock cursor)
 
 ## Parameters
 

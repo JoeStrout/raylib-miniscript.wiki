@@ -10,8 +10,8 @@
 |[UnloadTexture](raylib.UnloadTexture) |**texture** |Unload texture from GPU memory (VRAM) |
 |[DrawTexture](raylib.DrawTexture) |**texture**, **posX**=0, **posY**=0, **tint**=WHITE |Draw a texture |
 |[DrawTextureV](raylib.DrawTextureV) |**texture**, **position**=[0, 0], **tint**=WHITE |Draw a texture with position defined as Vector2 |
-|[DrawTextureEx](raylib.DrawTextureEx) |**texture**, **position**=[0, 0], **rotation**=0, **scale**=1.0, **tint**=WHITE |Draw a texture with extended parameters |
-|[DrawTextureRec](raylib.DrawTextureRec) |**texture**, **source**, **position**=[0, 0], **tint**=WHITE |Draw a part of a texture (defined by a rectangle) |
+|[DrawTextureEx](raylib.DrawTextureEx) |**texture**, **position**=[0, 0], **rotation**=0, **scale**=1.0, **tint**=WHITE |Draw a texture with rotation and scale NOTE: Rotation applied from top-left corner origin |
+|[DrawTextureRec](raylib.DrawTextureRec) |**texture**, **rec**, **position**=[0, 0], **tint**=WHITE |Draw a part of a texture (defined by a rectangle) |
 |[DrawTexturePro](raylib.DrawTexturePro) |**texture**, **source**, **dest**, **origin**=[0, 0], **rotation**=0, **tint**=WHITE |Draw a part of a texture (defined by a rectangle) with 'pro' parameters NOTE: origin is relative to destination rectangle size |
 |[GenImageColor](raylib.GenImageColor) |**width**=256, **height**=256, **color**=WHITE |Generate image: plain color |
 |[GenImageGradientRadial](raylib.GenImageGradientRadial) |**width**=256, **height**=256, **density**=0.5, **inner**=WHITE, **outer**=BLACK |Generate image: radial gradient |
@@ -41,16 +41,23 @@
 |[ImageDrawCircleV](raylib.ImageDrawCircleV) |**dst**, **center**=[100, 100], **radius**=32, **color**=WHITE |Draw circle within an image (Vector version) |
 |[ImageDrawRectangle](raylib.ImageDrawRectangle) |**dst**, **posX**=0, **posY**=0, **width**=256, **height**=256, **color**=WHITE |Draw rectangle within an image |
 |[ImageDrawRectangleRec](raylib.ImageDrawRectangleRec) |**dst**, **rec**, **color**=WHITE |Draw rectangle within an image |
-|[ImageDrawRectangleLines](raylib.ImageDrawRectangleLines) |**dst**, **rec**, **thick**=1, **color**=WHITE |Draw rectangle lines within an image |
-|[ImageDraw](raylib.ImageDraw) |**dst**, **src**, **srcRec**, **dstRec**, **tint**=WHITE |Draw an image (source) within an image (destination) NOTE: Color tint is applied to source image |
+|[ImageDrawRectangleLines](raylib.ImageDrawRectangleLines) |**dst**, **posX**=0, **posY**=0, **width**=256, **height**=256, **color**=WHITE |Draw rectangle lines within an image |
+|[ImageDrawRectangleLinesEx](raylib.ImageDrawRectangleLinesEx) |**dst**, **rec**, **thick**=1, **color**=WHITE |Draw rectangle lines within an image with line thickness |
+|[ImageDrawRectanglePro](raylib.ImageDrawRectanglePro) |**dst**, **rec**, **origin**=[0, 0], **rotation**=0, **color**=WHITE |Draw a color-filled rectangle with pro parameters within and image |
+|[ImageDrawRectangleGradientEx](raylib.ImageDrawRectangleGradientEx) |**dst**, **rec**, **col1**, **col2**, **col3**, **col4** |Draw rectangle with gradient colors within an image, counter-clockwise color order |
+|[ImageDrawImage](raylib.ImageDrawImage) |**dst**, **src**, **posX**=0, **posY**=0, **tint**=WHITE |Draw an image within an image |
+|[ImageDrawImageEx](raylib.ImageDrawImageEx) |**dst**, **src**, **position**=[0, 0], **rotation**=0, **scale**=1.0, **tint**=WHITE |Draw an image with scaling and rotation within an image NOTE: Rotation applied from top-left corner origin |
+|[ImageDrawImageRec](raylib.ImageDrawImageRec) |**dst**, **src**, **srcRec**, **position**=[0, 0], **tint**=WHITE |Draw a part of an image defined by a rectangle within an image |
+|[ImageDrawImagePro](raylib.ImageDrawImagePro) |**dst**, **src**, **srcRec**, **dstRec**, **origin**=[0, 0], **rotation**=0, **tint**=WHITE |Draw a part of an image defined by a rectangle into destination rectangle, with scaling, within an image NOTE: origin and rotation are currently ignored by raylib |
 |[ImageDrawText](raylib.ImageDrawText) |**dst**, **text**, **posX**=0, **posY**=0, **fontSize**=20, **color**=BLACK |Draw text (default font) within an image (destination) |
 |[SetTextureFilter](raylib.SetTextureFilter) |**texture**, **filter** |Set texture scaling filter mode |
 |[SetTextureWrap](raylib.SetTextureWrap) |**texture**, **wrap** |Set texture wrapping mode |
 |[GenTextureMipmaps](raylib.GenTextureMipmaps) |**texture** |Generate GPU mipmaps for a texture |
-|[LoadRenderTexture](raylib.LoadRenderTexture) |**width**=960, **height**=640 |Load texture for rendering (framebuffer) NOTE: Render texture is loaded by default with RGBA color attachment and depth RenderBuffer |
+|[LoadRenderTexture](raylib.LoadRenderTexture) |**width**=960, **height**=640 |Load RGBA texture for rendering (framebuffer) |
+|[LoadRenderTextureEx](raylib.LoadRenderTextureEx) |**width**=960, **height**=640, **format**=PIXELFORMAT_UNCOMPRESSED_R8G8B8A8 |Load texture for rendering (framebuffer), with specific pixel format |
 |[UnloadRenderTexture](raylib.UnloadRenderTexture) |**target** |Unload render texture from GPU memory (VRAM) |
 |[BeginTextureMode](raylib.BeginTextureMode) |**target** |Initializes render texture for drawing |
-|[EndTextureMode](raylib.EndTextureMode) | |Ends drawing to render texture |
+|[EndTextureMode](raylib.EndTextureMode) | |End drawing to render texture |
 |[ColorAlpha](raylib.ColorAlpha) |**color**, **alpha** |Get color with alpha applied, alpha goes from 0.0f to 1.0f |
 |[ColorAlphaBlend](raylib.ColorAlphaBlend) |**dst**, **src**, **tint** |Get src alpha-blended into dst color with tint |
 |[ColorBrightness](raylib.ColorBrightness) |**color**, **factor** |Get color with brightness correction, brightness factor goes from -1.0f to 1.0f |
@@ -71,13 +78,13 @@
 |[GenImagePerlinNoise](raylib.GenImagePerlinNoise) |**width**, **height**, **offsetX**, **offsetY**, **scale** |Generate image: perlin noise |
 |[GenImageText](raylib.GenImageText) |**text**, **fontSize**, **color** |Generate image: grayscale image from text data |
 |[IsImageValid](raylib.IsImageValid) |**image** |Check if an image is ready |
-|[IsRenderTextureValid](raylib.IsRenderTextureValid) |**target** |Check if a render texture is valid (loaded in GPU) |
-|[IsTextureValid](raylib.IsTextureValid) |**texture** |Check if a texture is valid (loaded in GPU) |
+|[IsRenderTextureValid](raylib.IsRenderTextureValid) |**target** |Check if render texture is valid (loaded in GPU) |
+|[IsTextureValid](raylib.IsTextureValid) |**texture** |Check if texture is valid (loaded in GPU) |
 |[LoadImageAnim](raylib.LoadImageAnim) |**fileName**, **frames** |Load animated image data  - Image.data buffer includes all frames: [image#0][image#1][image#2][...]  - Number of frames is returned through 'frames' parameter  - All frames are returned in RGBA format  - Frames delay data is discarded |
 |[LoadImageAnimFromMemory](raylib.LoadImageAnimFromMemory) |**fileType**, **fileData**, **frames** |Load animated image data from memory  - Image.data buffer includes all frames: [image#0][image#1][image#2][...]  - Number of frames is returned through 'frames' parameter  - All frames are returned in RGBA format  - Frames delay data is discarded |
 |[LoadImageColors](raylib.LoadImageColors) |**image** |Load color data from image as a Color array (RGBA - 32bit) NOTE: Memory allocated should be freed using UnloadImageColors(); |
 |[LoadImageFromMemory](raylib.LoadImageFromMemory) |**fileType**, **fileData** |Load image from memory buffer, fileType refers to extension: i.e. ".png" WARNING: File extension must be provided in lower-case |
-|[LoadImageFromScreen](raylib.LoadImageFromScreen) | |Load image from screen buffer and (screenshot) |
+|[LoadImageFromScreen](raylib.LoadImageFromScreen) | |Load image from screen buffer (screenshot) |
 |[LoadImageFromTexture](raylib.LoadImageFromTexture) |**texture** |Load image from GPU texture data NOTE: Compressed texture formats not supported |
 |[ExportImage](raylib.ExportImage) |**image**, **fileName** |Export image data to file NOTE: File format depends on fileName extension |
 |[ExportImageToMemory](raylib.ExportImageToMemory) |**image**, **fileType** | |
@@ -105,17 +112,19 @@
 |[ImageToPOT](raylib.ImageToPOT) |**image** |Convert image to POT (power-of-two) NOTE: It could be useful on OpenGL ES 2.0 (RPI, HTML5) |
 |[ImageDrawCircleLines](raylib.ImageDrawCircleLines) |**dst**, **centerX**, **centerY**, **radius**, **color** |Draw circle outline within an image |
 |[ImageDrawCircleLinesV](raylib.ImageDrawCircleLinesV) |**dst**, **center**, **radius**, **color** |Draw circle outline within an image (Vector version) |
+|[ImageDrawCircleGradient](raylib.ImageDrawCircleGradient) |**dst**, **center**, **radius**, **inner**=WHITE, **outer**=BLACK |Draw a gradient-filled circle within an image |
 |[ImageDrawLineEx](raylib.ImageDrawLineEx) |**dst**, **start**, **end**, **thick**, **color** |Draw a line defining thickness within an image |
+|[ImageDrawLineStrip](raylib.ImageDrawLineStrip) |**dst**, **points**, **color**=WHITE |Draw a lines sequence within an image |
 |[ImageDrawRectangleV](raylib.ImageDrawRectangleV) |**dst**, **rec**, **color** |Draw rectangle within an image (Vector version) |
 |[ImageDrawTextEx](raylib.ImageDrawTextEx) |**dst**, **font**, **text**, **position**, **fontSize**, **spacing**, **tint** |Draw text (custom sprite font) within an image (destination) |
 |[ImageDrawTriangle](raylib.ImageDrawTriangle) |**dst**, **v1**, **v2**, **v3**, **color** |Draw triangle within an image |
-|[ImageDrawTriangleEx](raylib.ImageDrawTriangleEx) |**dst**, **v1**, **v2**, **v3**, **c1**, **c2**, **c3** |Draw triangle with interpolated colors within an image |
+|[ImageDrawTriangleGradient](raylib.ImageDrawTriangleGradient) |**dst**, **v1**, **v2**, **v3**, **c1**, **c2**, **c3** |Draw triangle with interpolated colors within an image |
 |[ImageDrawTriangleFan](raylib.ImageDrawTriangleFan) |**dst**, **points**, **color** |Draw a triangle fan defined by points within an image (first vertex is the center) |
 |[ImageDrawTriangleLines](raylib.ImageDrawTriangleLines) |**dst**, **v1**, **v2**, **v3**, **color** |Draw triangle outline within an image |
 |[ImageDrawTriangleStrip](raylib.ImageDrawTriangleStrip) |**dst**, **points**, **color** |Draw a triangle strip defined by points within an image |
 |[ImageText](raylib.ImageText) |**text**, **fontSize**, **color** |Create an image from text (default font) |
 |[ImageTextEx](raylib.ImageTextEx) |**font**, **text**, **fontSize**, **spacing**, **tint** |Create an image from text (custom sprite font) WARNING: Module required: rtext |
-|[DrawTextureNPatch](raylib.DrawTextureNPatch) |**texture**, **nPatchInfo**, **dest**, **origin**=[0, 0], **rotation**=0, **tint**=WHITE |Draws a texture (or part of it) that stretches or shrinks nicely using n-patch info |
+|[DrawTextureNPatch](raylib.DrawTextureNPatch) |**texture**, **nPatchInfo**, **dest**, **origin**=[0, 0], **rotation**=0, **tint**=WHITE |Draw a texture (or part of it) that stretches or shrinks nicely using n-patch info |
 |[UpdateTexture](raylib.UpdateTexture) |**texture**, **pixels** |Update GPU texture with new data NOTE 1: pixels data must match texture.format NOTE 2: pixels data must contain at least as many pixels as texture |
 |[UpdateTextureRec](raylib.UpdateTextureRec) |**texture**, **rec**, **pixels** |Update GPU texture rectangle with new data NOTE 1: pixels data must match texture.format NOTE 2: pixels data must contain as many pixels as rec contains NOTE 3: rec must fit completely within texture's width and height |
 |[LoadTextureCubemap](raylib.LoadTextureCubemap) |**image**, **layout** |Load cubemap from image, multiple image cubemap layouts supported |

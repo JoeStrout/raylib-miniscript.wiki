@@ -5,7 +5,7 @@ Set texture and rectangle to be used on shapes drawing NOTE: It can be useful wh
 |Parameter | Default Value | Note |
 |-----|------------|---------|
 |texture |  | |
-|source |  | |
+|rec |  | |
 
 ## Return value
 

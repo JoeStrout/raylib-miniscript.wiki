@@ -1,4 +1,4 @@
-Setup canvas (framebuffer) to start drawing
+Begin canvas (framebuffer) drawing
 
 ## Parameters
 

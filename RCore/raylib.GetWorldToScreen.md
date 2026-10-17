@@ -1,4 +1,4 @@
-Get the screen space position from a 3d world space position
+Get screen space position from a 3d world space position
 
 ## Parameters
 

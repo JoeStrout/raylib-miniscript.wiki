@@ -8,7 +8,7 @@ DrawPolyLinesEx
 |sides | 6 | |
 |radius | 32 | |
 |rotation | 0 | |
-|lineThick | 1 | |
+|thick | 1 | |
 |color | WHITE | |
 
 ## Return value

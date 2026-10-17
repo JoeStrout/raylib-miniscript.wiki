@@ -1,4 +1,4 @@
-Check if a key has been pressed once
+Check if key has been pressed once
 
 ## Parameters
 

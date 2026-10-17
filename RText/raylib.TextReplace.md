@@ -1,4 +1,4 @@
-Replace text string REQUIRES: strstr(), strncpy() NOTE: Limited text replace functionality, using static string
+Replace text string REQUIRES: strstr(), memcpy() NOTE: Limited text replace functionality, using static string
 
 ## Parameters
 

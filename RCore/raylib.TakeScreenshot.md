@@ -1,4 +1,4 @@
-Takes a screenshot of current screen NOTE: Provided fileName should not contain paths, saving to working directory
+Takes a screenshot of current screen
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Generate torus mesh
+Generate torus mesh NOTE: The distance between the center of the hole and the center of the tube is half size of the radius of the tube (radius*size/2)
 
 ## Parameters
 

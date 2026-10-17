@@ -6,7 +6,7 @@ Draw a billboard (part of a texture defined by a rectangle)
 |-----|------------|---------|
 |camera |  | |
 |texture |  | |
-|source |  | |
+|rec |  | |
 |position |  | |
 |size | [1, 1] | |
 |tint | WHITE | |

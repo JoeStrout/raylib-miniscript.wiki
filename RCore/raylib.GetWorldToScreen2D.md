@@ -1,4 +1,4 @@
-Get the screen space position for a 2d camera world space position
+Get screen space position for a 2d camera world space position
 
 ## Parameters
 

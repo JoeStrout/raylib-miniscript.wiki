@@ -4,6 +4,7 @@
 |-----|------------|---------|
 |[curdir](file.curdir) | |Get current working directory |
 |[setdir](file.setdir) |**path** |Change current working directory |
+|[curdir=](file.curdir=) |**path** |Change current working directory (same as setdir) |
 |[children](file.children) |**path** |Get list of file and directory names in the given directory |
 |[name](file.name) |**path** |Get the filename (last path component) of a path string |
 |[exists](file.exists) |**path** |Get whether a file or directory exists at the given path |

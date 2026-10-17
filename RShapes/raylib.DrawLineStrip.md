@@ -1,4 +1,4 @@
-Draw lines sequuence (using gl lines)
+Draw lines sequence (using gl lines)
 
 ## Parameters
 

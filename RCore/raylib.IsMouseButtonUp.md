@@ -1,4 +1,4 @@
-Check if a mouse button is NOT being pressed
+Check if mouse button is NOT being pressed
 
 ## Parameters
 

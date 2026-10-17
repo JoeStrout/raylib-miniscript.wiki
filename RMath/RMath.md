@@ -122,8 +122,8 @@
 |[MatrixOrtho](raylib.MatrixOrtho) |**left**=-1, **right**=1, **bottom**=-1, **top**=1, **nearPlane**=0.01, **farPlane**=1000 |Get orthographic projection matrix |
 |[MatrixLookAt](raylib.MatrixLookAt) |**eye**=[0, 0, 1], **target**=[0, 0, 0], **up**=[0, 1, 0] |Get camera look-at matrix (view matrix) |
 |[MatrixToFloatV](raylib.MatrixToFloatV) |**mat**=MatrixIdentity |Get float array of matrix data |
-|[MatrixCompose](raylib.MatrixCompose) |**translation**=[0, 0, 0], **rotation**=QuaternionIdentity, **scale**=[1, 1, 1] |Compose a transformation matrix from rotational, translational and scaling components TODO: This function is not following raymath conventions defined in header: NOT self-contained |
-|[MatrixDecompose](raylib.MatrixDecompose) |**mat**=MatrixIdentity |Decompose a transformation matrix into its rotational, translational and scaling components and remove shear TODO: This function is not following raymath conventions defined in header: NOT self-contained |
+|[MatrixCompose](raylib.MatrixCompose) |**translation**=[0, 0, 0], **rotation**=QuaternionIdentity, **scale**=[1, 1, 1] |Compose a transformation matrix from rotational, translational and scaling components |
+|[MatrixDecompose](raylib.MatrixDecompose) |**mat**=MatrixIdentity |Decompose a transformation matrix into its rotational, translational and scaling components and remove shear TODO: WARNING: Following raymath convention and make the function self-contained |
 |[QuaternionAdd](raylib.QuaternionAdd) |**q1**=QuaternionIdentity, **q2**=QuaternionIdentity |Add two quaternions |
 |[QuaternionAddValue](raylib.QuaternionAddValue) |**q**=QuaternionIdentity, **add**=0 |Add quaternion and float value |
 |[QuaternionSubtract](raylib.QuaternionSubtract) |**q1**=QuaternionIdentity, **q2**=QuaternionIdentity |Subtract two quaternions |

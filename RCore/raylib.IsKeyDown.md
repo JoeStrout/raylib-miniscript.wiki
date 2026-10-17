@@ -1,4 +1,4 @@
-Check if a key is being pressed (key held down)
+Check if key is being pressed (key held down)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get size position for a 3d world space position (useful for texture drawing)
+Get sized screen space position for a 3d world space position (useful for texture drawing)
 
 ## Parameters
 

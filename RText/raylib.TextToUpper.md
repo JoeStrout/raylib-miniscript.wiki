@@ -1,4 +1,4 @@
-Get upper case version of provided string WARNING: Limited functionality, only basic characters set TODO: Support UTF-8 diacritics to upper-case, check codepoints
+Get upper case version of provided string WARNING: Limited functionality, only basic characters set TODO: Support UTF-8 diacritics (á, ñ, ü...) to upper-case, check codepoints
 
 ## Parameters
 

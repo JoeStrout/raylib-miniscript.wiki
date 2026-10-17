@@ -1,4 +1,4 @@
-Open URL with default system browser (if available) NOTE: This function is only safe to use if you control the URL given A user could craft a malicious string performing another action Only call this function yourself not with user input or make sure to check the string yourself REF: https://github.com/raysan5/raylib/issues/686
+Open URL with default system browser (if available) WARNING: This function is only safe to use if you control the URL given, a user could craft a malicious string to perform and undesired action NOTE: Some safety checks have been added to mitigate security issues
 
 ## Parameters
 

@@ -12,29 +12,29 @@
 |[DrawCubeWires](raylib.DrawCubeWires) |**position**, **width**=1.0, **height**=1.0, **length**=1.0, **color**=WHITE |Draw cube wires |
 |[DrawCubeWiresV](raylib.DrawCubeWiresV) |**position**, **size**=[1, 1, 1], **color**=WHITE |Draw cube wires (vector version) |
 |[DrawSphere](raylib.DrawSphere) |**centerPos**, **radius**=1.0, **color**=WHITE |Draw sphere |
-|[DrawSphereEx](raylib.DrawSphereEx) |**centerPos**, **radius**=1.0, **rings**=16, **slices**=16, **color**=WHITE |Draw sphere with extended parameters |
+|[DrawSphereEx](raylib.DrawSphereEx) |**centerPos**, **radius**=1.0, **rings**=16, **slices**=16, **color**=WHITE |Draw sphere with defined rings and slices |
 |[DrawSphereWires](raylib.DrawSphereWires) |**centerPos**, **radius**=1.0, **rings**=16, **slices**=16, **color**=WHITE |Draw sphere wires |
-|[DrawCylinder](raylib.DrawCylinder) |**position**, **radiusTop**=1.0, **radiusBottom**=1.0, **height**=2.0, **slices**=16, **color**=WHITE |Draw a cylinder NOTE: It could be also used for pyramid and cone |
+|[DrawCylinder](raylib.DrawCylinder) |**position**, **radiusTop**=1.0, **radiusBottom**=1.0, **height**=2.0, **sides**=16, **color**=WHITE |Draw a cylinder NOTE: It could be also used for pyramid and cone |
 |[DrawCylinderEx](raylib.DrawCylinderEx) |**startPos**, **endPos**, **startRadius**=1.0, **endRadius**=1.0, **sides**=16, **color**=WHITE |Draw a cylinder with base at startPos and top at endPos NOTE: It could be also used for pyramid and cone |
-|[DrawCylinderWires](raylib.DrawCylinderWires) |**position**, **radiusTop**=1.0, **radiusBottom**=1.0, **height**=2.0, **slices**=16, **color**=WHITE |Draw a wired cylinder NOTE: It could be also used for pyramid and cone |
+|[DrawCylinderWires](raylib.DrawCylinderWires) |**position**, **radiusTop**=1.0, **radiusBottom**=1.0, **height**=2.0, **sides**=16, **color**=WHITE |Draw a wired cylinder NOTE: It could be also used for pyramid and cone |
 |[DrawCylinderWiresEx](raylib.DrawCylinderWiresEx) |**startPos**, **endPos**, **startRadius**=1.0, **endRadius**=1.0, **sides**=16, **color**=WHITE |Draw a wired cylinder with base at startPos and top at endPos NOTE: It could be also used for pyramid and cone |
-|[DrawCapsule](raylib.DrawCapsule) |**startPos**, **endPos**, **radius**=1.0, **slices**=16, **rings**=8, **color**=WHITE |Draw a capsule with the center of its sphere caps at startPos and endPos |
-|[DrawCapsuleWires](raylib.DrawCapsuleWires) |**startPos**, **endPos**, **radius**=1.0, **slices**=16, **rings**=8, **color**=WHITE |Draw capsule wires with the center of its sphere caps at startPos and endPos |
+|[DrawCapsule](raylib.DrawCapsule) |**startPos**, **endPos**, **radius**=1.0, **rings**=8, **slices**=16, **color**=WHITE |Draw a capsule with the center of its sphere caps at startPos and endPos |
+|[DrawCapsuleWires](raylib.DrawCapsuleWires) |**startPos**, **endPos**, **radius**=1.0, **rings**=8, **slices**=16, **color**=WHITE |Draw capsule wires with the center of its sphere caps at startPos and endPos |
 |[DrawPlane](raylib.DrawPlane) |**centerPos**, **size**=[1, 1], **color**=WHITE |Draw a plane |
 |[DrawRay](raylib.DrawRay) |**ray**, **color**=WHITE |Draw a ray line |
 |[DrawGrid](raylib.DrawGrid) |**slices**=10, **spacing**=1.0 |Draw a grid centered at (0, 0, 0) |
 |[DrawBillboard](raylib.DrawBillboard) |**camera**, **texture**, **position**, **scale**=1.0, **tint**=WHITE |Draw a billboard |
-|[DrawBillboardRec](raylib.DrawBillboardRec) |**camera**, **texture**, **source**, **position**, **size**=[1, 1], **tint**=WHITE |Draw a billboard (part of a texture defined by a rectangle) |
-|[DrawBillboardPro](raylib.DrawBillboardPro) |**camera**, **texture**, **source**, **position**, **up**=[0, 1, 0], **size**=[1, 1], **origin**=[0.5, 0.5], **rotation**=0, **tint**=WHITE |Draw a billboard with additional parameters |
+|[DrawBillboardRec](raylib.DrawBillboardRec) |**camera**, **texture**, **rec**, **position**, **size**=[1, 1], **tint**=WHITE |Draw a billboard (part of a texture defined by a rectangle) |
+|[DrawBillboardPro](raylib.DrawBillboardPro) |**camera**, **texture**, **rec**, **position**, **up**=[0, 1, 0], **size**=[1, 1], **origin**=[0.5, 0.5], **rotation**=0, **tint**=WHITE |Draw a billboard texture defined by source rectangle with scaling and rotation |
 |[LoadModel](raylib.LoadModel) |**fileName** |Load model from files (mesh and material) |
 |[LoadModelFromMesh](raylib.LoadModelFromMesh) |**mesh** |Load model from generated mesh WARNING: A shallow copy of mesh is generated, passed by value, as long as struct contains pointers to data and some values, get a copy of mesh pointing to same data as original version... be careful! |
-|[IsModelValid](raylib.IsModelValid) |**model** |Check if a model is valid (loaded in GPU, VAO/VBOs) |
+|[IsModelValid](raylib.IsModelValid) |**model** |Check if model is valid (loaded in GPU, VAO/VBOs) |
 |[UnloadModel](raylib.UnloadModel) |**model** |Unload model (meshes/materials) from memory (RAM and/or VRAM) NOTE: This function takes care of all model elements, for a detailed control over them, use UnloadMesh() and UnloadMaterial() |
 |[GetModelBoundingBox](raylib.GetModelBoundingBox) |**model** |Compute model bounding box limits (considers all meshes) |
 |[DrawModel](raylib.DrawModel) |**model**, **position**=[0, 0, 0], **scale**=1.0, **tint**=WHITE |Draw a model (with texture if set) |
-|[DrawModelEx](raylib.DrawModelEx) |**model**, **position**=[0, 0, 0], **rotationAxis**=[0, 1, 0], **rotationAngle**=0, **scale**=[1, 1, 1], **tint**=WHITE |Draw a model with extended parameters |
+|[DrawModelEx](raylib.DrawModelEx) |**model**, **position**=[0, 0, 0], **rotationAxis**=[0, 1, 0], **rotationAngle**=0, **scale**=[1, 1, 1], **tint**=WHITE |Draw a model with custom transform |
 |[DrawModelWires](raylib.DrawModelWires) |**model**, **position**=[0, 0, 0], **scale**=1.0, **tint**=WHITE |Draw a model wires (with texture if set) |
-|[DrawModelWiresEx](raylib.DrawModelWiresEx) |**model**, **position**=[0, 0, 0], **rotationAxis**=[0, 1, 0], **rotationAngle**=0, **scale**=[1, 1, 1], **tint**=WHITE |Draw a model wires (with texture if set) with extended parameters |
+|[DrawModelWiresEx](raylib.DrawModelWiresEx) |**model**, **position**=[0, 0, 0], **rotationAxis**=[0, 1, 0], **rotationAngle**=0, **scale**=[1, 1, 1], **tint**=WHITE |Draw a model wires with custom transform |
 |[DrawBoundingBox](raylib.DrawBoundingBox) |**box**, **color**=WHITE |Draw a bounding box with wires |
 |[UploadMesh](raylib.UploadMesh) |**mesh**, **dynamic**=0 |Upload vertex data into a VAO (if supported) and VBO |
 |[UpdateMeshBuffer](raylib.UpdateMeshBuffer) |**mesh**, **index**, **data**, **offset**=0 |Update mesh vertex data in GPU for a specific buffer index |
@@ -52,13 +52,13 @@
 |[GenMeshHemiSphere](raylib.GenMeshHemiSphere) |**radius**=1.0, **rings**=16, **slices**=16 |Generate hemisphere mesh (half sphere, no bottom cap) |
 |[GenMeshCylinder](raylib.GenMeshCylinder) |**radius**=1.0, **height**=2.0, **slices**=16 |Generate cylinder mesh |
 |[GenMeshCone](raylib.GenMeshCone) |**radius**=1.0, **height**=2.0, **slices**=16 |Generate cone/pyramid mesh |
-|[GenMeshTorus](raylib.GenMeshTorus) |**radius**=1.0, **size**=0.5, **radSeg**=16, **sides**=16 |Generate torus mesh |
+|[GenMeshTorus](raylib.GenMeshTorus) |**radius**=1.0, **size**=0.5, **radSeg**=16, **sides**=16 |Generate torus mesh NOTE: The distance between the center of the hole and the center of the tube is half size of the radius of the tube (radius*size/2) |
 |[GenMeshKnot](raylib.GenMeshKnot) |**radius**=1.0, **size**=0.5, **radSeg**=16, **sides**=16 |Generate trefoil knot mesh |
 |[GenMeshHeightmap](raylib.GenMeshHeightmap) |**heightmap**, **size**=[1, 1, 1] |Generate a mesh from heightmap NOTE: Vertex data is uploaded to GPU |
 |[GenMeshCubicmap](raylib.GenMeshCubicmap) |**cubicmap**, **cubeSize**=[1, 1, 1] |Generate a cubes mesh from pixel data NOTE: Vertex data is uploaded to GPU |
 |[LoadMaterials](raylib.LoadMaterials) |**fileName** |Load materials from model file |
 |[LoadMaterialDefault](raylib.LoadMaterialDefault) | |Load default material (Supports: DIFFUSE, SPECULAR, NORMAL maps) |
-|[IsMaterialValid](raylib.IsMaterialValid) |**material** |Check if a material is valid (map textures loaded in GPU) |
+|[IsMaterialValid](raylib.IsMaterialValid) |**material** |Check if material is valid (map textures loaded in GPU) |
 |[UnloadMaterial](raylib.UnloadMaterial) |**material** |Unload material from memory |
 |[SetMaterialTexture](raylib.SetMaterialTexture) |**material**, **mapType**, **texture** |Set texture for a material map type (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...) NOTE: Previous texture should be manually unloaded |
 |[GetMaterialShader](raylib.GetMaterialShader) |**material** | |

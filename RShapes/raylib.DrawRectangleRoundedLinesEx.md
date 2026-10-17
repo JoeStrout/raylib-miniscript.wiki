@@ -1,4 +1,4 @@
-Draw rectangle with rounded edges outline
+Draw rectangle with rounded edges outline with line thickness
 
 ## Parameters
 
@@ -7,7 +7,7 @@ Draw rectangle with rounded edges outline
 |rec |  | |
 |roundness | 0.0 | |
 |segments | 0 | |
-|lineThick | 1.0 | |
+|thick | 1.0 | |
 |color | WHITE | |
 
 ## Return value

@@ -4,6 +4,7 @@
 |-----|------------|---------|
 |[len](RawData.len) | |get the size of this RawData object in bytes |
 |[resize](RawData.resize) |**bytes**=32 |resize this RawData object to the given number of bytes |
+|[len=](RawData.len=) |**value** |set the size of this RawData object in bytes (same as resize) |
 |[byte](RawData.byte) |**offset**=0 |get unsigned byte (0-255) at the given byte offset |
 |[setByte](RawData.setByte) |**offset**=0, **value**=0 |set unsigned byte at the given byte offset |
 |[sbyte](RawData.sbyte) |**offset**=0 |get signed byte (-128 to 127) at the given byte offset |

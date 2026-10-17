@@ -1,4 +1,4 @@
-Draw an image (source) within an image (destination) NOTE: Color tint is applied to source image
+Draw an image within an image
 
 ## Parameters
 
@@ -6,8 +6,8 @@ Draw an image (source) within an image (destination) NOTE: Color tint is applied
 |-----|------------|---------|
 |dst |  | |
 |src |  | |
-|srcRec |  | |
-|dstRec |  | |
+|posX | 0 | |
+|posY | 0 | |
 |tint | WHITE | |
 
 ## Return value
@@ -16,14 +16,14 @@ None.
 
 ## Notes
 
+Draws all of `src` at its original size.
+
 ## Example
 
 ```miniscript
 dst = raylib.GenImageColor(128, 128, raylib.BLACK)
 src = raylib.GenImageColor(32, 32, raylib.RED)
-srcRec = {x:0, y:0, width:32, height:32}
-dstRec = {x:48, y:48, width:32, height:32}
-raylib.ImageDraw dst, src, srcRec, dstRec, raylib.WHITE
+raylib.ImageDrawImage dst, src, 48, 48
 raylib.UnloadImage src
 raylib.ExportImage dst, "composed.png"
 raylib.UnloadImage dst

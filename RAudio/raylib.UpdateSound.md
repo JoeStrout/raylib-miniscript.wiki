@@ -6,7 +6,7 @@ Update sound buffer with new data PARAMS: [data], format must match sound.stream
 |-----|------------|---------|
 |sound |  | |
 |data |  | |
-|sampleCount |  | |
+|frameCount |  | |
 
 ## Return value
 

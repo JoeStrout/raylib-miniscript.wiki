@@ -1,4 +1,4 @@
-Checks if wave data is valid (data loaded and parameters)
+Check if wave data is valid (data loaded and parameters)
 
 ## Parameters
 

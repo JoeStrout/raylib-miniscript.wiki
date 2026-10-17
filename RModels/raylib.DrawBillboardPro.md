@@ -1,4 +1,4 @@
-Draw a billboard with additional parameters
+Draw a billboard texture defined by source rectangle with scaling and rotation
 
 ## Parameters
 
@@ -6,7 +6,7 @@ Draw a billboard with additional parameters
 |-----|------------|---------|
 |camera |  | |
 |texture |  | |
-|source |  | |
+|rec |  | |
 |position |  | |
 |up | [0, 1, 0] | |
 |size | [1, 1] | |

@@ -1,4 +1,4 @@
-Replace text string REQUIRES: strstr(), strncpy() WARNING: Allocated memory must be manually freed
+Replace text string REQUIRES: strstr(), memcpy() WARNING: Allocated memory must be manually freed
 
 ## Parameters
 

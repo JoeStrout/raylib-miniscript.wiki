@@ -1,4 +1,4 @@
-Get touch point identifier for given index
+Get touch point identifier for provided index
 
 ## Parameters
 

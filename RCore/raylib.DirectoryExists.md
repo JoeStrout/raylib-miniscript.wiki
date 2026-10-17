@@ -1,4 +1,4 @@
-Check if a directory path exists
+Check if directory path exists
 
 ## Parameters
 

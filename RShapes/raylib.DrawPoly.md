@@ -1,4 +1,4 @@
-Draw a regular polygon of n sides (Vector version)
+Draw a polygon of n sides
 
 ## Parameters
 

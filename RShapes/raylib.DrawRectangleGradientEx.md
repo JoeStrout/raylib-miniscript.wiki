@@ -1,4 +1,4 @@
-Draw a gradient-filled rectangle
+Draw a gradient-filled rectangle with custom vertex colors, counter-clockwise color order
 
 ## Parameters
 

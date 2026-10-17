@@ -1,4 +1,4 @@
-Check if a key has been released once
+Check if key has been released once
 
 ## Parameters
 

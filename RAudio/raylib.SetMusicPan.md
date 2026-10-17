@@ -1,4 +1,4 @@
-Set pan for a music
+Set pan for music
 
 ## Parameters
 

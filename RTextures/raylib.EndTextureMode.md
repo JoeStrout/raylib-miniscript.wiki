@@ -1,4 +1,4 @@
-Ends drawing to render texture
+End drawing to render texture
 
 ## Parameters
 

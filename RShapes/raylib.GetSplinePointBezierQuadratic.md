@@ -17,10 +17,12 @@ Get spline point for a given t [0.0f .. 1.0f], Quadratic Bezier
 
 ## Notes
 
+Renamed from `GetSplinePointBezierQuad` in raylib 6.2.
+
 ## Example
 
 ```miniscript
 // Get the midpoint on a quadratic Bezier segment
-pt = raylib.GetSplinePointBezierQuad([50,200], [200,50], [350,200], 0.5)
-print "Point: " + pt[0] + ", " + pt[1]
+pt = raylib.GetSplinePointBezierQuadratic([50,200], [200,50], [350,200], 0.5)
+print "Point: " + pt.x + ", " + pt.y
 ```

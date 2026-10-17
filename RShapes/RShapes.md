@@ -14,22 +14,25 @@
 |[DrawEllipseLines](raylib.DrawEllipseLines) |**centerX**=100, **centerY**=100, **radiusH**=32, **radiusV**=32, **color**=WHITE |Draw ellipse outline |
 |[DrawRing](raylib.DrawRing) |**center**=[100, 100], **innerRadius**=20, **outerRadius**=32, **startAngle**=0, **endAngle**=360, **segments**=36, **color**=WHITE |Draw ring |
 |[DrawRingLines](raylib.DrawRingLines) |**center**=[100, 100], **innerRadius**=20, **outerRadius**=32, **startAngle**=0, **endAngle**=360, **segments**=36, **color**=WHITE |Draw ring outline |
+|[DrawRingLinesEx](raylib.DrawRingLinesEx) |**center**=[100, 100], **innerRadius**=20, **outerRadius**=32, **startAngle**=0, **endAngle**=360, **segments**=36, **thick**=1.0, **color**=WHITE |Draw ring outline with line thickness |
 |[DrawRectangle](raylib.DrawRectangle) |**x**=0, **y**=0, **width**=256, **height**=256, **color**=WHITE |Draw a color-filled rectangle |
 |[DrawRectangleV](raylib.DrawRectangleV) |**position**=[0, 0], **size**=[256, 256], **color**=WHITE |Draw a color-filled rectangle (Vector version) NOTE: On OpenGL 3.3 and ES2 using QUADS to avoid drawing order issues |
 |[DrawRectangleRec](raylib.DrawRectangleRec) |**rec**, **color**=WHITE |Draw a color-filled rectangle |
 |[DrawRectanglePro](raylib.DrawRectanglePro) |**rec**, **origin**=[0, 0], **rotation**=0, **color**=WHITE |Draw a color-filled rectangle with pro parameters |
 |[DrawRectangleLines](raylib.DrawRectangleLines) |**x**=0, **y**=0, **width**=256, **height**=256, **color** |Draw rectangle outline WARNING: All Draw*Lines() functions use RL_LINES for drawing, it implies flushing the current batch and changing draw mode to RL_LINES but it solves another issue: https://github.com/raysan5/raylib/issues/3884 |
-|[DrawRectangleLinesEx](raylib.DrawRectangleLinesEx) |**rec**, **lineThick**=1, **color**=WHITE |Draw rectangle outline with extended parameters |
+|[DrawRectangleLinesEx](raylib.DrawRectangleLinesEx) |**rec**, **thick**=1, **color**=WHITE |Draw rectangle outline with line thickness |
 |[DrawRectangleRounded](raylib.DrawRectangleRounded) |**rec**, **roundness**=0.5, **segments**=36, **color**=WHITE |Draw rectangle with rounded edges |
 |[DrawRectangleRoundedLines](raylib.DrawRectangleRoundedLines) |**rec**, **roundness**=0.5, **segments**=36, **color**=WHITE |Draw rectangle with rounded edges |
 |[DrawRectangleGradientV](raylib.DrawRectangleGradientV) |**posX**=0, **posY**=0, **width**=256, **height**=256, **color1**=WHITE, **color2**=BLACK |Draw a vertical-gradient-filled rectangle |
 |[DrawRectangleGradientH](raylib.DrawRectangleGradientH) |**posX**=0, **posY**=0, **width**=256, **height**=256, **color1**=WHITE, **color2**=BLACK |Draw a horizontal-gradient-filled rectangle |
-|[DrawRectangleGradientEx](raylib.DrawRectangleGradientEx) |**rec**, **col1**, **col2**, **col3**, **col4** |Draw a gradient-filled rectangle |
+|[DrawRectangleGradientEx](raylib.DrawRectangleGradientEx) |**rec**, **col1**, **col2**, **col3**, **col4** |Draw a gradient-filled rectangle with custom vertex colors, counter-clockwise color order |
 |[DrawTriangle](raylib.DrawTriangle) |**v1**, **v2**, **v3**, **color**=WHITE |Draw a triangle NOTE: Vertex must be provided in counter-clockwise order |
+|[DrawTriangleGradient](raylib.DrawTriangleGradient) |**v1**, **v2**, **v3**, **c1**, **c2**, **c3** |Draw triangle with interpolated colors (vertex in counter-clockwise order!) |
 |[DrawTriangleLines](raylib.DrawTriangleLines) |**v1**, **v2**, **v3**, **color**=WHITE |Draw a triangle using lines NOTE: Vertex must be provided in counter-clockwise order |
-|[DrawPoly](raylib.DrawPoly) |**center**=[100, 100], **sides**=6, **radius**=32, **rotation**=0, **color**=WHITE |Draw a regular polygon of n sides (Vector version) |
+|[DrawTriangleLinesEx](raylib.DrawTriangleLinesEx) |**v1**, **v2**, **v3**, **thick**=1.0, **color**=WHITE |Draw a triangle using lines with thickness NOTE: Vertex must be provided in counter-clockwise order |
+|[DrawPoly](raylib.DrawPoly) |**center**=[100, 100], **sides**=6, **radius**=32, **rotation**=0, **color**=WHITE |Draw a polygon of n sides |
 |[DrawPolyLines](raylib.DrawPolyLines) |**center**=[100, 100], **sides**=6, **radius**=32, **rotation**=0, **color**=WHITE |Draw a polygon outline of n sides |
-|[DrawPolyLinesEx](raylib.DrawPolyLinesEx) |**center**=[100, 100], **sides**=6, **radius**=32, **rotation**=0, **lineThick**=1, **color**=WHITE | |
+|[DrawPolyLinesEx](raylib.DrawPolyLinesEx) |**center**=[100, 100], **sides**=6, **radius**=32, **rotation**=0, **thick**=1, **color**=WHITE | |
 |[CheckCollisionRecs](raylib.CheckCollisionRecs) |**rec1**, **rec2** |Check collision between two rectangles |
 |[CheckCollisionCircles](raylib.CheckCollisionCircles) |**center1**, **radius1**, **center2**, **radius2** |Check collision between two circles |
 |[CheckCollisionCircleRec](raylib.CheckCollisionCircleRec) |**center**, **radius**, **rec** |Check collision between circle and rectangle NOTE: Reviewed version to take into account corner limit case |
@@ -43,14 +46,17 @@
 |[CheckCollisionPointPoly](raylib.CheckCollisionPointPoly) |**point**, **points** |Check if point is within a polygon described by array of vertices NOTE: Based on http://jeffreythompson.org/collision-detection/poly-point.php |
 |[DrawCircleGradient](raylib.DrawCircleGradient) |**centerX**=0, **centerY**=0, **radius**=10.0, **colorInner**=WHITE, **colorOuter**=BLACK |Draw a gradient-filled circle |
 |[DrawCircleLinesV](raylib.DrawCircleLinesV) |**center**, **radius**=10.0, **color**=WHITE |Draw circle outline (Vector version) |
+|[DrawCircleLinesEx](raylib.DrawCircleLinesEx) |**center**, **radius**=10.0, **thick**=1.0, **color**=WHITE |Draw circle outline with line thickness |
 |[DrawCircleSector](raylib.DrawCircleSector) |**center**, **radius**=10.0, **startAngle**=0, **endAngle**=90.0, **segments**=36, **color**=WHITE |Draw a piece of a circle |
 |[DrawCircleSectorLines](raylib.DrawCircleSectorLines) |**center**, **radius**=10.0, **startAngle**=0, **endAngle**=90.0, **segments**=36, **color**=WHITE |Draw a piece of a circle outlines |
+|[DrawCircleSectorLinesEx](raylib.DrawCircleSectorLinesEx) |**center**, **radius**=10.0, **startAngle**=0, **endAngle**=90.0, **segments**=36, **thick**=1.0, **color**=WHITE |Draw a piece of a circle outlines with thickness |
 |[DrawEllipseV](raylib.DrawEllipseV) |**center**, **radiusH**=10.0, **radiusV**=5.0, **color**=WHITE |Draw ellipse (Vector version) |
 |[DrawEllipseLinesV](raylib.DrawEllipseLinesV) |**center**, **radiusH**=10.0, **radiusV**=5.0, **color**=WHITE |Draw ellipse outline |
+|[DrawEllipseLinesEx](raylib.DrawEllipseLinesEx) |**center**, **radiusH**=10.0, **radiusV**=5.0, **thick**=1.0, **color**=WHITE |Draw ellipse outline with thickness |
 |[DrawLineBezier](raylib.DrawLineBezier) |**startPos**, **endPos**, **thick**=1.0, **color**=WHITE |Draw line using cubic-bezier spline, in-out interpolation, no control points |
 |[DrawLineDashed](raylib.DrawLineDashed) |**startPos**, **endPos**, **dashSize**, **spaceSize**, **color**=WHITE |Draw a dashed line |
-|[DrawLineStrip](raylib.DrawLineStrip) |**points**, **color**=WHITE |Draw lines sequuence (using gl lines) |
-|[DrawRectangleRoundedLinesEx](raylib.DrawRectangleRoundedLinesEx) |**rec**, **roundness**=0.0, **segments**=0, **lineThick**=1.0, **color**=WHITE |Draw rectangle with rounded edges outline |
+|[DrawLineStrip](raylib.DrawLineStrip) |**points**, **color**=WHITE |Draw lines sequence (using gl lines) |
+|[DrawRectangleRoundedLinesEx](raylib.DrawRectangleRoundedLinesEx) |**rec**, **roundness**=0.0, **segments**=0, **thick**=1.0, **color**=WHITE |Draw rectangle with rounded edges outline with line thickness |
 |[DrawSplineLinear](raylib.DrawSplineLinear) |**points**, **thick**=1.0, **color**=WHITE |Draw spline: linear, minimum 2 points |
 |[DrawSplineBasis](raylib.DrawSplineBasis) |**points**, **thick**=1.0, **color**=WHITE |Draw spline: B-Spline, minimum 4 points |
 |[DrawSplineCatmullRom](raylib.DrawSplineCatmullRom) |**points**, **thick**=1.0, **color**=WHITE |Draw spline: Catmull-Rom, minimum 4 points |
@@ -64,11 +70,11 @@
 |[GetSplinePointLinear](raylib.GetSplinePointLinear) |**startPos**, **endPos**, **t** |Get spline point for a given t [0.0f .. 1.0f], Linear |
 |[GetSplinePointBasis](raylib.GetSplinePointBasis) |**p1**, **p2**, **p3**, **p4**, **t** |Get spline point for a given t [0.0f .. 1.0f], B-Spline |
 |[GetSplinePointCatmullRom](raylib.GetSplinePointCatmullRom) |**p1**, **p2**, **p3**, **p4**, **t** |Get spline point for a given t [0.0f .. 1.0f], Catmull-Rom |
-|[GetSplinePointBezierQuad](raylib.GetSplinePointBezierQuad) |**p1**, **c2**, **p3**, **t** |Get spline point for a given t [0.0f .. 1.0f], Quadratic Bezier |
+|[GetSplinePointBezierQuadratic](raylib.GetSplinePointBezierQuadratic) |**p1**, **c2**, **p3**, **t** |Get spline point for a given t [0.0f .. 1.0f], Quadratic Bezier |
 |[GetSplinePointBezierCubic](raylib.GetSplinePointBezierCubic) |**p1**, **c2**, **c3**, **p4**, **t** |Get spline point for a given t [0.0f .. 1.0f], Cubic Bezier |
 |[DrawTriangleFan](raylib.DrawTriangleFan) |**points**, **color**=WHITE |Draw a triangle fan defined by points NOTE: First vertex provided is the center, shared by all triangles By default, following vertex should be provided in counter-clockwise order |
 |[DrawTriangleStrip](raylib.DrawTriangleStrip) |**points**, **color**=WHITE |Draw a triangle strip defined by points NOTE: Every new vertex connects with previous two |
-|[SetShapesTexture](raylib.SetShapesTexture) |**texture**, **source** |Set texture and rectangle to be used on shapes drawing NOTE: It can be useful when using basic shapes and one single font, defining a font char white rectangle would allow drawing everything in a single draw call |
+|[SetShapesTexture](raylib.SetShapesTexture) |**texture**, **rec** |Set texture and rectangle to be used on shapes drawing NOTE: It can be useful when using basic shapes and one single font, defining a font char white rectangle would allow drawing everything in a single draw call |
 |[GetShapesTexture](raylib.GetShapesTexture) | |Get texture that is used for shapes drawing |
 |[GetShapesTextureRectangle](raylib.GetShapesTextureRectangle) | |Get texture source rectangle that is used for shapes drawing |
 

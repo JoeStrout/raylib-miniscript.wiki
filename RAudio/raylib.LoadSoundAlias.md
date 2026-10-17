@@ -1,4 +1,4 @@
-Clone sound from existing sound data, clone does not own wave data NOTE: Wave data must be unallocated manually and will be shared across all clones
+Load sound alias, clone sound from existing sound data, clone does not own wave data NOTE: Wave data must be unallocated manually and will be shared across all clones
 
 ## Parameters
 
@@ -10,7 +10,7 @@ Clone sound from existing sound data, clone does not own wave data NOTE: Wave da
 
 |Condition |Return Value|
 |------|------|
-|(always) |map|
+|(always) |number|
 
 ## Notes
 

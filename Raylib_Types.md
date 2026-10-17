@@ -241,6 +241,9 @@ Raylib functions return a map with three fields:
 |---|---|---|
 | `frameCount` | number | Total number of frames in the stream |
 | `looping` | number | 1 if looping is enabled, 0 otherwise |
+| `sampleRate` | number | Sample rate of the stream (frames per second) |
+| `sampleSize` | number | Bits per sample |
+| `channels` | number | Number of channels |
 
 ---
 
@@ -326,6 +329,9 @@ This is also the format **returned** by raylib functions.
 | Property | Type | Description |
 |---|---|---|
 | `frameCount` | number | Total number of frames in the sound |
+| `sampleRate` | number | Playback sample rate (frames per second); raylib converts loaded sounds to the audio device rate, so this may differ from the source file.  Duration in seconds is `frameCount / sampleRate` |
+| `sampleSize` | number | Bits per sample (32 for sounds loaded from files, which raylib converts to float) |
+| `channels` | number | Number of channels (2 for sounds loaded from files) |
 
 ---
 

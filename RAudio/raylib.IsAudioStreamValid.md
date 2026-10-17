@@ -1,4 +1,4 @@
-Checks if an audio stream is valid (buffers initialized)
+Check if an audio stream is valid (buffers initialized)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Compose a transformation matrix from rotational, translational and scaling components TODO: This function is not following raymath conventions defined in header: NOT self-contained
+Compose a transformation matrix from rotational, translational and scaling components
 
 ## Parameters
 

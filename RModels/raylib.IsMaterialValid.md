@@ -1,4 +1,4 @@
-Check if a material is valid (map textures loaded in GPU)
+Check if material is valid (map textures loaded in GPU)
 
 ## Parameters
 

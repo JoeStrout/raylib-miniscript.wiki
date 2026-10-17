@@ -1,4 +1,4 @@
-Disables cursor (lock cursor)
+Disable cursor (lock cursor)
 
 ## Parameters
 

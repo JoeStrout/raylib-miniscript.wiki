@@ -1,4 +1,4 @@
-Check if a given path point to a file
+Check if provided path point to a file
 
 ## Parameters
 

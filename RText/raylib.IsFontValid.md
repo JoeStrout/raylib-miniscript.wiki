@@ -1,4 +1,4 @@
-Check if a font is valid (font data loaded) WARNING: GPU texture not checked
+Check if font is valid (font data loaded) WARNING: GPU texture not checked
 
 ## Parameters
 

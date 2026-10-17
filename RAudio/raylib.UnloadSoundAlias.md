@@ -1,4 +1,4 @@
-Also delete the heap-allocated Sound
+UnloadSoundAlias
 
 ## Parameters
 

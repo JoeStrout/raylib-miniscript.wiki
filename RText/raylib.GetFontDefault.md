@@ -1,4 +1,4 @@
-Get the default font, useful to be used with extended parameters
+Get the default font
 
 ## Parameters
 
@@ -8,7 +8,7 @@ None.
 
 |Condition |Return Value|
 |------|------|
-|(always) |map|
+|(always) |number|
 
 ## Notes
 

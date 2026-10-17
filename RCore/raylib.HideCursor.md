@@ -1,4 +1,4 @@
-Hides mouse cursor
+Hide mouse cursor
 
 ## Parameters
 

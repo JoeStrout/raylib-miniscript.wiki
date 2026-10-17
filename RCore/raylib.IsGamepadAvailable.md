@@ -1,4 +1,4 @@
-Check if a gamepad is available
+Check if gamepad is available
 
 ## Parameters
 

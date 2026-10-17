@@ -1,4 +1,4 @@
-Load image from screen buffer and (screenshot)
+Load image from screen buffer (screenshot)
 
 ## Parameters
 

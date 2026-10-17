@@ -1,4 +1,4 @@
-Check if a shader is valid (loaded on GPU)
+Check if shader is valid (loaded on GPU)
 
 ## Parameters
 

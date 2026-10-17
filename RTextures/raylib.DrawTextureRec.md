@@ -5,7 +5,7 @@ Draw a part of a texture (defined by a rectangle)
 |Parameter | Default Value | Note |
 |-----|------------|---------|
 |texture |  | |
-|source |  | |
+|rec |  | |
 |position | [0, 0] | |
 |tint | WHITE | |
 

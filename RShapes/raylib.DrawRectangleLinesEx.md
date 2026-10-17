@@ -1,11 +1,11 @@
-Draw rectangle outline with extended parameters
+Draw rectangle outline with line thickness
 
 ## Parameters
 
 |Parameter | Default Value | Note |
 |-----|------------|---------|
 |rec |  | |
-|lineThick | 1 | |
+|thick | 1 | |
 |color | WHITE | |
 
 ## Return value

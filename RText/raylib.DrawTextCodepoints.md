@@ -1,4 +1,4 @@
-Draw multiple character (codepoints)
+Draw multiple characters (codepoints)
 
 ## Parameters
 

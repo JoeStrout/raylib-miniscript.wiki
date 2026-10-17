@@ -1,4 +1,4 @@
-Check if a gamepad button has been pressed once
+Check if gamepad button has been pressed once
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Check if a render texture is valid (loaded in GPU)
+Check if render texture is valid (loaded in GPU)
 
 ## Parameters
 

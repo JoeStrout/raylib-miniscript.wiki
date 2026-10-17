@@ -1,4 +1,4 @@
-Check if two text string are equal REQUIRES: strcmp()
+Check if two text strings are equal REQUIRES: strcmp()
 
 ## Parameters
 

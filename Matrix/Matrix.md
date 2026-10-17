@@ -56,5 +56,8 @@
 |[readRawData](Matrix.readRawData) |**rd**, **dtype**="auto", **startPos**=0 |Read data from a RawData buffer into this matrix, returning the position after what was read |
 |[format](Matrix.format) |**fieldWidth**=10, **precision**, **columnSep**="", **rowSep** |Get the matrix as a human-readable table string |
 |[size](Matrix.size) | |Get the shape of the matrix as [rows, columns] |
+|[size=](Matrix.size=) |**value** |Set the shape, keeping the top-left block and zero-filling any new elements |
+|[rows=](Matrix.rows=) |**value** |Set the number of rows, keeping the top-left block and zero-filling any new elements |
+|[columns=](Matrix.columns=) |**value** |Set the number of columns, keeping the top-left block and zero-filling any new elements |
 |[capacity](Matrix.capacity) | |Get how many elements the matrix can hold without reallocating |
 

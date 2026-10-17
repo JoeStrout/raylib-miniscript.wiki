@@ -8,7 +8,7 @@ Draw a wired cylinder NOTE: It could be also used for pyramid and cone
 |radiusTop | 1.0 | |
 |radiusBottom | 1.0 | |
 |height | 2.0 | |
-|slices | 16 | |
+|sides | 16 | |
 |color | WHITE | |
 
 ## Return value

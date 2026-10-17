@@ -1,4 +1,4 @@
-Ends 3D mode and returns to default 2D orthographic mode
+End 3D mode and returns to default 2D orthographic mode
 
 ## Parameters
 
