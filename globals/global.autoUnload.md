@@ -10,7 +10,7 @@ Flag a raylib resource to be unloaded automatically when no longer referenced; r
 
 |Condition |Return Value|
 |------|------|
-|(always) |resource or error|
+|(always) |number|
 
 ## Notes
 
