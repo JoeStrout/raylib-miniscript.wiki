@@ -1,3 +1,9 @@
+## Guides
+
+- [Publishing to the Web](Publishing-to-the-Web)
+- [Profiling](Profiling)
+
+
 ## Raylib
 
 - [Raylib Types](Raylib_Types)
