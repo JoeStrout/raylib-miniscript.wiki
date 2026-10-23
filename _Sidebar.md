@@ -1,5 +1,6 @@
 ## Guides
 
+- [The Main Loop](The-Main-Loop)
 - [Publishing to the Web](Publishing-to-the-Web)
 - [Profiling](Profiling)
 

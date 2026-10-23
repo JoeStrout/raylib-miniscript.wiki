@@ -15,7 +15,7 @@ This produces a `build-web` folder containing:
 | `raylib-miniscript.html` | the page that hosts the game |
 | `raylib-miniscript.js`, `raylib-miniscript.wasm` | the engine |
 | `index.html` | a redirect to `raylib-miniscript.html`, so the folder's plain URL works |
-| `assets/` | a copy of your game's files: `main.ms`, imported modules, images, sounds, and so on |
+| `assets/` | a link to your project's `assets` folder (`main.ms`, imported modules, images, sounds, and so on), not a copy, so the page always sees your latest files |
 
 ## Testing locally
 
@@ -26,7 +26,7 @@ cd build-web
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000>.  Leave the server running while you work; after a rebuild, just reload the page.
+Then open <http://localhost:8000>.  Leave the server running while you work; after a rebuild, or after editing anything in `assets`, just reload the page.
 
 ## Two ways to deliver your files
 
@@ -34,7 +34,7 @@ The engine always starts by running `assets/main.ms`.  There are two ways to get
 
 ### Loose files (the default)
 
-The page fetches each file from the server when the game first asks for it: the main script, each `import`, and each image, sound, font or shader.  To publish, upload the whole `build-web` folder, including `assets/`.
+The page fetches each file from the server when the game first asks for it: the main script, each `import`, and each image, sound, font or shader.  To publish, upload the whole `build-web` folder, including the files in `assets/`.  Since `build-web/assets` is a link, copy the folder in a way that follows it, such as `cp -RL build-web mygame` or `rsync -aL build-web/ server:mygame/`; plain `cp -R`, `rsync -a` and most zip tools copy only the link itself, which won't work on the server.
 
 That's one network request per file.  `import` is the costly part: it looks for a module in each folder on the import path in turn (by default, the main script's folder and then its `lib` folder), and each place it isn't found is a wasted request that returns "404 Not Found".  A game with dozens of modules can make hundreds of requests before its title screen appears.  Each request is fast on your own machine, but over the internet they add up.
 

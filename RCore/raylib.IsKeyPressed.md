@@ -14,6 +14,8 @@ Check if key has been pressed once
 
 ## Notes
 
+A key counts as "pressed" until the next `EndDrawing`.  On the web, a check placed between `EndDrawing` and `yield` never sees the key, so `yield` right after `EndDrawing`.  See [The Main Loop](The-Main-Loop).
+
 ## Example
 
 ```miniscript
@@ -25,6 +27,7 @@ while not raylib.WindowShouldClose
     raylib.ClearBackground color.white
     raylib.DrawText "Space presses: " + count, 10, 10, 20, color.black
     raylib.EndDrawing
+    yield
 end while
 raylib.CloseWindow
 ```
