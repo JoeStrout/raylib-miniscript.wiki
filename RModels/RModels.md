@@ -38,6 +38,8 @@
 |[DrawBoundingBox](raylib.DrawBoundingBox) |**box**, **color**=WHITE |Draw a bounding box with wires |
 |[UploadMesh](raylib.UploadMesh) |**mesh**, **dynamic**=0 |Upload vertex data into a VAO (if supported) and VBO |
 |[UpdateMeshBuffer](raylib.UpdateMeshBuffer) |**mesh**, **index**, **data**, **offset**=0 |Update mesh vertex data in GPU for a specific buffer index |
+|[MakeMesh](raylib.MakeMesh) |**vertices**, **indices**=null, **texcoords**=null, **normals**=null, **colors**=null, **dynamic**=0 |Make a mesh from vertex data: flat lists of numbers, lists of vectors/colors (one per vertex), or RawData. vertices is required (3 numbers per vertex); indices (3 per triangle, 0-65535), texcoords (2 per vertex), normals (3 per vertex) and colors (4 per vertex, 0-255) are optional. The mesh is uploaded to the GPU (with dynamic buffers if dynamic is true, for frequent UpdateMeshBuffer calls), ready to draw; UnloadMesh frees it |
+|[GetMeshBuffer](raylib.GetMeshBuffer) |**mesh**, **index** |Get a copy of one of a mesh's vertex data arrays, as a flat list of numbers, by the same index UpdateMeshBuffer takes: 0 vertices, 1 texcoords, 2 normals, 3 colors, 4 tangents, 5 texcoords2, 6 indices, 7 boneIndices, 8 boneWeights. Returns null if the mesh has no such data |
 |[UnloadMesh](raylib.UnloadMesh) |**mesh** |Unload mesh from memory (RAM and VRAM) |
 |[DrawMesh](raylib.DrawMesh) |**mesh**, **material**, **transform**=MatrixIdentity |Draw a 3d mesh with material and transform |
 |[DrawMeshInstanced](raylib.DrawMeshInstanced) |**mesh**, **material**, **transforms** |Draw multiple mesh instances with material and different transforms |
@@ -61,6 +63,7 @@
 |[IsMaterialValid](raylib.IsMaterialValid) |**material** |Check if material is valid (map textures loaded in GPU) |
 |[UnloadMaterial](raylib.UnloadMaterial) |**material** |Unload material from memory. Also unloads the shader and every texture map set on it, so don't unload those separately |
 |[SetMaterialTexture](raylib.SetMaterialTexture) |**material**, **mapType**, **texture** |Set texture for a material map type (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...) NOTE: Previous texture should be manually unloaded. The material owns the new texture: UnloadMaterial unloads it |
+|[SetMaterialColor](raylib.SetMaterialColor) |**material**, **mapType**, **color**=WHITE |Set the color of one map (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...) of a material. The diffuse color tints whatever is drawn with the material, multiplied with its texture. |
 |[GetMaterialShader](raylib.GetMaterialShader) |**material** | |
 |[SetMaterialShader](raylib.SetMaterialShader) |**material**, **shader** | |
 |[GetMaterialShaderLocation](raylib.GetMaterialShaderLocation) |**material**, **uniformName** | |
@@ -73,11 +76,15 @@
 |[SetModelMaterialShader](raylib.SetModelMaterialShader) |**model**, **materialIndex**, **shader** |Set the shader of one material of a model. Use this to shade a model with a custom shader; BeginShaderMode does not affect DrawModel. The script keeps ownership of the shader and must unload it with UnloadShader. |
 |[SetModelMaterialTexture](raylib.SetModelMaterialTexture) |**model**, **materialIndex**, **mapType**, **texture** |Set the texture of one map (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...) of one material of a model. The script keeps ownership of the texture and must unload it with UnloadTexture. |
 |[SetModelMaterialColor](raylib.SetModelMaterialColor) |**model**, **materialIndex**, **mapType**, **color**=WHITE |Set the color of one map (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...) of one material of a model. The diffuse color tints the model, multiplied with the texture and the DrawModel tint. |
+|[GetModelMesh](raylib.GetModelMesh) |**model**, **meshIndex**=0 |Get one of a model's meshes, for DrawMesh, GetRayCollisionMesh, GetMeshBoundingBox, GetMeshBuffer, UpdateMeshBuffer and the like. The model owns the mesh: don't unload it separately. Functions that change the Mesh struct itself (GenMeshTangents, UploadMesh) do not affect the model; use them before LoadModelFromMesh |
+|[GetModelTransform](raylib.GetModelTransform) |**model** |Get a model's local transform matrix, which DrawModel applies before the position, rotation and scale it is given |
+|[SetModelTransform](raylib.SetModelTransform) |**model**, **transform** |Set a model's local transform matrix, which DrawModel applies before the position, rotation and scale it is given |
 |[LoadModelAnimations](raylib.LoadModelAnimations) |**fileName** |Load model animations from file |
 |[UpdateModelAnimation](raylib.UpdateModelAnimation) |**model**, **animation**, **frame**=0 |Update model animation data (vertex buffers / bone matrices) for a specific pose NOTE 1: Request frame could be fractional, using a lerp interpolation between two frames NOTE 2: Updated vertex animation data is uploaded to GPU in case of CPU skinning, for GPU skinning, bone matrices are uploaded to shader on DrawModelEx() |
 |[UpdateModelAnimationEx](raylib.UpdateModelAnimationEx) |**model**, **animationA**, **frameA**=0, **animationB**, **frameB**=0, **blend**=0 |Update model animation data (vertex buffers / bone matrices) for a specific pose, defined by two different animations at specific frames blended together NOTE 1: Request frames could be fractional, using a lerp interpolation between two frames NOTE 2: Updated vertex animation data is uploaded to GPU in case of CPU skinning, for GPU skinning, bone matrices are uploaded to shader on DrawModelEx() |
 |[UnloadModelAnimations](raylib.UnloadModelAnimations) |**animations** |Unload animation array data |
 |[IsModelAnimationValid](raylib.IsModelAnimationValid) |**model**, **animation** |Check model animation skeleton match NOTE: Only number of bones and parent connections are checked |
+|[GetModelAnimationPose](raylib.GetModelAnimationPose) |**animation**, **frame**=0 |Get an animation's bone poses at one keyframe: a list of {translation, rotation, scale}, one per bone (in the order of the model's bones list). Returns null if the frame is out of range |
 |[CheckCollisionSpheres](raylib.CheckCollisionSpheres) |**center1**, **radius1**, **center2**, **radius2** |Check collision between two spheres |
 |[CheckCollisionBoxes](raylib.CheckCollisionBoxes) |**box1**, **box2** |Check collision between two boxes NOTE: Boxes are defined by two points minimum and maximum |
 |[CheckCollisionBoxSphere](raylib.CheckCollisionBoxSphere) |**box**, **center**, **radius** |Check collision between box and sphere |

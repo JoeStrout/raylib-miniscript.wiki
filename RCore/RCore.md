@@ -33,6 +33,8 @@
 |[EndShaderMode](raylib.EndShaderMode) | |End custom shader mode (returns to default shader) |
 |[GetShaderLocation](raylib.GetShaderLocation) |**shader**, **uniformName** |Get shader uniform location |
 |[GetShaderLocationAttrib](raylib.GetShaderLocationAttrib) |**shader**, **attribName** |Get shader attribute location |
+|[GetShaderLoc](raylib.GetShaderLoc) |**shader**, **locIndex** |Get one entry of a shader's location table (SHADER_LOC_MATRIX_MODEL, SHADER_LOC_VECTOR_VIEW...): the uniform or attribute location raylib uses for it, or -1 if none |
+|[SetShaderLoc](raylib.SetShaderLoc) |**shader**, **locIndex**, **location** |Set one entry of a shader's location table (SHADER_LOC_MATRIX_MODEL, SHADER_LOC_VECTOR_VIEW...), usually to a location from GetShaderLocation, so raylib feeds that uniform or attribute when drawing. Every copy of the shader shares the table |
 |[SetShaderValueMatrix](raylib.SetShaderValueMatrix) |**shader**, **locIndex**, **mat** |Set shader uniform value (matrix 4x4) |
 |[SetShaderValueTexture](raylib.SetShaderValueTexture) |**shader**, **locIndex**, **texture** |Set shader uniform value for texture |
 |[SetShaderValue](raylib.SetShaderValue) |**shader**, **locIndex**, **value**, **uniformType**=SHADER_UNIFORM_FLOAT |Set shader uniform value |
