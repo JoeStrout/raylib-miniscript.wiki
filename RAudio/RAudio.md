@@ -31,7 +31,7 @@
 |[SeekMusicStream](raylib.SeekMusicStream) |**music**, **position**=0 |Seek music to a certain position (in seconds) |
 |[SetMusicVolume](raylib.SetMusicVolume) |**music**, **volume**=1.0 |Set volume for music |
 |[SetMusicPitch](raylib.SetMusicPitch) |**music**, **pitch**=1.0 |Set pitch for music |
-|[SetMusicPan](raylib.SetMusicPan) |**music**, **pan**=0.5 |Set pan for music |
+|[SetMusicPan](raylib.SetMusicPan) |**music**, **pan**=0.0 |Set pan for music |
 |[GetMusicTimeLength](raylib.GetMusicTimeLength) |**music** |Get music time length (in seconds) |
 |[GetMusicTimePlayed](raylib.GetMusicTimePlayed) |**music** |Get current music time played (in seconds) |
 |[LoadSound](raylib.LoadSound) |**fileName** |Load sound from file NOTE: The entire file is loaded to memory to be played (no-streaming) |
@@ -39,7 +39,7 @@
 |[LoadSoundAlias](raylib.LoadSoundAlias) |**source** |Load sound alias, clone sound from existing sound data, clone does not own wave data NOTE: Wave data must be unallocated manually and will be shared across all clones |
 |[IsSoundValid](raylib.IsSoundValid) |**sound** |Check if sound is valid (data loaded and buffers initialized) |
 |[UnloadSound](raylib.UnloadSound) |**sound** |Unload sound |
-|[UnloadSoundAlias](raylib.UnloadSoundAlias) |**alias** | |
+|[UnloadSoundAlias](raylib.UnloadSoundAlias) |**alias** |Unload a sound alias (does not deallocate sample data) |
 |[PlaySound](raylib.PlaySound) |**sound** |Play a sound |
 |[StopSound](raylib.StopSound) |**sound** |Stop reproducing a sound |
 |[PauseSound](raylib.PauseSound) |**sound** |Pause a sound |
@@ -48,7 +48,7 @@
 |[UpdateSound](raylib.UpdateSound) |**sound**, **data**, **frameCount** |Update sound buffer with new data PARAMS: [data], format must match sound.stream.sampleSize, default 32 bit float - stereo PARAMS: [frameCount] must not exceed sound.frameCount |
 |[SetSoundVolume](raylib.SetSoundVolume) |**sound**, **volume**=1.0 |Set volume for a sound |
 |[SetSoundPitch](raylib.SetSoundPitch) |**sound**, **pitch**=1.0 |Set pitch for a sound |
-|[SetSoundPan](raylib.SetSoundPan) |**sound**, **pan**=0.5 |Set pan for a sound |
+|[SetSoundPan](raylib.SetSoundPan) |**sound**, **pan**=0.0 |Set pan for a sound |
 |[LoadAudioStream](raylib.LoadAudioStream) |**sampleRate**=44100, **sampleSize**=32, **channels**=1 |Load audio stream (to stream audio pcm data) |
 |[IsAudioStreamValid](raylib.IsAudioStreamValid) |**stream** |Check if an audio stream is valid (buffers initialized) |
 |[UnloadAudioStream](raylib.UnloadAudioStream) |**stream** |Unload audio stream and free memory |
@@ -61,6 +61,6 @@
 |[StopAudioStream](raylib.StopAudioStream) |**stream** |Stop audio stream |
 |[SetAudioStreamVolume](raylib.SetAudioStreamVolume) |**stream**, **volume**=1.0 |Set volume for audio stream (1.0 is max level) |
 |[SetAudioStreamPitch](raylib.SetAudioStreamPitch) |**stream**, **pitch**=1.0 |Set pitch for audio stream (1.0 is base level) |
-|[SetAudioStreamPan](raylib.SetAudioStreamPan) |**stream**, **pan**=0.5 |Set pan for audio stream |
+|[SetAudioStreamPan](raylib.SetAudioStreamPan) |**stream**, **pan**=0.0 |Set pan for audio stream |
 |[SetAudioStreamBufferSizeDefault](raylib.SetAudioStreamBufferSizeDefault) |**size**=4096 |Default size for new audio streams |
 

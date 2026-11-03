@@ -1,4 +1,4 @@
-UnloadSoundAlias
+Unload a sound alias (does not deallocate sample data)
 
 ## Parameters
 

@@ -5,7 +5,7 @@ Set pan for audio stream
 |Parameter | Default Value | Note |
 |-----|------------|---------|
 |stream |  | |
-|pan | 0.5 | |
+|pan | 0.0 | |
 
 ## Return value
 

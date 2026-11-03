@@ -1,4 +1,4 @@
-Unload material from memory
+Unload material from memory. Also unloads the shader and every texture map set on it, so don't unload those separately
 
 ## Parameters
 

@@ -59,8 +59,8 @@
 |[LoadMaterials](raylib.LoadMaterials) |**fileName** |Load materials from model file |
 |[LoadMaterialDefault](raylib.LoadMaterialDefault) | |Load default material (Supports: DIFFUSE, SPECULAR, NORMAL maps) |
 |[IsMaterialValid](raylib.IsMaterialValid) |**material** |Check if material is valid (map textures loaded in GPU) |
-|[UnloadMaterial](raylib.UnloadMaterial) |**material** |Unload material from memory |
-|[SetMaterialTexture](raylib.SetMaterialTexture) |**material**, **mapType**, **texture** |Set texture for a material map type (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...) NOTE: Previous texture should be manually unloaded |
+|[UnloadMaterial](raylib.UnloadMaterial) |**material** |Unload material from memory. Also unloads the shader and every texture map set on it, so don't unload those separately |
+|[SetMaterialTexture](raylib.SetMaterialTexture) |**material**, **mapType**, **texture** |Set texture for a material map type (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...) NOTE: Previous texture should be manually unloaded. The material owns the new texture: UnloadMaterial unloads it |
 |[GetMaterialShader](raylib.GetMaterialShader) |**material** | |
 |[SetMaterialShader](raylib.SetMaterialShader) |**material**, **shader** | |
 |[GetMaterialShaderLocation](raylib.GetMaterialShaderLocation) |**material**, **uniformName** | |
@@ -70,6 +70,9 @@
 |[SetMaterialShaderValueMatrix](raylib.SetMaterialShaderValueMatrix) |**material**, **locIndex**, **mat** | |
 |[SetMaterialShaderValueTexture](raylib.SetMaterialShaderValueTexture) |**material**, **locIndex**, **texture** | |
 |[SetModelMeshMaterial](raylib.SetModelMeshMaterial) |**model**, **meshId**, **materialId** |Set the material for a mesh |
+|[SetModelMaterialShader](raylib.SetModelMaterialShader) |**model**, **materialIndex**, **shader** |Set the shader of one material of a model. Use this to shade a model with a custom shader; BeginShaderMode does not affect DrawModel. The script keeps ownership of the shader and must unload it with UnloadShader. |
+|[SetModelMaterialTexture](raylib.SetModelMaterialTexture) |**model**, **materialIndex**, **mapType**, **texture** |Set the texture of one map (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...) of one material of a model. The script keeps ownership of the texture and must unload it with UnloadTexture. |
+|[SetModelMaterialColor](raylib.SetModelMaterialColor) |**model**, **materialIndex**, **mapType**, **color**=WHITE |Set the color of one map (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...) of one material of a model. The diffuse color tints the model, multiplied with the texture and the DrawModel tint. |
 |[LoadModelAnimations](raylib.LoadModelAnimations) |**fileName** |Load model animations from file |
 |[UpdateModelAnimation](raylib.UpdateModelAnimation) |**model**, **animation**, **frame**=0 |Update model animation data (vertex buffers / bone matrices) for a specific pose NOTE 1: Request frame could be fractional, using a lerp interpolation between two frames NOTE 2: Updated vertex animation data is uploaded to GPU in case of CPU skinning, for GPU skinning, bone matrices are uploaded to shader on DrawModelEx() |
 |[UpdateModelAnimationEx](raylib.UpdateModelAnimationEx) |**model**, **animationA**, **frameA**=0, **animationB**, **frameB**=0, **blend**=0 |Update model animation data (vertex buffers / bone matrices) for a specific pose, defined by two different animations at specific frames blended together NOTE 1: Request frames could be fractional, using a lerp interpolation between two frames NOTE 2: Updated vertex animation data is uploaded to GPU in case of CPU skinning, for GPU skinning, bone matrices are uploaded to shader on DrawModelEx() |
