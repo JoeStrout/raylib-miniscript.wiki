@@ -32,10 +32,10 @@ to look when a path unexpectedly fails.
 
 ```miniscript
 import "file"
-print file.readLines("/etc/hosts") != null   // 1
+print file.readLines("/etc/hosts") isa error   // 0
 
 file.enterSandbox
 
-print file.readLines("/etc/hosts") != null   // 0
-print file.readLines("/sys/startup.ms") != null   // 1
+print file.readLines("/etc/hosts") isa error   // 1
+print file.readLines("/sys/startup.ms") isa error   // 0
 ```

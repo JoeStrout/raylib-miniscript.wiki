@@ -1,4 +1,4 @@
-Open a file; returns a FileHandle, or null on failure.  The default mode "r+" opens for reading and writing, creating the file if needed.
+Open a file; returns a FileHandle, or an error on failure.  The default mode "r+" opens for reading and writing, creating the file if needed.
 
 ## Parameters
 
@@ -20,8 +20,8 @@ Open a file; returns a FileHandle, or null on failure.  The default mode "r+" op
 ```miniscript
 import "file"
 fh = file.open("data.txt", "r")
-if fh == null then
-    print "failed to open file"
+if fh isa error then
+    print fh.message
 else
     while not fh.atEnd
         print fh.readLine

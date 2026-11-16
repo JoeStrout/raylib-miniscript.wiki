@@ -161,7 +161,7 @@
 |[DisableEventWaiting](raylib.DisableEventWaiting) | |Disable waiting for events on EndDrawing(), automatic events polling. Not supported on web |
 |[GetClipboardImage](raylib.GetClipboardImage) | |Get clipboard image (desktop only) |
 |[IsFileExtension](raylib.IsFileExtension) |**fileName**, **ext** |Check file extension, including the dot (e.g. ".png"); ext may list several, like ".png;.jpg" |
-|[TakeScreenshot](raylib.TakeScreenshot) |**fileName** |Take a screenshot of current screen and save it as a PNG file. Refused (does nothing) once sandboxed |
+|[TakeScreenshot](raylib.TakeScreenshot) |**fileName** |Take a screenshot of current screen and save it to a file; the file format depends on the fileName extension (e.g. .png) |
 |[SetConfigFlags](raylib.SetConfigFlags) |**flags** |Set up window configuration flags (FLAG_*). Call this before InitWindow, since it sets up flags for the window creation process; to change window states after creation, use SetWindowState() |
 |[EncodeDataBase64](raylib.EncodeDataBase64) |**data**, **dataSize** |Encode data (a string or RawData) to a Base64 string. If dataSize > 0, only that many bytes are encoded |
 |[WaitTime](raylib.WaitTime) |**seconds**=1.0 |Wait for some time in seconds (default 1), halting program execution |

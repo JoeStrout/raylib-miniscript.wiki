@@ -3,9 +3,9 @@
 |Name | Parameters | Purpose |
 |-----|------------|---------|
 |[curdir](file.curdir) | |Get current working directory |
-|[setdir](file.setdir) |**path** |Change the current working directory; returns true on success, false on failure |
-|[curdir=](file.curdir=) |**path** |Change current working directory (same as setdir) |
-|[children](file.children) |**path** |Get a list of file and directory names in the given directory (default: the current directory) |
+|[setdir](file.setdir) |**path** |Change the current working directory.  Returns null on success, or an error. |
+|[curdir=](file.curdir=) |**value** |Change current working directory (same as setdir) |
+|[children](file.children) |**path** |Get a list of file and directory names in the given directory (default: the current directory), or an error if it cannot be read |
 |[name](file.name) |**path** |Get the filename (last path component) of a path string |
 |[exists](file.exists) |**path** |Get whether a file or directory exists at the given path |
 |[info](file.info) |**path** |Get a map of info (path, isDirectory, size, date) about the given path (default: the current directory), or null if it does not exist |
@@ -15,8 +15,8 @@
 |[move](file.move) |**oldPath**, **newPath** |Move (rename) a file or directory, replacing any existing file at newPath.  Returns null on success, or an error. |
 |[copy](file.copy) |**oldPath**, **newPath** |Copy a file, replacing any existing file at newPath.  Returns null on success, or an error. |
 |[delete](file.delete) |**path** |Delete a file or empty directory.  Returns null on success, or an error. |
-|[open](file.open) |**path**, **mode**="r+" |Open a file; returns a FileHandle, or null on failure.  The default mode "r+" opens for reading and writing, creating the file if needed. |
-|[readLines](file.readLines) |**path** |Read all lines from a text file, returning a list of strings (or null if the file cannot be read) |
+|[open](file.open) |**path**, **mode**="r+" |Open a file; returns a FileHandle, or an error on failure.  The default mode "r+" opens for reading and writing, creating the file if needed. |
+|[readLines](file.readLines) |**path** |Read all lines from a text file, returning a list of strings (or an error if the file cannot be read) |
 |[writeLines](file.writeLines) |**path**, **lines** |Write a list of strings (or one string) to a text file, a line each.  Returns null on success, or an error. |
 |[loadRaw](file.loadRaw) |**path** |Load a binary file, returning a RawData object (or null on failure) |
 |[saveRaw](file.saveRaw) |**path**, **data** |Save a RawData object to a binary file.  Returns null on success, or an error. |

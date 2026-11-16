@@ -1,4 +1,4 @@
-Change the current working directory; returns true on success, false on failure
+Change the current working directory.  Returns null on success, or an error.
 
 ## Parameters
 
@@ -8,9 +8,7 @@ Change the current working directory; returns true on success, false on failure
 
 ## Return value
 
-|Condition |Return Value|
-|------|------|
-|(always) |number|
+None.
 
 ## Notes
 

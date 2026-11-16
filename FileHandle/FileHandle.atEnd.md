@@ -1,4 +1,4 @@
-Get whether the file position is at the end of the file
+Get whether the file position is at the end of the file (an error if the file is not open)
 
 ## Parameters
 

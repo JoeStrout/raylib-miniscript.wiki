@@ -4,13 +4,11 @@ Change current working directory (same as setdir)
 
 |Parameter | Default Value | Note |
 |-----|------------|---------|
-|path |  | |
+|value |  | |
 
 ## Return value
 
-|Condition |Return Value|
-|------|------|
-|(always) |number|
+None.
 
 ## Notes
 

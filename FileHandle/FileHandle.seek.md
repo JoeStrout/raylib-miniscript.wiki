@@ -1,4 +1,4 @@
-Move the read/write position within the file
+Move the read/write position within the file (an error if the file is not open)
 
 ## Parameters
 

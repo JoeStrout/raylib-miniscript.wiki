@@ -1,4 +1,4 @@
-Read all lines from a text file, returning a list of strings (or null if the file cannot be read)
+Read all lines from a text file, returning a list of strings (or an error if the file cannot be read)
 
 ## Parameters
 
@@ -19,6 +19,7 @@ Read all lines from a text file, returning a list of strings (or null if the fil
 ```miniscript
 import "file"
 lines = file.readLines("data.txt")
+if lines isa error then exit lines.message
 for line in lines
     print line
 end for

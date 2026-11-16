@@ -17,7 +17,7 @@ None.
 ```miniscript
 import "file"
 fh = file.open("data.txt", "r")
-if fh != null and fh.isOpen then
+if not (fh isa error) and fh.isOpen then
     print "file is open"
     fh.close
 end if

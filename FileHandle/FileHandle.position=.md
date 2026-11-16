@@ -1,10 +1,10 @@
-Move the read/write position within the file (same as seek)
+Move the read/write position within the file (same as seek; an error if the file is not open)
 
 ## Parameters
 
 |Parameter | Default Value | Note |
 |-----|------------|---------|
-|pos | 0 | |
+|value | 0 | |
 
 ## Return value
 

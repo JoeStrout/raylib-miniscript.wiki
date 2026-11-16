@@ -1,4 +1,4 @@
-Take a screenshot of current screen and save it as a PNG file. Refused (does nothing) once sandboxed
+Take a screenshot of current screen and save it to a file; the file format depends on the fileName extension (e.g. .png)
 
 ## Parameters
 
