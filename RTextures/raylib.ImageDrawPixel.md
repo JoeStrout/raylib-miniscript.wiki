@@ -1,4 +1,4 @@
-Draw pixel within an image NOTE: Compressed image formats not supported
+Draw pixel within an image. NOTE: Compressed image formats not supported
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Export mesh as code file (.h) defining multiple arrays of vertex attributes
+Export mesh as a C code file (.h) defining arrays of vertex attributes. Returns true on success
 
 ## Parameters
 

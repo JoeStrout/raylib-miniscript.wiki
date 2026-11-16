@@ -1,4 +1,4 @@
-Orthonormalize provided vectors Makes vectors normalized and orthogonal to each other Gram-Schmidt function implementation
+Orthonormalize v1 and v2 (Gram-Schmidt); returns a map with keys v1 and v2, which are normalized and orthogonal to each other
 
 ## Parameters
 

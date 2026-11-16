@@ -1,4 +1,4 @@
-Get color with alpha applied, alpha goes from 0.0f to 1.0f
+Get color with alpha applied, alpha goes from 0.0 to 1.0
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Load model animations from file
+Load model animations from a file. Returns a list of animations (maps with name, boneCount and keyframeCount), or null on failure; unload with UnloadModelAnimations
 
 ## Parameters
 

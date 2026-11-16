@@ -1,4 +1,4 @@
-Get the last gamepad button pressed NOTE: Returns last gamepad button down, down->up change not considered
+Get the last gamepad button pressed. Note: returns the last button that went down; releases are not considered
 
 ## Parameters
 

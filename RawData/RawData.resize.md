@@ -1,4 +1,4 @@
-resize this RawData object to the given number of bytes
+resize this RawData object to the given number of bytes (default 32); new bytes are zero
 
 ## Parameters
 

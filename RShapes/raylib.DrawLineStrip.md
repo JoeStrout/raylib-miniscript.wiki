@@ -1,4 +1,4 @@
-Draw lines sequence (using gl lines)
+Draw a sequence of connected lines through a list of points
 
 ## Parameters
 

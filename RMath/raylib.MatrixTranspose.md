@@ -1,4 +1,4 @@
-Transposes provided matrix
+Transpose provided matrix
 
 ## Parameters
 

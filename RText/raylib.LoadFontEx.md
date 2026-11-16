@@ -1,4 +1,4 @@
-Load font from file with defined codepoints and generation size NOTE: NULL for codepoints and 0 for codepointCount to load the default character set (32..126), font size is provided in pixels height
+Load a font from file at fontSize (in pixels of height), with the given codepoints (a list of ints or a string of characters); null codepoints loads the default character set (32..126).  codepointCount is ignored.  Returns null on failure
 
 ## Parameters
 

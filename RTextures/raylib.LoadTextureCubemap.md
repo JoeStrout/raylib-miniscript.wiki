@@ -1,4 +1,4 @@
-Load cubemap from image, multiple image cubemap layouts supported
+Load cubemap from image; layout is a CUBEMAP_LAYOUT_* value
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Draw a piece of a circle outlines with thickness
+Draw the outline of a piece of a circle, with line thickness
 
 ## Parameters
 

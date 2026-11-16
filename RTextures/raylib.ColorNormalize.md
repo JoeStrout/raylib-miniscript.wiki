@@ -1,4 +1,4 @@
-Get color normalized as float [0..1]
+Get color normalized as a map of values [0..1]: x=red, y=green, z=blue, w=alpha
 
 ## Parameters
 

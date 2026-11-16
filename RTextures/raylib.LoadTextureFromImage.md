@@ -1,4 +1,4 @@
-Load a texture from image data NOTE: image is not unloaded, it must be done manually
+Load a texture from image data. The image is not affected and remains usable
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Calculate two vectors dot product
+Calculate the dot product of two vectors
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Open a file; returns a FileHandle, or null on failure
+Open a file; returns a FileHandle, or null on failure.  The default mode "r+" opens for reading and writing, creating the file if needed.
 
 ## Parameters
 

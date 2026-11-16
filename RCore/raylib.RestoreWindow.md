@@ -1,4 +1,4 @@
-Restore window from being minimized/maximized
+Restore window from being minimized/maximized. Not supported on web
 
 ## Parameters
 

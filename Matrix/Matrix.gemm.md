@@ -1,4 +1,4 @@
-General matrix multiply-add: alpha * A * B + beta * addend, with optional transposes
+General matrix multiply-add: alpha * self * B + beta * addend, with optional transposes
 
 ## Parameters
 

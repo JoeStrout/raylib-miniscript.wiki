@@ -1,4 +1,4 @@
-Replace text string REQUIRES: strstr(), memcpy() NOTE: Limited text replace functionality, using static string
+Replace all occurrences of search in text with replacement.  Result is limited to 1023 bytes; use TextReplaceAlloc for longer text
 
 ## Parameters
 

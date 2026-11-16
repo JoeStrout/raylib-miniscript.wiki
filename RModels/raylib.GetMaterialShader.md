@@ -1,4 +1,4 @@
-GetMaterialShader
+Get the shader a material uses.  The material owns it: UnloadMaterial unloads it
 
 ## Parameters
 

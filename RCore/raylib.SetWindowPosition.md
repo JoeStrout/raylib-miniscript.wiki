@@ -1,4 +1,4 @@
-Set window position on screen (windowed mode)
+Set window position on screen (windowed mode). Not supported on web
 
 ## Parameters
 

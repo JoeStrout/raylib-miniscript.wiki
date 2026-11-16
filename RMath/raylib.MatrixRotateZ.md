@@ -1,4 +1,4 @@
-Get z-rotation matrix NOTE: Angle must be provided in radians
+Get rotation matrix about the Z axis; angle is in radians
 
 ## Parameters
 

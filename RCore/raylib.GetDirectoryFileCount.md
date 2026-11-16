@@ -1,4 +1,4 @@
-GetDirectoryFileCount
+Get the number of files and directories in a directory (0 on web)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Rotate image in degrees
+Rotate image (in place) by the given degrees
 
 ## Parameters
 

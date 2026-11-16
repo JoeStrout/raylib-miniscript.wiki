@@ -1,4 +1,4 @@
-Set internal gamepad mappings
+Set internal gamepad mappings from a string in SDL_GameControllerDB format
 
 ## Parameters
 

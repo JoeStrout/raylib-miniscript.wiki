@@ -1,4 +1,4 @@
-Encode data to Base64 string NOTE: Returned string includes NULL terminator, considered on outputSize
+Encode data (a string or RawData) to a Base64 string. If dataSize > 0, only that many bytes are encoded
 
 ## Parameters
 

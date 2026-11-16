@@ -1,4 +1,4 @@
-Load a binary file, returning a RawData object
+Load a binary file, returning a RawData object (or null on failure)
 
 ## Parameters
 

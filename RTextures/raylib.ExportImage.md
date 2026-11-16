@@ -1,4 +1,4 @@
-Export image data to file NOTE: File format depends on fileName extension
+Export image data to file; the file format depends on the fileName extension. Returns true on success
 
 ## Parameters
 

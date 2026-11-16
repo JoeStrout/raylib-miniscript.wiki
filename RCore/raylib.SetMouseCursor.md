@@ -1,4 +1,4 @@
-Set mouse cursor
+Set mouse cursor shape (a MOUSE_CURSOR_* constant)
 
 ## Parameters
 

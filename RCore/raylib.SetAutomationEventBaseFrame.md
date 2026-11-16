@@ -1,4 +1,4 @@
-Set automation event internal base frame to start recording
+Set automation event internal base frame to start recording. Not supported on web
 
 ## Parameters
 

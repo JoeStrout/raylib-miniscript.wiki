@@ -1,4 +1,4 @@
-Draw a triangle using lines with thickness NOTE: Vertex must be provided in counter-clockwise order
+Draw a triangle outline with line thickness; vertices must be in counter-clockwise order
 
 ## Parameters
 

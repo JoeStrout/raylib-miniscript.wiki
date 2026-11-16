@@ -1,4 +1,4 @@
-Draw a color-filled rectangle with pro parameters within and image
+Draw a color-filled rectangle with origin and rotation (degrees) within an image
 
 ## Parameters
 

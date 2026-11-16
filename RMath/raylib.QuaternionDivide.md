@@ -1,4 +1,4 @@
-Divide two quaternions
+Divide q1 by q2 component-wise
 
 ## Parameters
 

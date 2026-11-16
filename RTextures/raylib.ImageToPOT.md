@@ -1,10 +1,11 @@
-Convert image to POT (power-of-two) NOTE: It could be useful on OpenGL ES 2.0 (RPI, HTML5)
+Convert image (in place) to power-of-two size, padding with fill color. Can be useful on OpenGL ES 2.0 (web)
 
 ## Parameters
 
 |Parameter | Default Value | Note |
 |-----|------------|---------|
 |image |  | |
+|fill |  | |
 
 ## Return value
 

@@ -1,4 +1,4 @@
-Load font from memory buffer, fileType refers to extension: i.e. ".ttf"
+Load a font from a RawData buffer.  fileType is the file extension, e.g. ".ttf".  codepoints is a list of ints or a string (null for the default set, 32..126); codepointCount is ignored.  Returns null on failure
 
 ## Parameters
 

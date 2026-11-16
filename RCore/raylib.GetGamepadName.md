@@ -1,4 +1,4 @@
-GetGamepadName
+Get the internal name of a gamepad, or "" if there is none
 
 ## Parameters
 
@@ -10,7 +10,7 @@ GetGamepadName
 
 |Condition |Return Value|
 |------|------|
-|(always) |number|
+|(always) |string|
 
 ## Notes
 

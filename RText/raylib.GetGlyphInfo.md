@@ -1,4 +1,4 @@
-Get glyph font info data for a codepoint (unicode character) NOTE: If codepoint is not found in the font it fallbacks to '?'
+Get glyph info for a codepoint (Unicode character), as a map with value, offsetX, offsetY, advanceX and image.  If codepoint is not found in the font, it falls back to '?'
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Generate image: checked
+Generate image: checkerboard
 
 ## Parameters
 

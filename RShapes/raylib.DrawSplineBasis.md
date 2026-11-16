@@ -1,4 +1,4 @@
-Draw spline: B-Spline, minimum 4 points
+Draw spline from a list of points: B-Spline, minimum 4 points
 
 ## Parameters
 

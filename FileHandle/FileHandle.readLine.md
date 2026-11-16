@@ -1,4 +1,4 @@
-Read the next line from the file
+Read the next line from the file, or null at the end of the file
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Check whether two given vectors are almost equal
+Return true (1) if two vectors are almost equal (within a small relative tolerance), else false (0)
 
 ## Parameters
 

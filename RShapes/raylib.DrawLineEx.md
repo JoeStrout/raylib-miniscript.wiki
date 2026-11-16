@@ -1,4 +1,4 @@
-Draw a line defining thickness
+Draw a line with the given thickness
 
 ## Parameters
 

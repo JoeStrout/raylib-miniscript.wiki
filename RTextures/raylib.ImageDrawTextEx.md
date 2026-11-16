@@ -1,4 +1,4 @@
-Draw text (custom sprite font) within an image (destination)
+Draw text (custom font) within an image
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Clamp the magnitude of the vector between two values
+Clamp the magnitude of the vector between min and max values
 
 ## Parameters
 

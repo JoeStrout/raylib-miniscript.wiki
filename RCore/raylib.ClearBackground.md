@@ -1,4 +1,4 @@
-Clear background (framebuffer) to color
+Clear background (framebuffer) to color (default BLACK)
 
 ## Parameters
 

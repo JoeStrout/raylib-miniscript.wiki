@@ -1,4 +1,4 @@
-Get selected monitor refresh rate
+Get selected monitor refresh rate. Not supported on web
 
 ## Parameters
 

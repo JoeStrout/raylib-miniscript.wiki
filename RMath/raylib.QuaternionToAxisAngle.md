@@ -1,4 +1,4 @@
-Get the rotation angle and axis for a given quaternion
+Get the rotation axis and angle for a given quaternion; returns a map with keys axis (Vector3) and angle (in radians)
 
 ## Parameters
 

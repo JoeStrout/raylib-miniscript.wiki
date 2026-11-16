@@ -1,4 +1,4 @@
-GetClipboardText
+Get the clipboard's text content
 
 ## Parameters
 

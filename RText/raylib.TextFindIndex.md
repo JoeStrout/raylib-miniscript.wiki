@@ -1,4 +1,4 @@
-Find first text occurrence within a string REQUIRES: strstr()
+Find first occurrence of search within text; returns its byte index, or -1 if not found
 
 ## Parameters
 

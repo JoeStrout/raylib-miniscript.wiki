@@ -1,4 +1,4 @@
-Get color with contrast correction NOTE: Contrast values between -1.0f and 1.0f
+Get color with contrast correction, contrast goes from -1.0 to 1.0
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Draw a part of a texture (defined by a rectangle) with 'pro' parameters NOTE: origin is relative to destination rectangle size
+Draw a part of a texture (source rectangle) into a destination rectangle, with origin and rotation (degrees). NOTE: origin is relative to the destination rectangle
 
 ## Parameters
 

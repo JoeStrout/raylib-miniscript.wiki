@@ -1,4 +1,4 @@
-Returns the camera projection matrix
+Returns the camera projection matrix for the given aspect ratio (0 means the screen's aspect ratio)
 
 ## Parameters
 

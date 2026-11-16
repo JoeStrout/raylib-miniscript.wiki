@@ -1,4 +1,4 @@
-Draw a texture with rotation and scale NOTE: Rotation applied from top-left corner origin
+Draw a texture with rotation (degrees) and scale. NOTE: Rotation is around the top-left corner
 
 ## Parameters
 

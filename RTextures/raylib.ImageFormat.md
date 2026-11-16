@@ -1,4 +1,4 @@
-Convert image data to desired format
+Convert image data (in place) to desired pixel format (a PIXELFORMAT_* value)
 
 ## Parameters
 

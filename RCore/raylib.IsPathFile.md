@@ -1,4 +1,4 @@
-Check if provided path point to a file
+Check if provided path points to a file. Not supported on web
 
 ## Parameters
 

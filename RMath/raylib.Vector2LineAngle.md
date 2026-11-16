@@ -1,4 +1,4 @@
-Calculate angle defined by a two vectors line NOTE: Parameters need to be normalized Current implementation should be aligned with glm::angle
+Calculate the angle (in radians) of the line from start to end, i.e. -atan(end.y - start.y, end.x - start.x)
 
 ## Parameters
 

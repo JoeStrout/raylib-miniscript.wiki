@@ -1,4 +1,4 @@
-DecodeDataBase64
+Decode a Base64 string into a RawData, or null
 
 ## Parameters
 

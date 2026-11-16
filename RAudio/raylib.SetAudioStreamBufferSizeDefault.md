@@ -1,4 +1,4 @@
-Default size for new audio streams
+Set the default buffer size (in frames) for new audio streams
 
 ## Parameters
 

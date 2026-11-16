@@ -1,4 +1,4 @@
-Load model from files (mesh and material)
+Load a model (meshes and materials) from a file. Returns null on failure
 
 ## Parameters
 

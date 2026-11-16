@@ -1,4 +1,4 @@
-Swap back buffer with front buffer (screen drawing)
+Swap back buffer with front buffer (screen drawing). Not supported on web
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Apply box blur to image
+Apply Gaussian blur (box blur approximation) to image
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get number of monitors
+Get number of monitors. Not supported on web
 
 ## Parameters
 

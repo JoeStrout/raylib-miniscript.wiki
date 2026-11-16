@@ -1,4 +1,4 @@
-Check if circle collides with a line created between two points [p1] and [p2]
+Check if circle collides with the line segment between points p1 and p2
 
 ## Parameters
 

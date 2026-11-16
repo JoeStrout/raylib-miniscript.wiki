@@ -1,4 +1,4 @@
-Get scaling matrix
+Get scaling matrix for scale factors (x, y, z)
 
 ## Parameters
 

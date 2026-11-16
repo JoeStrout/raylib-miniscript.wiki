@@ -1,4 +1,4 @@
-Draw spline: Catmull-Rom, minimum 4 points
+Draw spline from a list of points: Catmull-Rom, minimum 4 points
 
 ## Parameters
 

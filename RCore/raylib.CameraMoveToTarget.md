@@ -1,4 +1,4 @@
-Moves the camera position closer/farther to/from the camera target
+Moves the camera position closer to/farther from the camera target. Updates the camera map in place
 
 ## Parameters
 

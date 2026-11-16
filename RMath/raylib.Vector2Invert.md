@@ -1,4 +1,4 @@
-Invert the given vector
+Get the component-wise reciprocal of the vector (1/x, 1/y)
 
 ## Parameters
 

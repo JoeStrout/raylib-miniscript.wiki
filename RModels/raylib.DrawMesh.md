@@ -1,4 +1,4 @@
-Draw a 3d mesh with material and transform
+Draw a 3D mesh with material and transform
 
 ## Parameters
 

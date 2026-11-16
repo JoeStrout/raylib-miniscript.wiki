@@ -1,4 +1,4 @@
-Draw a line defining thickness within an image
+Draw a line with given thickness within an image
 
 ## Parameters
 

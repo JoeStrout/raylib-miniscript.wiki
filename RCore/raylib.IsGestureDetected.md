@@ -1,4 +1,4 @@
-Check if gesture have been detected
+Check if a gesture (GESTURE_* constant) has been detected
 
 ## Parameters
 

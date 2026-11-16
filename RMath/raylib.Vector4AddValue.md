@@ -1,4 +1,4 @@
-Add value to vector components
+Add a number to each component of vector v
 
 ## Parameters
 

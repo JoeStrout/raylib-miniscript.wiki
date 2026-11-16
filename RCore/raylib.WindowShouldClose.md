@@ -1,4 +1,4 @@
-Check if application should close NOTE: By default, if KEY_ESCAPE pressed or window close icon clicked
+Check if application should close (by default, KEY_ESCAPE pressed or window close icon clicked). Always false on web
 
 ## Parameters
 

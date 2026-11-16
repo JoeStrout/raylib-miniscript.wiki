@@ -1,4 +1,4 @@
-CreateWave
+Create a Wave from samples: frameCount frames at sampleRate Hz, with sampleSize 8, 16 or 32 (float) bits and the given number of channels.  samples is a RawData of exactly that size, or a list of frameCount * channels values.  Returns null if they don't agree
 
 ## Parameters
 

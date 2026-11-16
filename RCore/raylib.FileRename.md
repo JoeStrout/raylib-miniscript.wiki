@@ -1,4 +1,4 @@
-Rename file (if exists) NOTE: Only rename file name required, not full path
+Rename file (if it exists); returns 0 on success. Not supported on web
 
 ## Parameters
 

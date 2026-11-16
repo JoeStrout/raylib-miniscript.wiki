@@ -1,4 +1,4 @@
-Draw a wired cylinder with base at startPos and top at endPos NOTE: It could be also used for pyramid and cone
+Draw a wired cylinder with base at startPos and top at endPos. It can also be used for pyramids and cones
 
 ## Parameters
 

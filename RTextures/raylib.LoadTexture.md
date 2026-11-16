@@ -1,4 +1,4 @@
-Load texture from file into GPU memory (VRAM)
+Load texture from file into GPU memory (VRAM); returns null on failure
 
 ## Parameters
 

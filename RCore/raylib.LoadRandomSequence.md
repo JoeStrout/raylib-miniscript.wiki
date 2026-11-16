@@ -1,4 +1,4 @@
-Load random values sequence, no values repeated, min and max included
+Get a list of count random integers between min and max (inclusive), with no values repeated
 
 ## Parameters
 

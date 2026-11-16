@@ -1,4 +1,4 @@
-Draw a triangle strip defined by points NOTE: Every new vertex connects with previous two
+Draw a triangle strip defined by a list of points (minimum 3); each new point forms a triangle with the previous two
 
 ## Parameters
 

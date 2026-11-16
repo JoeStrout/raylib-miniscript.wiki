@@ -1,4 +1,4 @@
-Calculate one vector perpendicular vector
+Calculate a vector perpendicular to v
 
 ## Parameters
 

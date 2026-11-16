@@ -1,4 +1,4 @@
-Draw a color-filled triangle (vertex in counter-clockwise order!)
+Draw a color-filled triangle (vertices in counter-clockwise order!)
 
 ## Parameters
 

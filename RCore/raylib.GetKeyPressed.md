@@ -1,4 +1,4 @@
-Get the last key pressed
+Get key pressed (keycode); call it multiple times for keys queued. Returns 0 when the queue is empty
 
 ## Parameters
 

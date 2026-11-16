@@ -1,4 +1,4 @@
-Get elapsed time measure in seconds since InitTimer()
+Get elapsed time in seconds since InitWindow()
 
 ## Parameters
 

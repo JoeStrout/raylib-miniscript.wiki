@@ -1,4 +1,4 @@
-Draw a model with custom transform
+Draw a model with custom transform (rotationAngle in degrees)
 
 ## Parameters
 

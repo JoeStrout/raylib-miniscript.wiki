@@ -1,4 +1,4 @@
-GetFileExtension
+Get the extension of a file name, including the dot (e.g. ".png"), or "" if it has none
 
 ## Parameters
 

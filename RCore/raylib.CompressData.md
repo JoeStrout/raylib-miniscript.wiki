@@ -1,4 +1,4 @@
-CompressData
+Compress data with DEFLATE: a RawData, a string, or a list of byte values; dataSize, if given, uses only that many bytes. Returns a RawData, or null
 
 ## Parameters
 

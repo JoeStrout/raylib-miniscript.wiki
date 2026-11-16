@@ -1,4 +1,4 @@
-Get float value from text NOTE: This function replaces atof() [stdlib.h] WARNING: Only '.' character is understood as decimal point
+Get float value from text.  Only '.' is understood as decimal point
 
 ## Parameters
 

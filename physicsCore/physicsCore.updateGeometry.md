@@ -1,4 +1,4 @@
-Transform shapes into world coordinates and compute their bounds, for the bodies in bodyMask
+Transform shapes into world coordinates and compute their bounds, for the bodies whose row in bodyMask is nonzero (or all bodies, if bodyMask is null)
 
 ## Parameters
 

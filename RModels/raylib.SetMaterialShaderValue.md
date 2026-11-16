@@ -1,4 +1,4 @@
-SetMaterialShaderValue
+Set a uniform in a material's shader.  value is a number, a list of components, or a RawData; uniformType is a SHADER_UNIFORM_ constant
 
 ## Parameters
 

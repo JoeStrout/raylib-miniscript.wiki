@@ -1,4 +1,4 @@
-Replace text string REQUIRES: strstr(), memcpy() WARNING: Allocated memory must be manually freed
+Replace all occurrences of search in text with replacement, with no length limit
 
 ## Parameters
 

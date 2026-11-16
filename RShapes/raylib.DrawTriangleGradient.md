@@ -1,4 +1,4 @@
-Draw triangle with interpolated colors (vertex in counter-clockwise order!)
+Draw triangle with interpolated colors; vertices must be in counter-clockwise order
 
 ## Parameters
 

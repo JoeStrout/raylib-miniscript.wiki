@@ -1,4 +1,4 @@
-Draw ellipse (Vector version)
+Draw ellipse at a Vector2 center
 
 ## Parameters
 

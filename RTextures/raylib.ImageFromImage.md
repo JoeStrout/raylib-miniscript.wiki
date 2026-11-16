@@ -1,4 +1,4 @@
-Create an image from another image piece
+Create an image from a rectangular piece of another image
 
 ## Parameters
 

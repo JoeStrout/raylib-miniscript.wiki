@@ -1,4 +1,4 @@
-Draw a color-filled rectangle with pro parameters
+Draw a color-filled rectangle, rotated (in degrees) around the given origin (relative to the rectangle's top-left corner)
 
 ## Parameters
 

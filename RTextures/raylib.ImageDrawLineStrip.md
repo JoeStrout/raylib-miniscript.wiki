@@ -1,4 +1,4 @@
-Draw a lines sequence within an image
+Draw a sequence of connected lines within an image, given a list of at least 2 points
 
 ## Parameters
 

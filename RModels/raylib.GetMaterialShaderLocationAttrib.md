@@ -1,4 +1,4 @@
-GetMaterialShaderLocationAttrib
+Get the location of a vertex attribute in a material's shader, or -1
 
 ## Parameters
 

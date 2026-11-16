@@ -1,4 +1,4 @@
-GetDirectoryPath
+Get the directory part of a file path
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Calculate two quaternion multiplication
+Multiply two quaternions (q1 * q2)
 
 ## Parameters
 

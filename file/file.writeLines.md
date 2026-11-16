@@ -1,4 +1,4 @@
-Write a list of strings (or a single string) to a text file
+Write a list of strings (or one string) to a text file, a line each.  Returns null on success, or an error.
 
 ## Parameters
 
@@ -9,9 +9,7 @@ Write a list of strings (or a single string) to a text file
 
 ## Return value
 
-|Condition |Return Value|
-|------|------|
-|(always) |number|
+None.
 
 ## Notes
 

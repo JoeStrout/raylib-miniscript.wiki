@@ -1,4 +1,4 @@
-Draw a model wires (with texture if set)
+Draw a model as wires (with texture if set)
 
 ## Parameters
 

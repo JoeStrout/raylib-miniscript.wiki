@@ -1,4 +1,4 @@
-Draw text using Font NOTE: chars spacing is NOT proportional to fontSize
+Draw text using Font.  Character spacing is NOT proportional to fontSize
 
 ## Parameters
 

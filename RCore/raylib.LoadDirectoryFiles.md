@@ -1,4 +1,4 @@
-Load directory filepaths NOTE: Base path is prepended to the scanned filepaths WARNING: Directory is scanned twice, first time to get paths count Scanneed files and directories, no recursive/subdirs scanning
+Get a list of the paths of files and directories in a directory (not recursive), with the directory path prepended. Returns an empty list on web
 
 ## Parameters
 

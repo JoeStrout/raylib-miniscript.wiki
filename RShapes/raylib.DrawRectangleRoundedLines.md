@@ -1,4 +1,4 @@
-Draw rectangle with rounded edges
+Draw outline of a rectangle with rounded edges
 
 ## Parameters
 

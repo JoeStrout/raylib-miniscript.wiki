@@ -1,4 +1,4 @@
-Find the pairs of shapes whose bounding boxes overlap and that may collide
+Find the pairs of shapes whose bounding boxes come within margin and that may collide; fills the pairs matrix and returns the number of pairs
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Load wave from memory buffer, fileType refers to extension: i.e. ".wav" WARNING: File extension must be provided in lower-case
+Load wave from a RawData buffer.  fileType is the file extension in lower case, e.g. ".wav".  dataSize limits how many bytes are used (0 or more than the buffer's length uses all of it).  Returns null on failure
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Unload dropped filepaths
+Does nothing; LoadDroppedFiles returns an ordinary list, which needs no unloading
 
 ## Parameters
 

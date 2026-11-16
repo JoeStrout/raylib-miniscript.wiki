@@ -1,4 +1,4 @@
-Find text index position in existing file WARNING: DEPENDENCY: [rtext] module
+Find text index position in an existing file, or -1 if not found. Not supported on web
 
 ## Parameters
 

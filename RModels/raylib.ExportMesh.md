@@ -1,4 +1,4 @@
-Export mesh data to file
+Export mesh data to a file (e.g. .obj). Returns true on success
 
 ## Parameters
 

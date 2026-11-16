@@ -1,4 +1,4 @@
-Create an image from a selected channel of another image
+Create a grayscale image from a selected channel (0-3 for R, G, B, A) of another image
 
 ## Parameters
 

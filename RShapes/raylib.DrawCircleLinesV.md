@@ -1,4 +1,4 @@
-Draw circle outline (Vector version)
+Draw circle outline at a Vector2 center
 
 ## Parameters
 

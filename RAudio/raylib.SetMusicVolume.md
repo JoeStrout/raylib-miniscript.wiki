@@ -1,4 +1,4 @@
-Set volume for music
+Set volume for music (1.0 is max level)
 
 ## Parameters
 

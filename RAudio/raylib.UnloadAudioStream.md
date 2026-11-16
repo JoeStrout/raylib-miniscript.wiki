@@ -1,4 +1,4 @@
-Unload audio stream and free memory
+Unload audio stream
 
 ## Parameters
 

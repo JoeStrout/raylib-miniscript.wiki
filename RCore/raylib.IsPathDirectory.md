@@ -1,4 +1,4 @@
-Check if provided path points to an existing directory
+Check if provided path points to an existing directory. Not supported on web
 
 ## Parameters
 

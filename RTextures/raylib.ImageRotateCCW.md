@@ -1,4 +1,4 @@
-Rotate image counter-clockwise 90deg
+Rotate image counter-clockwise 90 degrees
 
 ## Parameters
 

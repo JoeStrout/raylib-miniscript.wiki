@@ -1,4 +1,4 @@
-Load model from generated mesh WARNING: A shallow copy of mesh is generated, passed by value, as long as struct contains pointers to data and some values, get a copy of mesh pointing to same data as original version... be careful!
+Load a model from a mesh (e.g. from MakeMesh or GenMeshCube), with a default material. The model takes ownership of the mesh's data: you can go on using the mesh while the model is loaded, but UnloadModel unloads it (and UnloadMesh of it does nothing).  Returns null if the mesh is unloaded or already part of a model
 
 ## Parameters
 
@@ -10,7 +10,7 @@ Load model from generated mesh WARNING: A shallow copy of mesh is generated, pas
 
 |Condition |Return Value|
 |------|------|
-|(always) |map|
+|(always) |number|
 
 ## Notes
 

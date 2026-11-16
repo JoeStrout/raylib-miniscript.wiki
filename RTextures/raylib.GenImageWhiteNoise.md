@@ -1,4 +1,4 @@
-Generate image: white noise NOTE: It requires GetRandomValue(), defined in [rcore]
+Generate image: white noise; factor (0-1) is the fraction of white pixels
 
 ## Parameters
 

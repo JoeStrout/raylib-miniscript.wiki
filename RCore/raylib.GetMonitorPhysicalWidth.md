@@ -1,4 +1,4 @@
-Get selected monitor physical width in millimetres
+Get selected monitor physical width in millimetres. Not supported on web
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get the Euler angles equivalent to quaternion (roll, pitch, yaw) NOTE: Angles are returned in a Vector3 struct in radians
+Get the Euler angles equivalent to quaternion, as a Vector3 of rotations (in radians) about the X, Y and Z axes
 
 ## Parameters
 

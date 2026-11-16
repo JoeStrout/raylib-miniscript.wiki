@@ -1,4 +1,4 @@
-Load text data from file, returns a '\0' terminated string NOTE: text chars array should be freed manually
+Load text data from file as a string, or null if it can't be read
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Set pitch for music
+Set pitch for music (1.0 is base level)
 
 ## Parameters
 

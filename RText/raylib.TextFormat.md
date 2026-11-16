@@ -1,4 +1,4 @@
-TextFormat
+Format text, replacing each %s, %d (or %i) and %f with the next value from args, and %% with %
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Calculates spherical linear interpolation between two quaternions
+Calculate spherical linear interpolation between two quaternions
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Draw a cylinder NOTE: It could be also used for pyramid and cone
+Draw a cylinder. It can also be used for pyramids and cones
 
 ## Parameters
 

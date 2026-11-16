@@ -1,4 +1,4 @@
-Vector square length
+Calculate vector squared length
 
 ## Parameters
 

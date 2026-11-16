@@ -1,4 +1,4 @@
-Draw a triangle strip defined by points within an image
+Draw a triangle strip defined by a list of at least 3 points within an image
 
 ## Parameters
 

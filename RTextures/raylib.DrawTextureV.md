@@ -1,4 +1,4 @@
-Draw a texture with position defined as Vector2
+Draw a texture with position defined as a Vector2
 
 ## Parameters
 

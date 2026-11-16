@@ -1,4 +1,4 @@
-Unload mesh from memory (RAM and VRAM)
+Unload mesh from memory (RAM and VRAM).  Does nothing for a mesh a model owns (from GetModelMesh, or given to LoadModelFromMesh): UnloadModel unloads that
 
 ## Parameters
 

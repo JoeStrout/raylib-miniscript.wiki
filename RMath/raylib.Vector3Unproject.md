@@ -1,4 +1,4 @@
-Projects a Vector3 from screen space into object space NOTE: Self-contained function, no other raymath functions are called
+Unproject a point from normalized device coordinates (-1 to 1) into world space, using the given projection and view matrices
 
 ## Parameters
 

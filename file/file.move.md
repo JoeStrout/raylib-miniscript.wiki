@@ -1,4 +1,4 @@
-Move (rename) a file or directory
+Move (rename) a file or directory, replacing any existing file at newPath.  Returns null on success, or an error.
 
 ## Parameters
 
@@ -9,9 +9,7 @@ Move (rename) a file or directory
 
 ## Return value
 
-|Condition |Return Value|
-|------|------|
-|(always) |number|
+None.
 
 ## Notes
 

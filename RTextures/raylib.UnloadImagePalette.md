@@ -1,4 +1,4 @@
-Unload colors palette loaded with LoadImagePalette()
+Does nothing; provided for compatibility (LoadImagePalette returns an ordinary list)
 
 ## Parameters
 

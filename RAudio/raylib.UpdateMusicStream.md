@@ -1,4 +1,4 @@
-Update (re-fill) music buffers if data already processed
+Update (re-fill) music buffers if data already processed; call this every frame while music is playing
 
 ## Parameters
 

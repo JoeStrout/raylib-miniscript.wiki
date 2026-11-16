@@ -1,4 +1,4 @@
-Draw a part of an image defined by a rectangle into destination rectangle, with scaling, within an image NOTE: origin and rotation are currently ignored by raylib
+Draw a part of an image defined by a rectangle into destination rectangle, with scaling, within an image. NOTE: origin and rotation are currently ignored by raylib
 
 ## Parameters
 

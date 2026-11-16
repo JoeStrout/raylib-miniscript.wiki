@@ -1,4 +1,4 @@
-Draw a billboard texture defined by source rectangle with scaling and rotation
+Draw a billboard texture defined by source rectangle, with scaling and rotation (in degrees)
 
 ## Parameters
 

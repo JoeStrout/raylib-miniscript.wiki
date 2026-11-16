@@ -1,4 +1,4 @@
-Generate image font atlas using chars info NOTE: Packing method: 0-Default, 1-Skyline
+Generate a font atlas Image from glyphs (a list of glyph maps, as from LoadFontData).  glyphRecs is a list of the same length, which is filled with each glyph's rectangle in the atlas.  packMethod: 0 = default, 1 = Skyline.  Returns null if the lists are empty or differ in length
 
 ## Parameters
 

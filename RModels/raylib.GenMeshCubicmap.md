@@ -1,4 +1,4 @@
-Generate a cubes mesh from pixel data NOTE: Vertex data is uploaded to GPU
+Generate a mesh of cubes from a cubicmap image (white pixels become cubes, other pixels floor and ceiling), each cubeSize in size
 
 ## Parameters
 

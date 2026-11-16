@@ -1,4 +1,4 @@
-Get a map of currently loaded resource counts by type (Image, Texture, Font, etc.)
+Get a map of currently loaded resource counts by type (Image, Texture, Font, etc.), plus a total
 
 ## Parameters
 

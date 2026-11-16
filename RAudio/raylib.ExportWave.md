@@ -1,4 +1,4 @@
-Export wave data to file
+Export wave data to file; returns true on success
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Clamp float value
+Clamp value to the range [min, max]
 
 ## Parameters
 

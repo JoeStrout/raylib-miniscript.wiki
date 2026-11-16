@@ -1,4 +1,4 @@
-Load all codepoints from a UTF-8 text string, codepoints count returned by parameter
+Get all codepoints in a text string, as a list of ints
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Unload color data loaded with LoadImageColors()
+Does nothing; provided for compatibility (LoadImageColors returns an ordinary list)
 
 ## Parameters
 

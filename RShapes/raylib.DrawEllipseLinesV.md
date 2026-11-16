@@ -1,4 +1,4 @@
-Draw ellipse outline
+Draw ellipse outline at a Vector2 center
 
 ## Parameters
 

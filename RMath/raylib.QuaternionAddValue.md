@@ -1,4 +1,4 @@
-Add quaternion and float value
+Add a number to each component of quaternion q
 
 ## Parameters
 

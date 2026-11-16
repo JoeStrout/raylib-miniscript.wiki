@@ -1,4 +1,4 @@
-Load music stream from file
+Load music stream from file.  Returns null on failure
 
 ## Parameters
 

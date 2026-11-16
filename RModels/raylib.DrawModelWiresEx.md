@@ -1,4 +1,4 @@
-Draw a model wires with custom transform
+Draw a model as wires, with custom transform (rotationAngle in degrees)
 
 ## Parameters
 

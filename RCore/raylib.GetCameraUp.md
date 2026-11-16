@@ -1,4 +1,4 @@
-Returns the cameras up vector (normalized) Note: The up vector might not be perpendicular to the forward vector
+Returns the camera's up vector (normalized). Note: the up vector might not be perpendicular to the forward vector
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get current screen height which is equal to screen height*dpi scale
+Get current render height, which is equal to screen height * DPI scale
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Toggle borderless windowed mode
+Toggle borderless windowed mode. Not supported on web
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-SetMaterialShaderValueMatrix
+Set a matrix uniform in a material's shader
 
 ## Parameters
 

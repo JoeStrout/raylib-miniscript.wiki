@@ -1,4 +1,4 @@
-Load dropped filepaths
+Get a list of the paths of files dropped into the window. Returns an empty list once sandboxed, and on web
 
 ## Parameters
 

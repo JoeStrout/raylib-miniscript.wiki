@@ -1,4 +1,4 @@
-Create directories (including full path requested), returns 0 on success
+Create directories (including full path requested); returns 0 on success. Not supported on web
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Set texture for a material map type (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...) NOTE: Previous texture should be manually unloaded. The material owns the new texture: UnloadMaterial unloads it
+Set texture for a material map type (MATERIAL_MAP_DIFFUSE, MATERIAL_MAP_SPECULAR...). The material owns the new texture: UnloadMaterial unloads it. Any texture previously set on that map is not unloaded
 
 ## Parameters
 

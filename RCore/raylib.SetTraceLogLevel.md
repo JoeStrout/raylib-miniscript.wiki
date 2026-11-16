@@ -1,4 +1,4 @@
-Logging and tracing
+Set the lowest level of raylib log message to print: LOG_ALL, LOG_TRACE, LOG_DEBUG, LOG_INFO (the default), LOG_WARNING, LOG_ERROR, LOG_FATAL or LOG_NONE
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get selected monitor position
+Get selected monitor position, as a map with x and y. Not supported on web
 
 ## Parameters
 

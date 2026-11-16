@@ -1,4 +1,4 @@
-Unload UTF-8 text encoded from codepoints array
+Does nothing (strings are freed automatically); kept for raylib compatibility
 
 ## Parameters
 

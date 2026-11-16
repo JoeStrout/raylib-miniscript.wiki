@@ -1,4 +1,4 @@
-Computes the length of a quaternion
+Compute the length of a quaternion
 
 ## Parameters
 

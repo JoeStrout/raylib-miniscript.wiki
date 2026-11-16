@@ -1,4 +1,4 @@
-Hold time measured in seconds
+Get gesture hold time in seconds
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get drag angle NOTE: Angle in degrees, horizontal-right is 0, counterclockwise
+Get drag angle in degrees (horizontal-right is 0, counterclockwise)
 
 ## Parameters
 

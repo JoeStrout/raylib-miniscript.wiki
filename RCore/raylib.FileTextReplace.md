@@ -1,4 +1,4 @@
-Replace text in an existing file WARNING: DEPENDENCY: [rtext] module
+Replace text in an existing file; returns 0 on success. Not supported on web
 
 ## Parameters
 

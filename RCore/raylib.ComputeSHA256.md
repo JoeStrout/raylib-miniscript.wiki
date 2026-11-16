@@ -1,4 +1,4 @@
-ComputeSHA256
+Compute the SHA-256 hash of data (as for ComputeCRC32), as a list of eight 32-bit integers
 
 ## Parameters
 

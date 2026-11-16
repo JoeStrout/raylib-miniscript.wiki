@@ -1,4 +1,4 @@
-Update model animation data (vertex buffers / bone matrices) for a specific pose, defined by two different animations at specific frames blended together NOTE 1: Request frames could be fractional, using a lerp interpolation between two frames NOTE 2: Updated vertex animation data is uploaded to GPU in case of CPU skinning, for GPU skinning, bone matrices are uploaded to shader on DrawModelEx()
+Update model animation data (vertex buffers / bone matrices) to a pose blending two animations at given frames (blend 0-1, 0 being all animationA). Frames may be fractional, interpolating between two frames. Not available on web
 
 ## Parameters
 

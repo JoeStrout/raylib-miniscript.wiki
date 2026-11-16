@@ -1,4 +1,4 @@
-Export automation events list as text file
+Export automation events list as text file; returns true on success. Not supported on web
 
 ## Parameters
 

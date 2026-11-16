@@ -1,10 +1,10 @@
-Load automation events list from file, NULL for empty list, capacity = MAX_AUTOMATION_EVENTS
+Load automation events list from file, or pass no file name ("") for a new empty list (capacity MAX_AUTOMATION_EVENTS). Not supported on web
 
 ## Parameters
 
 |Parameter | Default Value | Note |
 |-----|------------|---------|
-|fileName | String() | |
+|fileName | "" | |
 
 ## Return value
 

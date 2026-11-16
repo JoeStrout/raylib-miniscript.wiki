@@ -1,4 +1,4 @@
-Set window state: maximized, if resizable
+Set window state: maximized, if resizable. Not supported on web
 
 ## Parameters
 

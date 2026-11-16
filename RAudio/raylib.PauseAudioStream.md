@@ -1,4 +1,4 @@
-Play audio stream
+Pause audio stream
 
 ## Parameters
 

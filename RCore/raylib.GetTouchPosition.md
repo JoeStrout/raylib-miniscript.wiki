@@ -1,4 +1,4 @@
-Get touch position XY for a touch point index (relative to screen size)
+Get touch position for a touch point index (relative to screen size), as a map with x and y
 
 ## Parameters
 

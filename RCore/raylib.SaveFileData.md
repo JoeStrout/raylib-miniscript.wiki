@@ -1,4 +1,4 @@
-Save data to file from buffer
+Save data (RawData, string, or list of byte values) to file; if dataSize > 0, only that many bytes are written. Returns true on success. Not supported on web
 
 ## Parameters
 

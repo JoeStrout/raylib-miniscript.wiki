@@ -1,4 +1,4 @@
-Load sound from wave data NOTE: Wave data must be unallocated manually
+Load sound from wave data.  The data is copied, so wave is unaffected and can be unloaded independently
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Measure string size for Font
+Measure text size for Font; returns a map with x (width) and y (height)
 
 ## Parameters
 

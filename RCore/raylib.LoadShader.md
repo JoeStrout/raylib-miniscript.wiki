@@ -1,11 +1,11 @@
-Load shader from files and bind default locations NOTE: If shader filename is NULL, using default vertex/fragment shaders
+Load shader from files and bind default locations. If a filename is empty, the default vertex/fragment shader is used. Returns null on failure
 
 ## Parameters
 
 |Parameter | Default Value | Note |
 |-----|------------|---------|
-|vsFileName | String() | |
-|fsFileName | String() | |
+|vsFileName | "" | |
+|fsFileName | "" | |
 
 ## Return value
 

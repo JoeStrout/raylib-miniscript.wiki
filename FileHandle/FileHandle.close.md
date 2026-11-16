@@ -1,4 +1,4 @@
-Close the file handle, writing any changes to the disk
+Close the file handle, writing any changes to the disk.  Returns 1 if closed, or 0 if it was already closed.
 
 ## Parameters
 

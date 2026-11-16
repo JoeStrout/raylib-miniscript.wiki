@@ -1,4 +1,4 @@
-get UTF-8 string from the given byte offset (bytes=-1 reads to end)
+get UTF-8 string from the given byte offset (bytes=-1 reads to end); stops early at a zero byte
 
 ## Parameters
 

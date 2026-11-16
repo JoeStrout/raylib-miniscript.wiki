@@ -1,4 +1,4 @@
-Register all input events
+Register all input events. Not supported on web
 
 ## Parameters
 

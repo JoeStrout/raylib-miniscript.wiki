@@ -1,4 +1,4 @@
-Initializes 3D mode with custom camera (3D)
+Begin 3D mode with a custom camera (Camera3D map)
 
 ## Parameters
 

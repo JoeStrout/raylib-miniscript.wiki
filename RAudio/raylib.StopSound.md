@@ -1,4 +1,4 @@
-Stop reproducing a sound
+Stop playing a sound
 
 ## Parameters
 

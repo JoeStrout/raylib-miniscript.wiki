@@ -1,4 +1,4 @@
-Get a ray trace from screen position (i.e mouse)
+Get a ray trace from a screen position (e.g. mouse)
 
 ## Parameters
 

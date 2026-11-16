@@ -1,4 +1,4 @@
-Read up to codePointCount characters from the file (or all remaining if -1)
+Read up to codePointCount characters from the file (or all remaining if -1); returns null on failure
 
 ## Parameters
 

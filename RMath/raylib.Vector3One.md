@@ -1,4 +1,4 @@
-Vector with components value 1.0f
+Get a Vector3 map {x, y, z} with all components 1
 
 ## Parameters
 

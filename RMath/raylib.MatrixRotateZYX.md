@@ -1,4 +1,4 @@
-Get zyx-rotation matrix NOTE: Angle must be provided in radians
+Get zyx-rotation matrix; angle is a Vector3 of rotations about each axis, in radians
 
 ## Parameters
 

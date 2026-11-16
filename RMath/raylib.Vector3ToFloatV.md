@@ -1,4 +1,4 @@
-Get Vector3 as float array
+Get vector components as a list [x, y, z]
 
 ## Parameters
 

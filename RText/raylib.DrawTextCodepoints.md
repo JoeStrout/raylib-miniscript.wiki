@@ -1,4 +1,4 @@
-Draw multiple characters (codepoints)
+Draw multiple characters, given as a list of int codepoints or a string
 
 ## Parameters
 

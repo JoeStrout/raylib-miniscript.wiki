@@ -1,4 +1,4 @@
-Set mouse scaling NOTE: Useful when rendering to different size targets
+Set mouse scaling (useful when rendering to different size targets)
 
 ## Parameters
 

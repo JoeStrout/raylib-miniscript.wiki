@@ -1,4 +1,4 @@
-Draw text (using default font) NOTE: fontSize work like in any drawing program but if fontSize is lower than font-base-size, then font-base-size is used NOTE: chars spacing is proportional to fontSize
+Draw text using the default font.  If fontSize is smaller than the font's base size (10), the base size is used.  Character spacing is proportional to fontSize
 
 ## Parameters
 

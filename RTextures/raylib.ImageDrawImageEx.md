@@ -1,4 +1,4 @@
-Draw an image with scaling and rotation within an image NOTE: Rotation applied from top-left corner origin
+Draw an image with scaling and rotation (degrees) within an image. NOTE: Rotation is around the top-left corner
 
 ## Parameters
 

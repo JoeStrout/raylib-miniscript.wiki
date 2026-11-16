@@ -1,4 +1,4 @@
-Set a custom key to exit program NOTE: default exitKey is set to ESCAPE
+Set a custom key to exit program (default is KEY_ESCAPE; KEY_NULL disables it)
 
 ## Parameters
 

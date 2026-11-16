@@ -1,4 +1,4 @@
-Unload font glyphs info data (RAM)
+Unload the glyph images in a list of glyph maps returned by LoadFontData
 
 ## Parameters
 

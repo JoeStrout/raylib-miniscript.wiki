@@ -1,4 +1,4 @@
-Start recording automation events (AutomationEventList must be set)
+Start recording automation events (an automation event list must be set with SetAutomationEventList). Not supported on web
 
 ## Parameters
 

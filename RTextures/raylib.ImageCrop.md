@@ -1,4 +1,4 @@
-Crop an image to area defined by a rectangle NOTE: Security checks are performed in case rectangle goes out of bounds
+Crop an image (in place) to the area defined by a rectangle. The rectangle is clamped to the image bounds
 
 ## Parameters
 

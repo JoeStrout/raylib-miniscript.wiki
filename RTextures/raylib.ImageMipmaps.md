@@ -1,4 +1,4 @@
-Generate all mipmap levels for a provided image NOTE 1: Supports POT and NPOT images NOTE 2: image.data is scaled to include mipmap levels NOTE 3: Mipmaps format is the same as base image
+Generate all mipmap levels for an image (in place); the image's pixel data grows to include them. Works with power-of-two and other sizes
 
 ## Parameters
 

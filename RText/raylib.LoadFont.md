@@ -1,4 +1,4 @@
-Load Font from file into GPU memory (VRAM)
+Load a Font from file into GPU memory (VRAM).  Returns null on failure
 
 ## Parameters
 

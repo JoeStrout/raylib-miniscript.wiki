@@ -1,4 +1,4 @@
-GetKeyName
+Get the character a key types on the current keyboard layout (e.g. "q" for KEY_A on an AZERTY keyboard), or "" if none
 
 ## Parameters
 

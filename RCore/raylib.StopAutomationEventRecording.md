@@ -1,4 +1,4 @@
-Stop recording automation events
+Stop recording automation events. Not supported on web
 
 ## Parameters
 

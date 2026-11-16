@@ -1,4 +1,4 @@
-Draw one character (codepoint)
+Draw one character, given as an int codepoint
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get mouse wheel movement Y
+Get mouse wheel movement for X or Y, whichever is larger
 
 ## Parameters
 

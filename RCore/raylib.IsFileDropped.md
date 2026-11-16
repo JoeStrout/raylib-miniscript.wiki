@@ -1,4 +1,4 @@
-Check if file has been dropped into window
+Check if file has been dropped into window. Not supported on web
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Create a directory at the given path
+Create a directory at the given path.  Returns null on success, or an error.
 
 ## Parameters
 
@@ -8,9 +8,7 @@ Create a directory at the given path
 
 ## Return value
 
-|Condition |Return Value|
-|------|------|
-|(always) |number|
+None.
 
 ## Notes
 

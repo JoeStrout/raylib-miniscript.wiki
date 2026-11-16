@@ -1,4 +1,4 @@
-Get distance between two pinch points
+Get the vector between two pinch points, as a map with x and y
 
 ## Parameters
 

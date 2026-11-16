@@ -1,4 +1,4 @@
-Check file extension
+Check file extension, including the dot (e.g. ".png"); ext may list several, like ".png;.jpg"
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Save text data to file (write), string must be '\0' terminated
+Save text data to file (write). Returns true on success. Not supported on web
 
 ## Parameters
 

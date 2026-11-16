@@ -1,4 +1,4 @@
-Get color from a pixel from certain format
+Get the color of the pixel at the start of a RawData, interpreted in the given pixel format (a PIXELFORMAT_* value)
 
 ## Parameters
 

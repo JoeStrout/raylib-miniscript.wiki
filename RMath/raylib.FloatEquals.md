@@ -1,4 +1,4 @@
-Check whether two given floats are almost equal
+Return true (1) if x and y are almost equal (within a small relative tolerance), else false (0)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get glyph rectangle in font atlas for a codepoint (unicode character) NOTE: If codepoint is not found in the font it fallbacks to '?'
+Get glyph rectangle in font atlas for a codepoint (Unicode character).  If codepoint is not found in the font, it falls back to '?'
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Check if window has been resizedLastFrame
+Check if window has been resized last frame. Not supported on web
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Draw a wired cylinder NOTE: It could be also used for pyramid and cone
+Draw a wired cylinder. It can also be used for pyramids and cones
 
 ## Parameters
 

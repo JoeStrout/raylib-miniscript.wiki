@@ -1,4 +1,4 @@
-Crop a wave to defined frames range NOTE: Security check in case of out-of-range
+Crop wave in place to the frames from initFrame up to (not including) finalFrame.  Does nothing if the range is invalid
 
 ## Parameters
 

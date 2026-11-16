@@ -1,4 +1,4 @@
-Set pitch for a sound
+Set pitch for a sound (1.0 is base level)
 
 ## Parameters
 

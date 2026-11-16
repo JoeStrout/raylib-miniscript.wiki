@@ -1,4 +1,4 @@
-Copy a file
+Copy a file, replacing any existing file at newPath.  Returns null on success, or an error.
 
 ## Parameters
 
@@ -9,9 +9,7 @@ Copy a file
 
 ## Return value
 
-|Condition |Return Value|
-|------|------|
-|(always) |number|
+None.
 
 ## Notes
 

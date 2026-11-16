@@ -1,4 +1,4 @@
-Draw a circle in 3D world space
+Draw a circle in 3D world space, rotated rotationAngle degrees around rotationAxis
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Change working directory, returns 0 on success (nonzero on failure)
+Change working directory; returns 0 on success (nonzero on failure). Refused once sandboxed; not supported on web
 
 ## Parameters
 

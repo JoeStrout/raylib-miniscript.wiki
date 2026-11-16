@@ -1,4 +1,4 @@
-Update model animation data (vertex buffers / bone matrices) for a specific pose NOTE 1: Request frame could be fractional, using a lerp interpolation between two frames NOTE 2: Updated vertex animation data is uploaded to GPU in case of CPU skinning, for GPU skinning, bone matrices are uploaded to shader on DrawModelEx()
+Update model animation data (vertex buffers / bone matrices) to the pose at a given frame. frame may be fractional, interpolating between two frames. With CPU skinning the vertex data is uploaded to the GPU now; with GPU skinning, bone matrices go to the shader when the model is drawn
 
 ## Parameters
 

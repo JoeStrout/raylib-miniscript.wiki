@@ -1,4 +1,4 @@
-Generated cuboid mesh
+Generate cuboid mesh
 
 ## Parameters
 

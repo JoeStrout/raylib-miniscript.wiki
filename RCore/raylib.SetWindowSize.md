@@ -1,4 +1,4 @@
-Set window dimensions
+Set window dimensions. Not supported on web
 
 ## Parameters
 

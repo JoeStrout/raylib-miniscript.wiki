@@ -1,4 +1,4 @@
-Get clipboard image
+Get clipboard image (desktop only)
 
 ## Parameters
 

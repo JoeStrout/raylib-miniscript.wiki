@@ -1,4 +1,4 @@
-Append text at specific position and move cursor WARNING: It's up to the user to make sure appended text does not overflow the buffer!
+Returns text with append added to the end
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get axis movement vector for a gamepad
+Get movement value (-1 to 1) for a gamepad axis
 
 ## Parameters
 

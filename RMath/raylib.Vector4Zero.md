@@ -1,4 +1,4 @@
-Get  vector zero
+Get a Vector4 map {x, y, z, w} with all components 0
 
 ## Parameters
 

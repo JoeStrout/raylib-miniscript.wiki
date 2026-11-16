@@ -1,4 +1,4 @@
-Load image from memory buffer, fileType refers to extension: i.e. ".png" WARNING: File extension must be provided in lower-case
+Load image from file data in a RawData; fileType is the extension, e.g. ".png" (must be lower-case). Returns null on failure
 
 ## Parameters
 

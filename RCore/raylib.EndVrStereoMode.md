@@ -1,4 +1,4 @@
-End VR drawing process (and desktop mirror)
+End VR drawing process (and desktop mirror). Not supported on web
 
 ## Parameters
 

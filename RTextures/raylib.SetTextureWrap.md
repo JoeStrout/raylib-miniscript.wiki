@@ -1,4 +1,4 @@
-Set texture wrapping mode
+Set texture wrapping mode (a TEXTURE_WRAP_* value)
 
 ## Parameters
 

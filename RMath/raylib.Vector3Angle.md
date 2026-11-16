@@ -1,4 +1,4 @@
-Calculate angle between two vectors
+Calculate the angle (in radians) between two vectors
 
 ## Parameters
 

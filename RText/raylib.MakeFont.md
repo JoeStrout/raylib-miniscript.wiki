@@ -1,4 +1,4 @@
-This is needed for manual font construction, e.g. SDF fonts
+Build a Font from its parts, e.g. for an SDF font.  glyphs is a list of maps (value, offsetX, offsetY, advanceX, image), recs a matching list of each glyph's rectangle in texture.  The font takes over texture, so UnloadFont unloads it; glyph images are copied.  Returns null if the lists are empty or differ in length, or the font is not valid
 
 ## Parameters
 

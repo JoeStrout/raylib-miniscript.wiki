@@ -1,4 +1,4 @@
-Draw cube wires (vector version)
+Draw cube wires, with the size given as a vector; position is the cube's center
 
 ## Parameters
 

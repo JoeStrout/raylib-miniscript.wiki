@@ -1,4 +1,4 @@
-Set window state: minimized
+Set window state: minimized. Not supported on web
 
 ## Parameters
 

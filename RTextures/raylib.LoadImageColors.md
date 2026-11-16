@@ -1,4 +1,4 @@
-Load color data from image as a Color array (RGBA - 32bit) NOTE: Memory allocated should be freed using UnloadImageColors();
+Get the pixel colors of an image as a list of colors, row by row from the top-left
 
 ## Parameters
 

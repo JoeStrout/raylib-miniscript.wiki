@@ -1,4 +1,4 @@
-Write a string followed by a newline to the file
+Write a string followed by a newline to the file; returns the number of bytes written (0 on error)
 
 ## Parameters
 

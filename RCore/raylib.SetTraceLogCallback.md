@@ -1,4 +1,4 @@
-Set custom trace log
+Set custom trace log handler: a function(logLevel, text), or null to restore default logging. Not supported on web
 
 ## Parameters
 

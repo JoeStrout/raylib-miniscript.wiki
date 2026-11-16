@@ -1,4 +1,4 @@
-Resize and image to new size using Nearest-Neighbor scaling algorithm
+Resize an image (in place) to a new size using nearest-neighbor scaling
 
 ## Parameters
 

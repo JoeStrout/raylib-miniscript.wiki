@@ -1,4 +1,4 @@
-Check model animation skeleton match NOTE: Only number of bones and parent connections are checked
+Check whether an animation's skeleton matches a model's (only the number of bones and parent connections are checked)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Initializes render texture for drawing
+Begin drawing to render texture
 
 ## Parameters
 

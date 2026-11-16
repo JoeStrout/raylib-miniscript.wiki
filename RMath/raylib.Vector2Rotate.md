@@ -1,4 +1,4 @@
-Rotate vector by angle
+Rotate vector by angle (in radians)
 
 ## Parameters
 

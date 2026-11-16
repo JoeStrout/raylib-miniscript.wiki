@@ -1,4 +1,4 @@
-ExportImageToMemory
+Export an image to a RawData in the file format named by fileType (e.g. ".png"), or null on failure
 
 ## Parameters
 

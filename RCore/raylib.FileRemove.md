@@ -1,4 +1,4 @@
-Remove file (if exists)
+Remove file (if it exists); returns 0 on success. Not supported on web
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Draw a point in 3D space, actually a small line WARNING: OpenGL ES 2.0 does not support point mode drawing
+Draw a point in 3D space (actually a very short line, as OpenGL ES 2.0 does not support point mode drawing)
 
 ## Parameters
 

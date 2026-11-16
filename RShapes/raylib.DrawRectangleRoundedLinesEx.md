@@ -1,4 +1,4 @@
-Draw rectangle with rounded edges outline with line thickness
+Draw outline of a rectangle with rounded edges, with line thickness
 
 ## Parameters
 

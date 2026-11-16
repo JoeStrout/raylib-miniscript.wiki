@@ -1,4 +1,4 @@
-Check if any music is playing
+Check if music is playing
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Set volume for a sound
+Set volume for a sound (1.0 is max level)
 
 ## Parameters
 

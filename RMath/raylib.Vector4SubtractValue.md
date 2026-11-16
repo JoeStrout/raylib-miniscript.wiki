@@ -1,4 +1,4 @@
-Substract value from vector components
+Subtract a number from each component of vector v
 
 ## Parameters
 

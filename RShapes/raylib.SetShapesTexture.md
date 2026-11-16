@@ -1,4 +1,4 @@
-Set texture and rectangle to be used on shapes drawing NOTE: It can be useful when using basic shapes and one single font, defining a font char white rectangle would allow drawing everything in a single draw call
+Set texture and source rectangle to be used for shapes drawing. Useful for batching: e.g. pointing at a white area of a font texture lets shapes and text draw in a single draw call
 
 ## Parameters
 

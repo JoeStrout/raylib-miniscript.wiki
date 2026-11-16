@@ -1,4 +1,4 @@
-Set shader uniform value vector
+Set shader uniform array value: value is a list of numbers, a list of vectors/colors, or RawData. count is the number of elements (0 means infer from the list)
 
 ## Parameters
 

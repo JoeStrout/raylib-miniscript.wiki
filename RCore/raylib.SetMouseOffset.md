@@ -1,4 +1,4 @@
-Set mouse offset NOTE: Useful when rendering to different size targets
+Set mouse offset (useful when rendering to different size targets)
 
 ## Parameters
 

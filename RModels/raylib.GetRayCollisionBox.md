@@ -1,4 +1,4 @@
-Get collision info between ray and box
+Get collision info between ray and bounding box, as a map with hit, distance, point and normal
 
 ## Parameters
 

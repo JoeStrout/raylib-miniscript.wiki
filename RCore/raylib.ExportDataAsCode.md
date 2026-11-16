@@ -1,4 +1,4 @@
-Export data to code (.h), returns true on success
+Export data (RawData, string, or list of byte values) to code (.h); if dataSize > 0, only that many bytes are exported. Returns true on success. Not supported on web
 
 ## Parameters
 

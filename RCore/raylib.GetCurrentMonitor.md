@@ -1,4 +1,4 @@
-Get current monitor where window is placed
+Get current monitor where window is placed. Not supported on web
 
 ## Parameters
 

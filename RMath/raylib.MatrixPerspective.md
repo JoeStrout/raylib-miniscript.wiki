@@ -1,4 +1,4 @@
-Get perspective projection matrix NOTE: Fovy angle must be provided in radians
+Get perspective projection matrix; fovY is the vertical field of view in radians
 
 ## Parameters
 

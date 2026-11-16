@@ -1,4 +1,4 @@
-Save a RawData object to a binary file
+Save a RawData object to a binary file.  Returns null on success, or an error.
 
 ## Parameters
 

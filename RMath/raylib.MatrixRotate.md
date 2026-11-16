@@ -1,4 +1,4 @@
-Create rotation matrix from axis and angle NOTE: Angle should be provided in radians
+Create rotation matrix from axis and angle (in radians)
 
 ## Parameters
 

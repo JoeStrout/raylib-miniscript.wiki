@@ -1,4 +1,4 @@
-Measure string width for default font
+Measure text width in pixels, for the default font
 
 ## Parameters
 

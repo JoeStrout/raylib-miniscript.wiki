@@ -1,4 +1,4 @@
-Check collision between circle and rectangle NOTE: Reviewed version to take into account corner limit case
+Check collision between circle and rectangle
 
 ## Parameters
 

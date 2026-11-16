@@ -1,4 +1,4 @@
-Get collision info between ray and sphere
+Get collision info between ray and sphere, as a map with hit, distance, point and normal
 
 ## Parameters
 

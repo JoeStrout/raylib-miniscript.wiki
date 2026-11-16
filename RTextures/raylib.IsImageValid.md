@@ -1,4 +1,4 @@
-Check if an image is ready
+Check if an image is valid (has data and a valid size and format)
 
 ## Parameters
 

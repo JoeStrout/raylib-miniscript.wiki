@@ -1,4 +1,4 @@
-Check collision between two boxes NOTE: Boxes are defined by two points minimum and maximum
+Check collision between two bounding boxes (each defined by its min and max points); returns true or false
 
 ## Parameters
 

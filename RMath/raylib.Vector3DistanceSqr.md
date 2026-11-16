@@ -1,4 +1,4 @@
-Calculate square distance between two vectors
+Calculate squared distance between two vectors
 
 ## Parameters
 

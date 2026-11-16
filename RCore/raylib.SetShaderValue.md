@@ -1,4 +1,4 @@
-Set shader uniform value
+Set shader uniform value. value may be a number, a list of numbers, a vector/color map, or RawData; uniformType is a SHADER_UNIFORM_* constant (default SHADER_UNIFORM_FLOAT)
 
 ## Parameters
 

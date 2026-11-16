@@ -1,4 +1,4 @@
-Create an image from text (custom sprite font) WARNING: Module required: rtext
+Create an image from text (custom font)
 
 ## Parameters
 

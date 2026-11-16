@@ -1,4 +1,4 @@
-ComputeMD5
+Compute the MD5 hash of data (as for ComputeCRC32), as a list of four 32-bit integers
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get mouse position XY
+Get mouse position as a map with x and y
 
 ## Parameters
 

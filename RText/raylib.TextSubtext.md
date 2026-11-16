@@ -1,4 +1,4 @@
-TextSubtext
+Get part of a string: length bytes from byte position (bytes of UTF-8, not characters)
 
 ## Parameters
 

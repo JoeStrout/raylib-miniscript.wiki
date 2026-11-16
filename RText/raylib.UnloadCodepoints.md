@@ -1,4 +1,4 @@
-Unload codepoints data from memory
+Does nothing (codepoint lists are freed automatically); kept for raylib compatibility
 
 ## Parameters
 

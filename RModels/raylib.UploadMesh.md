@@ -1,4 +1,4 @@
-Upload vertex data into a VAO (if supported) and VBO
+Upload a mesh's vertex data to the GPU, into a VAO (if supported) and VBOs; set dynamic true for buffers you will update often. Meshes from MakeMesh and the GenMesh functions are already uploaded
 
 ## Parameters
 

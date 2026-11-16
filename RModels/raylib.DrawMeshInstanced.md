@@ -1,4 +1,4 @@
-Draw multiple mesh instances with material and different transforms
+Draw multiple mesh instances with material, one per matrix in the transforms list
 
 ## Parameters
 

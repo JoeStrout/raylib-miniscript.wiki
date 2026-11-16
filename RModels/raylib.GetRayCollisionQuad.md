@@ -1,4 +1,4 @@
-Get collision info between ray and quad NOTE: The points are expected to be in counter-clockwise winding
+Get collision info between ray and quad (points in counter-clockwise winding), as a map with hit, distance, point and normal
 
 ## Parameters
 

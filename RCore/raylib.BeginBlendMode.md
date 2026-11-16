@@ -1,4 +1,4 @@
-Begin blending mode (alpha, additive, multiplied, subtract, custom) NOTE: Blend modes supported are enumerated in BlendMode enum
+Begin blending mode (a BLEND_* constant: alpha, additive, multiplied, subtract, custom...)
 
 ## Parameters
 

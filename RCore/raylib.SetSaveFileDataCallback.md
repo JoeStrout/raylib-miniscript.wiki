@@ -1,4 +1,4 @@
-Set custom file binary data saver
+Set custom file binary data saver: a function(fileName, data, dataSize), where data is a RawData, that returns true on success; or null to clear. Refused once sandboxed; not supported on web
 
 ## Parameters
 

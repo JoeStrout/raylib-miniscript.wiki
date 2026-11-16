@@ -1,4 +1,4 @@
-GetMaterialShaderLocation
+Get the location of a uniform in a material's shader, or -1
 
 ## Parameters
 

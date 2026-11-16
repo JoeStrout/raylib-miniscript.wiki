@@ -1,4 +1,4 @@
-Normalize provided vector
+Scale vector to length 1 (a zero vector is returned unchanged)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Check if fileName is valid for the platform/OS
+Check if file name is valid for the platform/OS
 
 ## Parameters
 

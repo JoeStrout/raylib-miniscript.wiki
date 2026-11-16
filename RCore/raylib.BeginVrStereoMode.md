@@ -1,4 +1,4 @@
-Begin VR drawing configuration
+Begin VR drawing configuration. Not supported on web
 
 ## Parameters
 

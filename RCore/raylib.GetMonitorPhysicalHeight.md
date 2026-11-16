@@ -1,4 +1,4 @@
-Get selected monitor physical height in millimetres
+Get selected monitor physical height in millimetres. Not supported on web
 
 ## Parameters
 

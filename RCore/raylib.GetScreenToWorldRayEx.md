@@ -1,4 +1,4 @@
-Get a ray trace from the screen position (i.e mouse) within a specific section of the screen
+Get a ray trace from a screen position (e.g. mouse) within a viewport of the given width and height (0 means the screen width/height)
 
 ## Parameters
 

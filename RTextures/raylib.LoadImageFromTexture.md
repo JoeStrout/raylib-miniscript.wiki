@@ -1,4 +1,4 @@
-Load image from GPU texture data NOTE: Compressed texture formats not supported
+Load image from GPU texture data. NOTE: Compressed texture formats not supported
 
 ## Parameters
 

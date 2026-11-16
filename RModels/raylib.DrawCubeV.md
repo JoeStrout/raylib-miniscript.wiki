@@ -1,4 +1,4 @@
-Draw cube (Vector version)
+Draw a cube, with its size given as a vector; position is its center
 
 ## Parameters
 

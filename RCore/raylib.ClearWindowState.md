@@ -1,4 +1,4 @@
-Clear window configuration state flags
+Clear window configuration state flags (FLAG_*). Not supported on web
 
 ## Parameters
 

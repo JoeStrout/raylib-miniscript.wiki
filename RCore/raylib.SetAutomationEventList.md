@@ -1,4 +1,4 @@
-Setup automation event list to record to
+Set up automation event list to record to (null to clear). Not supported on web
 
 ## Parameters
 

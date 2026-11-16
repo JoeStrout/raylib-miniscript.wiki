@@ -1,4 +1,4 @@
-Exit the program with the given result code
+Exit the program with the given result code (default 0)
 
 ## Parameters
 

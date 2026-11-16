@@ -1,4 +1,4 @@
-Draw a line (using gl lines)
+Draw a 1-pixel line between two Vector2 points
 
 ## Parameters
 

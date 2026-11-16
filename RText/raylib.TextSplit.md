@@ -1,4 +1,4 @@
-TextSplit
+Split text at each occurrence of delimiter (its first character only) into a list of at most 128 strings; null if delimiter is empty
 
 ## Parameters
 

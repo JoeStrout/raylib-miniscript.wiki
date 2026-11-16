@@ -1,4 +1,4 @@
-GetWorkingDirectory
+Get the current working directory ("" once sandboxed, and on web)
 
 ## Parameters
 

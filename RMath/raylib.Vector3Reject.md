@@ -1,4 +1,4 @@
-Vector3Reject
+Calculate the rejection of v1 from v2: the part of v1 perpendicular to v2
 
 ## Parameters
 

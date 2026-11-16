@@ -1,4 +1,4 @@
-Check collision between two spheres
+Check collision between two spheres; returns true or false
 
 ## Parameters
 

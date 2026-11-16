@@ -1,4 +1,4 @@
-Get two matrix multiplication NOTE: When multiplying matrices... the order matters!
+Multiply two matrices; note that the order of the arguments matters
 
 ## Parameters
 

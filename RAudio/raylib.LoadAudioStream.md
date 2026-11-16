@@ -1,4 +1,4 @@
-Load audio stream (to stream audio pcm data)
+Load an audio stream, to play PCM data you supply with UpdateAudioStream.  sampleRate is in Hz; sampleSize is 8, 16 or 32 (float) bits
 
 ## Parameters
 

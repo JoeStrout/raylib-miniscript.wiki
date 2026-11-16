@@ -1,4 +1,4 @@
-Get angle between two pinch points NOTE: Angle in degrees, horizontal-right is 0, counterclockwise
+Get angle between two pinch points, in degrees (horizontal-right is 0, counterclockwise)
 
 ## Parameters
 

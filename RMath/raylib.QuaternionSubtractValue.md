@@ -1,4 +1,4 @@
-Subtract quaternion and float value
+Subtract a number from each component of quaternion q
 
 ## Parameters
 

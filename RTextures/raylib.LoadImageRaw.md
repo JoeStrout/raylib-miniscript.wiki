@@ -1,4 +1,4 @@
-Load an image from RAW file data
+Load an image from a raw pixel data file, with the given size, pixel format (a PIXELFORMAT_* value), and number of header bytes to skip. Returns null on failure
 
 ## Parameters
 

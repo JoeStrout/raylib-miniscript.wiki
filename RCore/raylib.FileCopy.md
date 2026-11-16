@@ -1,4 +1,4 @@
-Copy file from one path to another NOTE: If destination path does not exist, it is created!
+Copy file from one path to another; returns 0 on success. If the destination path does not exist, it is created. Not supported on web
 
 ## Parameters
 

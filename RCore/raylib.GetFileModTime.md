@@ -1,4 +1,4 @@
-Get file modification time (last write time)
+Get file modification time (last write time), in seconds since the Unix epoch. Not supported on web
 
 ## Parameters
 

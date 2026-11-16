@@ -1,4 +1,4 @@
-Check if window has been maximized
+Check if window has been maximized. Not supported on web
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Substract vectors
+Subtract two vectors (v1 - v2)
 
 ## Parameters
 

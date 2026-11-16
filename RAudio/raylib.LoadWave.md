@@ -1,4 +1,4 @@
-Load wave data from file
+Load wave data from file.  Returns null on failure
 
 ## Parameters
 

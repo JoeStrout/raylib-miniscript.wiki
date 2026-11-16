@@ -1,4 +1,4 @@
-Get color lerp interpolation between two colors, factor [0.0f..1.0f]
+Get color linearly interpolated between two colors, amount [0.0..1.0]
 
 ## Parameters
 

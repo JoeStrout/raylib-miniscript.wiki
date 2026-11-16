@@ -1,4 +1,4 @@
-Get collision info between ray and mesh
+Get collision info between ray and mesh (placed by transform), as a map with hit, distance, point and normal
 
 ## Parameters
 

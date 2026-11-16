@@ -1,4 +1,4 @@
-Unload text lines
+Does nothing (lists are freed automatically); kept for raylib compatibility
 
 ## Parameters
 

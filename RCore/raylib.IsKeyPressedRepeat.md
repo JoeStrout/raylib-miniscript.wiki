@@ -1,4 +1,4 @@
-Check if key has been pressed again
+Check if key has been pressed again (key repeat while held down)
 
 ## Parameters
 

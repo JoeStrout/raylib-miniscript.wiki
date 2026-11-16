@@ -1,4 +1,4 @@
-Draw cube NOTE: Cube position is the center position
+Draw a cube; position is its center
 
 ## Parameters
 

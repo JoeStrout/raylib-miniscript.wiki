@@ -1,4 +1,4 @@
-Draw a color-filled circle (Vector version) NOTE: On OpenGL 3.3 and ES2 using QUADS to avoid drawing order issues
+Draw a color-filled circle at a Vector2 center
 
 ## Parameters
 

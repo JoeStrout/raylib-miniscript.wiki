@@ -1,4 +1,4 @@
-Draw a triangle fan defined by points within an image (first vertex is the center)
+Draw a triangle fan defined by a list of at least 3 points within an image (first point is the center)
 
 ## Parameters
 

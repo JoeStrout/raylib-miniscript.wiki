@@ -1,4 +1,4 @@
-Begin scissor mode (define screen area for following drawing) NOTE: Scissor rec refers to bottom-left corner, changing it to upper-left
+Begin scissor mode (define screen area for following drawing); x and y are the upper-left corner
 
 ## Parameters
 

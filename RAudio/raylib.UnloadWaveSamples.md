@@ -1,4 +1,4 @@
-Unload samples data loaded with LoadWaveSamples()
+Release the RawData returned by LoadWaveSamples early, leaving it empty (optional; it is freed automatically otherwise)
 
 ## Parameters
 

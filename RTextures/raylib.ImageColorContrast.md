@@ -1,4 +1,4 @@
-Modify image color: contrast NOTE: Contrast values between -100 and 100
+Modify image color: contrast (-100 to 100)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get the last char pressed
+Get char pressed (Unicode codepoint); call it multiple times for chars queued. Returns 0 when the queue is empty
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Change current working directory
+Change the current working directory; returns true on success, false on failure
 
 ## Parameters
 

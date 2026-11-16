@@ -1,4 +1,4 @@
-Draw rectangle with rounded edges
+Draw rectangle with rounded edges; roundness ranges from 0 to 1
 
 ## Parameters
 

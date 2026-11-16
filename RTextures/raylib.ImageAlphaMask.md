@@ -1,4 +1,4 @@
-Apply alpha mask to image NOTE 1: Returned image is GRAY_ALPHA (16bit) or RGBA (32bit) NOTE 2: alphaMask should be same size as image
+Apply alpha mask to image (in place); the image becomes GRAY_ALPHA or RGBA format. alphaMask should be the same size as image
 
 ## Parameters
 

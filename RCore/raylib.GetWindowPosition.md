@@ -1,4 +1,4 @@
-Get window position XY on monitor
+Get window position on monitor, as a map with x and y. Not supported on web
 
 ## Parameters
 

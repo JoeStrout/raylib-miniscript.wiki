@@ -1,4 +1,4 @@
-Load directory filepaths with extension filtering and recursive directory scan Use "*.*" to include all files and directories on scan Use "FILES*" to include only files on scan Use "DIRS*" to include only directories on scan WARNING: Directory is scanned twice, first time to get paths count
+Get a list of file paths in a directory, filtered by extension (e.g. ".png;.jpg"), optionally scanning subdirectories. Use "*.*" to include all files and directories, "FILES*" for only files, or "DIRS*" for only directories. Returns an empty list once sandboxed, and on web
 
 ## Parameters
 

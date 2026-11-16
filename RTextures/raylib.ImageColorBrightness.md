@@ -1,4 +1,4 @@
-Modify image color: brightness NOTE: Brightness values between -255 and 255
+Modify image color: brightness (-255 to 255)
 
 ## Parameters
 

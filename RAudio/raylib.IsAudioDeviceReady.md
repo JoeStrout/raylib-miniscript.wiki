@@ -1,4 +1,4 @@
-Check if device has been initialized successfully
+Check if the audio device has been initialized successfully
 
 ## Parameters
 

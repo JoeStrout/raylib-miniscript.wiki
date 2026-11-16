@@ -1,4 +1,4 @@
-Load texture for rendering (framebuffer), with specific pixel format
+Load texture for rendering (framebuffer), with specific pixel format (a PIXELFORMAT_* value)
 
 ## Parameters
 

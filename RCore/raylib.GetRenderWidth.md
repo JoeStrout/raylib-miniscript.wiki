@@ -1,4 +1,4 @@
-Get current render width which is equal to screen width*dpi scale
+Get current render width, which is equal to screen width * DPI scale
 
 ## Parameters
 

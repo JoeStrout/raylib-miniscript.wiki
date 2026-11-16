@@ -1,4 +1,4 @@
-Read all lines from a text file, returning a list of strings
+Read all lines from a text file, returning a list of strings (or null if the file cannot be read)
 
 ## Parameters
 

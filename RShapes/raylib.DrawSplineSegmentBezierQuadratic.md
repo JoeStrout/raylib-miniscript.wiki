@@ -1,4 +1,4 @@
-Draw spline segment: Quadratic Bezier, 2 points, 1 control point
+Draw spline segment: Quadratic Bezier, 2 points (p1, p3) and 1 control point (p2)
 
 ## Parameters
 

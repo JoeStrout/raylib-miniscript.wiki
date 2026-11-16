@@ -1,4 +1,4 @@
-Move file from one directory to another NOTE: If dst directories do not exists they are created
+Move file from one directory to another; returns 0 on success. If destination directories do not exist, they are created. Not supported on web
 
 ## Parameters
 

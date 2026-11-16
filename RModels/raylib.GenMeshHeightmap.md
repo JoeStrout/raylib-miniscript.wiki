@@ -1,4 +1,4 @@
-Generate a mesh from heightmap NOTE: Vertex data is uploaded to GPU
+Generate a terrain mesh from a heightmap image; size is the mesh's size in world units (y being the maximum height)
 
 ## Parameters
 

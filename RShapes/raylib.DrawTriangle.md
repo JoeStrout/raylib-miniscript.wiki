@@ -1,4 +1,4 @@
-Draw a triangle NOTE: Vertex must be provided in counter-clockwise order
+Draw a color-filled triangle; vertices may be given in either winding order
 
 ## Parameters
 

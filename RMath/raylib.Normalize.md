@@ -1,4 +1,4 @@
-Normalize input value within input range
+Map value from the range [start, end] to the range [0, 1]
 
 ## Parameters
 

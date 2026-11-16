@@ -1,4 +1,4 @@
-Divide vector by vector
+Divide v1 by v2 component-wise
 
 ## Parameters
 

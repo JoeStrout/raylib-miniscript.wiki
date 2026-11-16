@@ -1,4 +1,4 @@
-Set gamepad vibration
+Set gamepad vibration: motor strengths (0 to 1) for the given duration in seconds
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Load image from file into CPU memory (RAM)
+Load image from file into CPU memory (RAM); returns null on failure
 
 ## Parameters
 

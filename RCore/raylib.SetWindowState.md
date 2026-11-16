@@ -1,4 +1,4 @@
-Set window configuration state using flags
+Set window configuration state using flags (FLAG_*). Not supported on web
 
 ## Parameters
 

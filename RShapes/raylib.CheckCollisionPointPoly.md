@@ -1,4 +1,4 @@
-Check if point is within a polygon described by array of vertices NOTE: Based on http://jeffreythompson.org/collision-detection/poly-point.php
+Check if point is within a polygon described by a list of vertices (returns false if fewer than 3 points)
 
 ## Parameters
 

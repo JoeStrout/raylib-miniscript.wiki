@@ -1,4 +1,4 @@
-Calculate the signed angle from v1 to v2, relative to the origin (0, 0) NOTE: Coordinate system convention: positive X right, positive Y down positive angles appear clockwise, and negative angles appear counterclockwise
+Calculate the signed angle (in radians) from v1 to v2, relative to the origin (0, 0). With positive X right and positive Y down, positive angles appear clockwise and negative angles appear counterclockwise
 
 ## Parameters
 

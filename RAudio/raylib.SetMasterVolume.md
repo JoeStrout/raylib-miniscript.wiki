@@ -1,4 +1,4 @@
-Set master volume (listener)
+Set master volume (listener), 0.0 to 1.0
 
 ## Parameters
 

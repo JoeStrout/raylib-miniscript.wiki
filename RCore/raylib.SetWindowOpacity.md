@@ -1,4 +1,4 @@
-Set window opacity, value opacity is between 0.0 and 1.0
+Set window opacity, from 0.0 to 1.0. Not supported on web
 
 ## Parameters
 

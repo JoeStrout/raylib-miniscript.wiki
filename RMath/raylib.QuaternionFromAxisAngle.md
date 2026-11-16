@@ -1,4 +1,4 @@
-Get rotation quaternion for an angle and axis NOTE: Angle must be provided in radians
+Get rotation quaternion for an axis and angle (in radians)
 
 ## Parameters
 

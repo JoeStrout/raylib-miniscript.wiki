@@ -1,4 +1,4 @@
-Unload automation events list from file
+Unload automation events list, leaving it empty. Not supported on web
 
 ## Parameters
 

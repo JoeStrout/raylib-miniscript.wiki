@@ -1,11 +1,12 @@
-Draw rectangle within an image (Vector version)
+Draw rectangle within an image, given its top-left position and its size (x = width, y = height) as Vector2s
 
 ## Parameters
 
 |Parameter | Default Value | Note |
 |-----|------------|---------|
 |dst |  | |
-|rec |  | |
+|position |  | |
+|size |  | |
 |color |  | |
 
 ## Return value

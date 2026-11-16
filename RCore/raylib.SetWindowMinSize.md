@@ -1,4 +1,4 @@
-Set window minimum dimensions (FLAG_WINDOW_RESIZABLE)
+Set window minimum dimensions (for FLAG_WINDOW_RESIZABLE). Not supported on web
 
 ## Parameters
 

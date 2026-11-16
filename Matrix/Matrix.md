@@ -22,7 +22,7 @@
 |[removeRow](Matrix.removeRow) |**index** |Remove a row, moving the rows below it up |
 |[removeRowFast](Matrix.removeRowFast) |**index** |Remove a row by moving the last row into its place (changes the row order) |
 |[equals](Matrix.equals) |**m2**, **tolerance**=1e-9 |Get whether this matrix matches another matrix or list, within a tolerance |
-|[gemm](Matrix.gemm) |**B**, **addend**, **out**, **transA**=0, **transB**=0, **alpha**=1, **beta**=1 |General matrix multiply-add: alpha * A * B + beta * addend, with optional transposes |
+|[gemm](Matrix.gemm) |**B**, **addend**, **out**, **transA**=0, **transB**=0, **alpha**=1, **beta**=1 |General matrix multiply-add: alpha * self * B + beta * addend, with optional transposes |
 |[elemMultiplyBy](Matrix.elemMultiplyBy) |**x** |Multiply each element in place by a number, or elementwise by a matrix or list |
 |[elemDivideBy](Matrix.elemDivideBy) |**x** |Divide each element in place by a number, or elementwise by a matrix or list |
 |[pow](Matrix.pow) |**k** |Raise each element to a power, in place |

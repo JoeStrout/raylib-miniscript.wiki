@@ -2,63 +2,60 @@
 
 |Name | Parameters | Purpose |
 |-----|------------|---------|
-|[LoadFont](raylib.LoadFont) |**fileName** |Load Font from file into GPU memory (VRAM) |
-|[LoadFontEx](raylib.LoadFontEx) |**fileName**, **fontSize**=20, **codepoints**=null, **codepointCount**=0 |Load font from file with defined codepoints and generation size NOTE: NULL for codepoints and 0 for codepointCount to load the default character set (32..126), font size is provided in pixels height |
-|[LoadFontFromImage](raylib.LoadFontFromImage) |**image**, **key**=Color{255, 0, 255, 255}, **firstChar**=32 |Load an Image font file (XNA style) |
-|[IsFontValid](raylib.IsFontValid) |**font** |Check if font is valid (font data loaded) WARNING: GPU texture not checked |
+|[LoadFont](raylib.LoadFont) |**fileName** |Load a Font from file into GPU memory (VRAM).  Returns null on failure |
+|[LoadFontEx](raylib.LoadFontEx) |**fileName**, **fontSize**=20, **codepoints**=null, **codepointCount**=0 |Load a font from file at fontSize (in pixels of height), with the given codepoints (a list of ints or a string of characters); null codepoints loads the default character set (32..126).  codepointCount is ignored.  Returns null on failure |
+|[LoadFontFromImage](raylib.LoadFontFromImage) |**image**, **key**=Color{255, 0, 255, 255}, **firstChar**=32 |Load a font from an Image (XNA style): glyphs separated by key color, starting at firstChar (a codepoint or a one-character string) |
+|[IsFontValid](raylib.IsFontValid) |**font** |Check if font is valid (font data loaded).  WARNING: GPU texture not checked |
 |[UnloadFont](raylib.UnloadFont) |**font** |Unload Font from GPU memory (VRAM) |
-|[MakeFont](raylib.MakeFont) |**baseSize**, **glyphs**, **recs**, **texture**, **glyphPadding**=0 |This is needed for manual font construction, e.g. SDF fonts |
-|[DrawFPS](raylib.DrawFPS) |**posX**=0, **posY**=0 |Draw current FPS NOTE: Uses default font |
-|[DrawText](raylib.DrawText) |**text**, **posX**=0, **posY**=0, **fontSize**=20, **color**=BLACK |Draw text (using default font) NOTE: fontSize work like in any drawing program but if fontSize is lower than font-base-size, then font-base-size is used NOTE: chars spacing is proportional to fontSize |
-|[DrawTextEx](raylib.DrawTextEx) |**font**, **text**, **position**=[0, 0], **fontSize**=20, **spacing**=0, **tint**=BLACK |Draw text using Font NOTE: chars spacing is NOT proportional to fontSize |
-|[DrawTextPro](raylib.DrawTextPro) |**font**, **text**, **position**=[0, 0], **origin**=[0, 0], **rotation**=0, **fontSize**=20, **spacing**=0, **tint**=BLACK |Draw text using Font and pro parameters (rotation) |
-|[DrawTextCodepoint](raylib.DrawTextCodepoint) |**font**, **codepoint**, **position**=[0, 0], **fontSize**=20, **tint**=BLACK |Draw one character (codepoint) |
-|[MeasureText](raylib.MeasureText) |**text**, **fontSize**=20 |Measure string width for default font |
-|[MeasureTextEx](raylib.MeasureTextEx) |**font**, **text**, **fontSize**=20, **spacing**=0 |Measure string size for Font |
-|[MeasureTextCodepoints](raylib.MeasureTextCodepoints) |**font**, **codepoints**, **fontSize**=20, **spacing**=0 |Measure string size for an existing array of codepoints for Font |
-|[GetGlyphIndex](raylib.GetGlyphIndex) |**font**, **codepoint** |Get index position for a unicode character on font NOTE: If codepoint is not found in the font it fallbacks to '?' |
+|[MakeFont](raylib.MakeFont) |**baseSize**, **glyphs**, **recs**, **texture**, **glyphPadding**=0 |Build a Font from its parts, e.g. for an SDF font.  glyphs is a list of maps (value, offsetX, offsetY, advanceX, image), recs a matching list of each glyph's rectangle in texture.  The font takes over texture, so UnloadFont unloads it; glyph images are copied.  Returns null if the lists are empty or differ in length, or the font is not valid |
+|[DrawFPS](raylib.DrawFPS) |**posX**=0, **posY**=0 |Draw current FPS, using the default font |
+|[DrawText](raylib.DrawText) |**text**, **posX**=0, **posY**=0, **fontSize**=20, **color**=BLACK |Draw text using the default font.  If fontSize is smaller than the font's base size (10), the base size is used.  Character spacing is proportional to fontSize |
+|[DrawTextEx](raylib.DrawTextEx) |**font**, **text**, **position**=[0, 0], **fontSize**=20, **spacing**=0, **tint**=BLACK |Draw text using Font.  Character spacing is NOT proportional to fontSize |
+|[DrawTextPro](raylib.DrawTextPro) |**font**, **text**, **position**=[0, 0], **origin**=[0, 0], **rotation**=0, **fontSize**=20, **spacing**=0, **tint**=BLACK |Draw text using Font, rotated (in degrees) around origin |
+|[DrawTextCodepoint](raylib.DrawTextCodepoint) |**font**, **codepoint**, **position**=[0, 0], **fontSize**=20, **tint**=BLACK |Draw one character, given as an int codepoint |
+|[MeasureText](raylib.MeasureText) |**text**, **fontSize**=20 |Measure text width in pixels, for the default font |
+|[MeasureTextEx](raylib.MeasureTextEx) |**font**, **text**, **fontSize**=20, **spacing**=0 |Measure text size for Font; returns a map with x (width) and y (height) |
+|[MeasureTextCodepoints](raylib.MeasureTextCodepoints) |**font**, **codepoints**, **fontSize**=20, **spacing**=0 |Measure size of codepoints (a list of ints or a string) for Font; returns a map with x (width) and y (height) |
+|[GetGlyphIndex](raylib.GetGlyphIndex) |**font**, **codepoint** |Get the glyph index of a Unicode codepoint in font.  If codepoint is not found in the font, it falls back to '?' |
 |[GetFontDefault](raylib.GetFontDefault) | |Get the default font |
 |[SetTextLineSpacing](raylib.SetTextLineSpacing) |**spacing** |Set vertical line spacing when drawing with line-breaks |
-|[GetGlyphAtlasRec](raylib.GetGlyphAtlasRec) |**font**, **codepoint** |Get glyph rectangle in font atlas for a codepoint (unicode character) NOTE: If codepoint is not found in the font it fallbacks to '?' |
-|[GetGlyphInfo](raylib.GetGlyphInfo) |**font**, **codepoint** |Get glyph font info data for a codepoint (unicode character) NOTE: If codepoint is not found in the font it fallbacks to '?' |
-|[GetCodepointCount](raylib.GetCodepointCount) |**text** |Get total number of characters(codepoints) in a UTF-8 encoded text, until '\0' is found NOTE: If an invalid UTF-8 sequence is encountered a '?'(0x3f) codepoint is counted instead |
-|[GetCodepoint](raylib.GetCodepoint) |**text**, **codepointSize**=null |Get next codepoint in a UTF-8 encoded text, scanning until '\0' is found When an invalid UTF-8 byte is encountered, exit as soon as possible and a '?'(0x3f) codepoint is returned Total number of bytes processed are returned as a parameter NOTE: The standard says U+FFFD should be returned in case of errors but that character is not supported by the default font in raylib |
-|[GetCodepointNext](raylib.GetCodepointNext) |**text**, **codepointSize**=null |Get next codepoint in a byte sequence and bytes processed |
-|[GetCodepointPrevious](raylib.GetCodepointPrevious) |**text**, **codepointSize**=null |Get previous codepoint in a byte sequence and bytes processed |
-|[CodepointToUTF8](raylib.CodepointToUTF8) |**codepoint** | |
-|[TextIsEqual](raylib.TextIsEqual) |**text1**, **text2** |Check if two text strings are equal REQUIRES: strcmp() |
-|[TextLength](raylib.TextLength) |**text** | |
-|[TextCopy](raylib.TextCopy) |**dst**, **src** |Copy one string to another, returns bytes copied NOTE: Alternative implementation to strcpy(dst, src) from C standard library |
-|[LoadFontFromMemory](raylib.LoadFontFromMemory) |**fileType**, **fileData**, **fontSize**, **codepoints**=null, **codepointCount**=0 |Load font from memory buffer, fileType refers to extension: i.e. ".ttf" |
-|[LoadFontData](raylib.LoadFontData) |**fileData**, **fontSize**, **codepoints**=null, **codepointCount**=0, **type**=0 |Load font data for further use NOTE: Requires TTF font memory data and can generate SDF data |
-|[UnloadFontData](raylib.UnloadFontData) |**glyphs** |Unload font glyphs info data (RAM) |
-|[LoadCodepoints](raylib.LoadCodepoints) |**text** |Load all codepoints from a UTF-8 text string, codepoints count returned by parameter |
-|[UnloadCodepoints](raylib.UnloadCodepoints) |**codepoints** |Unload codepoints data from memory |
-|[LoadUTF8](raylib.LoadUTF8) |**codepoints** |Encode text codepoint into UTF-8 text REQUIRES: memcpy() WARNING: Allocated memory must be manually freed |
-|[UnloadUTF8](raylib.UnloadUTF8) |**text** |Unload UTF-8 text encoded from codepoints array |
-|[DrawTextCodepoints](raylib.DrawTextCodepoints) |**font**, **codepoints**, **position**=[0, 0], **fontSize**=20, **spacing**=0, **tint**=BLACK |Draw multiple characters (codepoints) |
-|[GenImageFontAtlas](raylib.GenImageFontAtlas) |**glyphs**, **glyphRecs**, **fontSize**, **padding**, **packMethod** |Generate image font atlas using chars info NOTE: Packing method: 0-Default, 1-Skyline |
-|[TextFormat](raylib.TextFormat) |**text**, **args**=[] | |
-|[TextFindIndex](raylib.TextFindIndex) |**text**, **search** |Find first text occurrence within a string REQUIRES: strstr() |
-|[GetTextBetween](raylib.GetTextBetween) |**text**, **begin**, **end** |Get text between two strings |
-|[TextReplace](raylib.TextReplace) |**text**, **search**, **replacement** |Replace text string REQUIRES: strstr(), memcpy() NOTE: Limited text replace functionality, using static string |
-|[TextReplaceAlloc](raylib.TextReplaceAlloc) |**text**, **search**, **replacement** |Replace text string REQUIRES: strstr(), memcpy() WARNING: Allocated memory must be manually freed |
-|[TextReplaceBetween](raylib.TextReplaceBetween) |**text**, **begin**, **end**, **replacement** |Replace text between two specific strings REQUIRES: strncpy() NOTE: If (replacement == NULL) removes "begin"[ ]"end" text |
-|[TextReplaceBetweenAlloc](raylib.TextReplaceBetweenAlloc) |**text**, **begin**, **end**, **replacement** |Replace text between two specific strings REQUIRES: strncpy() NOTE: If (replacement == NULL) remove "begin"[ ]"end" text WARNING: Returned string must be freed by user |
-|[TextInsert](raylib.TextInsert) |**text**, **insert**, **position** |Insert text in a specific position, moves all text forward WARNING: Allocated memory must be manually freed |
-|[TextSubtext](raylib.TextSubtext) |**text**, **position**=0, **length**=0 | |
-|[TextRemoveSpaces](raylib.TextRemoveSpaces) |**text** | |
-|[TextInsertAlloc](raylib.TextInsertAlloc) |**text**, **insert**, **position** |Insert text in a specific position, moves all text forward WARNING: Allocated memory must be manually freed |
-|[TextSplit](raylib.TextSplit) |**text**, **delimiter** | |
-|[TextJoin](raylib.TextJoin) |**textList**, **delimiter**="" |Join text strings with delimiter REQUIRES: memset(), memcpy() |
-|[TextAppend](raylib.TextAppend) |**text**, **append** |Append text at specific position and move cursor WARNING: It's up to the user to make sure appended text does not overflow the buffer! |
-|[TextToUpper](raylib.TextToUpper) |**text** |Get upper case version of provided string WARNING: Limited functionality, only basic characters set TODO: Support UTF-8 diacritics (á, ñ, ü...) to upper-case, check codepoints |
-|[TextToLower](raylib.TextToLower) |**text** |Get lower case version of provided string WARNING: Limited functionality, only basic characters set |
-|[TextToPascal](raylib.TextToPascal) |**text** |Get Pascal case notation version of provided string WARNING: Limited functionality, only basic characters set |
-|[TextToSnake](raylib.TextToSnake) |**text** |Get snake case notation version of provided string WARNING: Limited functionality, only basic characters set |
-|[TextToCamel](raylib.TextToCamel) |**text** |Get Camel case notation version of provided string WARNING: Limited functionality, only basic characters set |
-|[TextToInteger](raylib.TextToInteger) |**text** |Get integer value from text NOTE: This function replaces atoi() [stdlib.h] |
-|[TextToFloat](raylib.TextToFloat) |**text** |Get float value from text NOTE: This function replaces atof() [stdlib.h] WARNING: Only '.' character is understood as decimal point |
-|[LoadTextLines](raylib.LoadTextLines) |**text** | |
-|[UnloadTextLines](raylib.UnloadTextLines) |**lines** |Unload text lines |
+|[GetGlyphAtlasRec](raylib.GetGlyphAtlasRec) |**font**, **codepoint** |Get glyph rectangle in font atlas for a codepoint (Unicode character).  If codepoint is not found in the font, it falls back to '?' |
+|[GetGlyphInfo](raylib.GetGlyphInfo) |**font**, **codepoint** |Get glyph info for a codepoint (Unicode character), as a map with value, offsetX, offsetY, advanceX and image.  If codepoint is not found in the font, it falls back to '?' |
+|[GetCodepointCount](raylib.GetCodepointCount) |**text** |Get the number of characters (codepoints) in text.  An invalid UTF-8 sequence counts as one '?' (0x3f) codepoint |
+|[CodepointToUTF8](raylib.CodepointToUTF8) |**codepoint** |Get the character for a Unicode codepoint, as a string |
+|[TextIsEqual](raylib.TextIsEqual) |**text1**, **text2** |Check if two text strings are equal |
+|[TextLength](raylib.TextLength) |**text** |Get the length of a string in bytes (of UTF-8), not characters |
+|[TextCopy](raylib.TextCopy) |**dst**, **src** |Returns src unchanged (dst is ignored, since MiniScript strings cannot be modified) |
+|[LoadFontFromMemory](raylib.LoadFontFromMemory) |**fileType**, **fileData**, **fontSize**, **codepoints**=null, **codepointCount**=0 |Load a font from a RawData buffer.  fileType is the file extension, e.g. ".ttf".  codepoints is a list of ints or a string (null for the default set, 32..126); codepointCount is ignored.  Returns null on failure |
+|[LoadFontData](raylib.LoadFontData) |**fileData**, **fontSize**, **codepoints**=null, **codepointCount**=0, **type**=0 |Load glyph data from TTF font data (a RawData), for use with GenImageFontAtlas or MakeFont.  codepoints is a list of ints or a string (null for 32..126); codepointCount is ignored.  type: 0 = default, 1 = bitmap, 2 = SDF.  Returns a list of glyph maps (value, offsetX, offsetY, advanceX, image); release the images with UnloadFontData |
+|[UnloadFontData](raylib.UnloadFontData) |**glyphs** |Unload the glyph images in a list of glyph maps returned by LoadFontData |
+|[LoadCodepoints](raylib.LoadCodepoints) |**text** |Get all codepoints in a text string, as a list of ints |
+|[UnloadCodepoints](raylib.UnloadCodepoints) |**codepoints** |Does nothing (codepoint lists are freed automatically); kept for raylib compatibility |
+|[LoadUTF8](raylib.LoadUTF8) |**codepoints** |Encode codepoints (a list of ints) into a UTF-8 string |
+|[UnloadUTF8](raylib.UnloadUTF8) |**text** |Does nothing (strings are freed automatically); kept for raylib compatibility |
+|[DrawTextCodepoints](raylib.DrawTextCodepoints) |**font**, **codepoints**, **position**=[0, 0], **fontSize**=20, **spacing**=0, **tint**=BLACK |Draw multiple characters, given as a list of int codepoints or a string |
+|[GenImageFontAtlas](raylib.GenImageFontAtlas) |**glyphs**, **glyphRecs**, **fontSize**, **padding**, **packMethod** |Generate a font atlas Image from glyphs (a list of glyph maps, as from LoadFontData).  glyphRecs is a list of the same length, which is filled with each glyph's rectangle in the atlas.  packMethod: 0 = default, 1 = Skyline.  Returns null if the lists are empty or differ in length |
+|[TextFormat](raylib.TextFormat) |**text**, **args**=[] |Format text, replacing each %s, %d (or %i) and %f with the next value from args, and %% with % |
+|[TextFindIndex](raylib.TextFindIndex) |**text**, **search** |Find first occurrence of search within text; returns its byte index, or -1 if not found |
+|[GetTextBetween](raylib.GetTextBetween) |**text**, **begin**, **end** |Get the text between the first occurrence of begin and the next end after it ("" if not found).  Result is limited to 1023 bytes |
+|[TextReplace](raylib.TextReplace) |**text**, **search**, **replacement** |Replace all occurrences of search in text with replacement.  Result is limited to 1023 bytes; use TextReplaceAlloc for longer text |
+|[TextReplaceAlloc](raylib.TextReplaceAlloc) |**text**, **search**, **replacement** |Replace all occurrences of search in text with replacement, with no length limit |
+|[TextReplaceBetween](raylib.TextReplaceBetween) |**text**, **begin**, **end**, **replacement** |Replace the text between begin and end (keeping begin and end) with replacement; an empty or null replacement just removes it.  Result is limited to 1023 bytes; use TextReplaceBetweenAlloc for longer text |
+|[TextReplaceBetweenAlloc](raylib.TextReplaceBetweenAlloc) |**text**, **begin**, **end**, **replacement** |Replace the text between begin and end (keeping begin and end) with replacement, with no length limit; an empty or null replacement just removes it |
+|[TextInsert](raylib.TextInsert) |**text**, **insert**, **position** |Insert text at a byte position, moving the rest forward.  Result is limited to 1023 bytes; use TextInsertAlloc for longer text |
+|[TextSubtext](raylib.TextSubtext) |**text**, **position**=0, **length**=0 |Get part of a string: length bytes from byte position (bytes of UTF-8, not characters) |
+|[TextRemoveSpaces](raylib.TextRemoveSpaces) |**text** |Remove all the spaces from a string.  Result is limited to 1023 bytes |
+|[TextInsertAlloc](raylib.TextInsertAlloc) |**text**, **insert**, **position** |Insert text at a byte position, moving the rest forward, with no length limit |
+|[TextSplit](raylib.TextSplit) |**text**, **delimiter** |Split text at each occurrence of delimiter (its first character only) into a list of at most 128 strings; null if delimiter is empty |
+|[TextJoin](raylib.TextJoin) |**textList**, **delimiter**="" |Join a list of strings with delimiter.  Result is limited to 1023 bytes |
+|[TextAppend](raylib.TextAppend) |**text**, **append** |Returns text with append added to the end |
+|[TextToUpper](raylib.TextToUpper) |**text** |Get upper case version of provided string.  Only basic (ASCII) letters are converted; result is limited to 1023 bytes |
+|[TextToLower](raylib.TextToLower) |**text** |Get lower case version of provided string.  Only basic (ASCII) letters are converted; result is limited to 1023 bytes |
+|[TextToPascal](raylib.TextToPascal) |**text** |Get PascalCase version of provided string (from snake_case).  Only basic (ASCII) characters are handled; result is limited to 1023 bytes |
+|[TextToSnake](raylib.TextToSnake) |**text** |Get snake_case version of provided string.  Only basic (ASCII) characters are handled; result is limited to 1023 bytes |
+|[TextToCamel](raylib.TextToCamel) |**text** |Get camelCase version of provided string (from snake_case).  Only basic (ASCII) characters are handled; result is limited to 1023 bytes |
+|[TextToInteger](raylib.TextToInteger) |**text** |Get integer value from text |
+|[TextToFloat](raylib.TextToFloat) |**text** |Get float value from text.  Only '.' is understood as decimal point |
+|[LoadTextLines](raylib.LoadTextLines) |**text** |Split text into a list of lines, at each line feed |
+|[UnloadTextLines](raylib.UnloadTextLines) |**lines** |Does nothing (lists are freed automatically); kept for raylib compatibility |
 

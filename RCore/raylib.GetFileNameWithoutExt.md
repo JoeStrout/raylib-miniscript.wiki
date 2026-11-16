@@ -1,4 +1,4 @@
-GetFileNameWithoutExt
+Get the file name at the end of a path, without its last extension
 
 ## Parameters
 

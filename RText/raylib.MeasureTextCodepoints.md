@@ -1,4 +1,4 @@
-Measure string size for an existing array of codepoints for Font
+Measure size of codepoints (a list of ints or a string) for Font; returns a map with x (width) and y (height)
 
 ## Parameters
 

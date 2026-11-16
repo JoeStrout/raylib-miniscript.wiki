@@ -1,4 +1,4 @@
-Get lower case version of provided string WARNING: Limited functionality, only basic characters set
+Get lower case version of provided string.  Only basic (ASCII) letters are converted; result is limited to 1023 bytes
 
 ## Parameters
 

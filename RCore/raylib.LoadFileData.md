@@ -1,4 +1,4 @@
-LoadFileData
+Load a file's contents as a RawData, or null if it can't be read
 
 ## Parameters
 

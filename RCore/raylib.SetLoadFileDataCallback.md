@@ -1,4 +1,4 @@
-Set custom file binary data loader
+Set custom file binary data loader: a function(fileName) that returns the file's data (RawData, string, or list of byte values), or null to clear. Refused once sandboxed; not supported on web
 
 ## Parameters
 

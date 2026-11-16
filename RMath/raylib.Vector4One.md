@@ -1,4 +1,4 @@
-Get vector one
+Get a Vector4 map {x, y, z, w} with all components 1
 
 ## Parameters
 

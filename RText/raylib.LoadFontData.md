@@ -1,4 +1,4 @@
-Load font data for further use NOTE: Requires TTF font memory data and can generate SDF data
+Load glyph data from TTF font data (a RawData), for use with GenImageFontAtlas or MakeFont.  codepoints is a list of ints or a string (null for 32..126); codepointCount is ignored.  type: 0 = default, 1 = bitmap, 2 = SDF.  Returns a list of glyph maps (value, offsetX, offsetY, advanceX, image); release the images with UnloadFontData
 
 ## Parameters
 

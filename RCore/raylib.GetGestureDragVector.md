@@ -1,4 +1,4 @@
-Get drag vector (between initial touch point to current)
+Get drag vector (from initial touch point to current), as a map with x and y
 
 ## Parameters
 

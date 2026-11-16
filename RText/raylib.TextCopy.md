@@ -1,4 +1,4 @@
-Copy one string to another, returns bytes copied NOTE: Alternative implementation to strcpy(dst, src) from C standard library
+Returns src unchanged (dst is ignored, since MiniScript strings cannot be modified)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Encode text codepoint into UTF-8 text REQUIRES: memcpy() WARNING: Allocated memory must be manually freed
+Encode codepoints (a list of ints) into a UTF-8 string
 
 ## Parameters
 

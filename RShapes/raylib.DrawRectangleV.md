@@ -1,4 +1,4 @@
-Draw a color-filled rectangle (Vector version) NOTE: On OpenGL 3.3 and ES2 using QUADS to avoid drawing order issues
+Draw a color-filled rectangle given Vector2 position and size
 
 ## Parameters
 

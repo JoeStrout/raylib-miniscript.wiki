@@ -1,4 +1,4 @@
-Get Camel case notation version of provided string WARNING: Limited functionality, only basic characters set
+Get camelCase version of provided string (from snake_case).  Only basic (ASCII) characters are handled; result is limited to 1023 bytes
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Check collision between box and sphere
+Check collision between bounding box and sphere; returns true or false
 
 ## Parameters
 

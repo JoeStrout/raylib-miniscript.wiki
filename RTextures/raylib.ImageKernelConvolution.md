@@ -1,4 +1,4 @@
-Apply custom square convolution kernel to image NOTE: The convolution kernel matrix is expected to be square
+Apply a custom square convolution kernel to image (in place).  kernel is either a list of numbers, row by row (e.g. 9 values for a 3x3 kernel), or a list of rows, like [[1,1,1], [1,0,1], [1,1,1]].  kernelSize is optional; if given, it must equal the total number of values
 
 ## Parameters
 
@@ -6,7 +6,7 @@ Apply custom square convolution kernel to image NOTE: The convolution kernel mat
 |-----|------------|---------|
 |image |  | |
 |kernel |  | |
-|kernelSize |  | |
+|kernelSize | null | |
 
 ## Return value
 

@@ -1,4 +1,4 @@
-Calculate reflected vector to normal
+Calculate the reflection of v off a surface with the given normal
 
 ## Parameters
 

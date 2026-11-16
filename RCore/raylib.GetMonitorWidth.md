@@ -1,4 +1,4 @@
-Get selected monitor width (currently used by monitor)
+Get selected monitor's current video mode width. Not supported on web
 
 ## Parameters
 

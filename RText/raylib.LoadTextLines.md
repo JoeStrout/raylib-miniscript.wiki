@@ -1,4 +1,4 @@
-LoadTextLines
+Split text into a list of lines, at each line feed
 
 ## Parameters
 

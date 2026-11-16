@@ -1,4 +1,4 @@
-Load an Image font file (XNA style)
+Load a font from an Image (XNA style): glyphs separated by key color, starting at firstChar (a codepoint or a one-character string)
 
 ## Parameters
 

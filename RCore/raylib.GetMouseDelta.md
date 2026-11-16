@@ -1,4 +1,4 @@
-Get mouse delta between frames
+Get mouse delta between frames, as a map with x and y
 
 ## Parameters
 

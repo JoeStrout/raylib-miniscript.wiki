@@ -1,4 +1,4 @@
-Play a recorded automation event
+Play a recorded automation event. Not supported on web
 
 ## Parameters
 

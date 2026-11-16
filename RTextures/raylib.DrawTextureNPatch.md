@@ -1,4 +1,4 @@
-Draw a texture (or part of it) that stretches or shrinks nicely using n-patch info
+Draw a texture (or part of it) that stretches or shrinks nicely using n-patch info: a map with source (rectangle), left, top, right, bottom, and layout
 
 ## Parameters
 

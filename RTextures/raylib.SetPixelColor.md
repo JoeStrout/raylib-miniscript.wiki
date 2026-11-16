@@ -1,4 +1,4 @@
-Set pixel color formatted into destination pointer
+Write a color, in the given pixel format (a PIXELFORMAT_* value), to the start of a RawData
 
 ## Parameters
 

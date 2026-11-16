@@ -1,4 +1,4 @@
-Update audio stream buffers with data NOTE 1: Only updates one buffer of the stream source: dequeue -> update -> queue NOTE 2: To dequeue a buffer it needs to be processed: IsAudioStreamProcessed()
+Update audio stream buffers with data, a list of sample values (ints for 8- or 16-bit streams, floats otherwise), with the channels interleaved for a stereo stream (left, right, left, ...).  Only one buffer of the stream is updated, and only once it has been processed: check IsAudioStreamProcessed first
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Set pan for audio stream
+Set pan for audio stream (-1.0 left, 0.0 center, 1.0 right)
 
 ## Parameters
 

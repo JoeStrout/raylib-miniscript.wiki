@@ -1,4 +1,4 @@
-Mount one of those dropped files as /usr or /usr2
+Mount one of the dropped files (by index into droppedFiles) as /usr or /usr2; returns true on success
 
 ## Parameters
 

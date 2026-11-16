@@ -1,4 +1,4 @@
-Get color from normalized values [0..1]
+Get color from a map of normalized values [0..1]: x=red, y=green, z=blue, w=alpha (w defaults to 1)
 
 ## Parameters
 

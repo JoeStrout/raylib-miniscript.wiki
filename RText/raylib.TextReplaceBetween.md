@@ -1,4 +1,4 @@
-Replace text between two specific strings REQUIRES: strncpy() NOTE: If (replacement == NULL) removes "begin"[ ]"end" text
+Replace the text between begin and end (keeping begin and end) with replacement; an empty or null replacement just removes it.  Result is limited to 1023 bytes; use TextReplaceBetweenAlloc for longer text
 
 ## Parameters
 

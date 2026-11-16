@@ -1,4 +1,4 @@
-Get pixel data size in bytes for certain format NOTE: Size can be requested for Image or Texture data
+Get pixel data size in bytes for the given width, height, and pixel format (works for image or texture data)
 
 ## Parameters
 

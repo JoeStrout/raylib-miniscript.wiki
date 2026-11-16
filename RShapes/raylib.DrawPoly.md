@@ -1,4 +1,4 @@
-Draw a polygon of n sides
+Draw a filled regular polygon with the given number of sides
 
 ## Parameters
 

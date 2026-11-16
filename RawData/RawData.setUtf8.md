@@ -1,4 +1,4 @@
-write a UTF-8 string at the given byte offset; returns bytes written
+write a UTF-8 string at the given byte offset, truncated to fit; returns bytes written
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Set pan for a sound
+Set pan for a sound (-1.0 left, 0.0 center, 1.0 right)
 
 ## Parameters
 

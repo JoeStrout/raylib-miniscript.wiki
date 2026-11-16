@@ -1,4 +1,4 @@
-Draw cube wires
+Draw cube wires; position is the cube's center
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get the current read/write position in the file
+Get the current read/write position in the file (null if the file is closed)
 
 ## Parameters
 

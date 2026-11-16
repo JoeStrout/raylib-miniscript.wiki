@@ -1,4 +1,4 @@
-SetMaterialShaderValueV
+Set a uniform array in a material's shader, from a list (of numbers or of vectors) or a RawData.  If count is 0, it is the number of elements in the list, or 1 for a RawData
 
 ## Parameters
 

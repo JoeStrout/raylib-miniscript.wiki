@@ -1,4 +1,4 @@
-Check if any audio stream buffers requires refill
+Check if any audio stream buffer requires refill
 
 ## Parameters
 

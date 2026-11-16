@@ -1,4 +1,4 @@
-Get text between two strings
+Get the text between the first occurrence of begin and the next end after it ("" if not found).  Result is limited to 1023 bytes
 
 ## Parameters
 

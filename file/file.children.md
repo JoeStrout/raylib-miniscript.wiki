@@ -1,4 +1,4 @@
-Get list of file and directory names in the given directory
+Get a list of file and directory names in the given directory (default: the current directory)
 
 ## Parameters
 

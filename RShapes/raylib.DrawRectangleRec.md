@@ -1,4 +1,4 @@
-Draw a color-filled rectangle
+Draw a color-filled rectangle given a Rectangle
 
 ## Parameters
 

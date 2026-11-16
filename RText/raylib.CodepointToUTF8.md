@@ -1,4 +1,4 @@
-CodepointToUTF8
+Get the character for a Unicode codepoint, as a string
 
 ## Parameters
 

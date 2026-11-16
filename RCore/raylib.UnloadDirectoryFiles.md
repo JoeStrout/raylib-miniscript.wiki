@@ -1,4 +1,4 @@
-Unload directory filepaths WARNING: files.count is not reseted to 0 after unloading
+Does nothing; LoadDirectoryFiles/LoadDirectoryFilesEx return ordinary lists, which need no unloading
 
 ## Parameters
 

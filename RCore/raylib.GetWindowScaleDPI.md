@@ -1,4 +1,4 @@
-Get window scale DPI factor for current monitor
+Get window scale DPI factor for current monitor, as a map with x and y. Not supported on web
 
 ## Parameters
 

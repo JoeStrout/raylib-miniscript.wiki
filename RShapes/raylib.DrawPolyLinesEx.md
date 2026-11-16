@@ -1,4 +1,4 @@
-DrawPolyLinesEx
+Draw the outline of a regular polygon with the given number of sides and line thickness
 
 ## Parameters
 

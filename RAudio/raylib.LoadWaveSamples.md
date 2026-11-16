@@ -1,4 +1,4 @@
-Load samples data from wave as a floats array NOTE 1: Returned sample values are normalized to range [-1..1] NOTE 2: Sample data allocated should be freed with UnloadWaveSamples()
+Get the samples of wave as a RawData of 32-bit floats (frameCount * channels of them, channels interleaved), normalized to the range -1 to 1.  Returns null if wave is invalid
 
 ## Parameters
 

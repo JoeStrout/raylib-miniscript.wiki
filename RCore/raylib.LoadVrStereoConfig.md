@@ -1,4 +1,4 @@
-Load VR stereo config for VR simulator device parameters
+Load VR stereo config for VR simulator device parameters (a VrDeviceInfo map). Not supported on web
 
 ## Parameters
 

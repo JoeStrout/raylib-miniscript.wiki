@@ -1,4 +1,4 @@
-Check the collision between two lines defined by two points each, returns collision point by reference REF: https://en.wikipedia.org/wiki/Line–line_intersection#Given_two_points_on_each_line_segment
+Check collision between two line segments, each defined by two points; returns the intersection point (Vector2), or null if they do not intersect
 
 ## Parameters
 

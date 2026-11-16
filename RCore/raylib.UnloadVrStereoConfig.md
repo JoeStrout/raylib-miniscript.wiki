@@ -1,4 +1,4 @@
-Unload VR stereo config properties
+Unload VR stereo config properties. Not supported on web
 
 ## Parameters
 

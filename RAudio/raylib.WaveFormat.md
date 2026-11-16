@@ -1,4 +1,4 @@
-Convert wave data to desired format
+Convert wave in place to the given sampleRate (Hz), sampleSize (8, 16 or 32 bits) and number of channels
 
 ## Parameters
 

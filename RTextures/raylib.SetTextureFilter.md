@@ -1,4 +1,4 @@
-Set texture scaling filter mode
+Set texture scaling filter mode (a TEXTURE_FILTER_* value)
 
 ## Parameters
 

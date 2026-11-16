@@ -1,4 +1,4 @@
-Get camera 2d transform matrix
+Get 2D camera transform matrix (camera map as for BeginMode2D)
 
 ## Parameters
 

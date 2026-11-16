@@ -1,4 +1,4 @@
-Get index position for a unicode character on font NOTE: If codepoint is not found in the font it fallbacks to '?'
+Get the glyph index of a Unicode codepoint in font.  If codepoint is not found in the font, it falls back to '?'
 
 ## Parameters
 

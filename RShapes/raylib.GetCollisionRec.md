@@ -1,4 +1,4 @@
-Get collision rectangle for two rectangles collision
+Get the overlapping rectangle of two rectangles (zero size if they do not overlap)
 
 ## Parameters
 

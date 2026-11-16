@@ -1,4 +1,4 @@
-Returns the cameras forward vector (normalized)
+Returns the camera's forward vector (normalized)
 
 ## Parameters
 

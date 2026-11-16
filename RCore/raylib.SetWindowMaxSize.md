@@ -1,4 +1,4 @@
-Set window maximum dimensions (FLAG_WINDOW_RESIZABLE)
+Set window maximum dimensions (for FLAG_WINDOW_RESIZABLE). Not supported on web
 
 ## Parameters
 

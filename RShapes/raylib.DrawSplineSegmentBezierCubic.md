@@ -1,4 +1,4 @@
-Draw spline segment: Cubic Bezier, 2 points, 2 control points
+Draw spline segment: Cubic Bezier, 2 points (p1, p4) and 2 control points (p2, p3)
 
 ## Parameters
 

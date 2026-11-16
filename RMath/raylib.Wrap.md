@@ -1,4 +1,4 @@
-Wrap input value from min to max
+Wrap value into the range [min, max)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Check if point belongs to line created between two points [p1] and [p2] with defined margin in pixels [threshold]
+Check if point lies on the line segment between points p1 and p2, within a margin of threshold pixels
 
 ## Parameters
 

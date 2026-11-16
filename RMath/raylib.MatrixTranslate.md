@@ -1,4 +1,4 @@
-Get translation matrix
+Get translation matrix for offset (x, y, z)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Delete a file or empty directory
+Delete a file or empty directory.  Returns null on success, or an error.
 
 ## Parameters
 
@@ -8,9 +8,7 @@ Delete a file or empty directory
 
 ## Return value
 
-|Condition |Return Value|
-|------|------|
-|(always) |number|
+None.
 
 ## Notes
 

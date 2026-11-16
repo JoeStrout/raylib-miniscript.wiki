@@ -1,4 +1,4 @@
-Unmount /usr or /usr2
+Unmount /usr or /usr2; returns true on success
 
 ## Parameters
 

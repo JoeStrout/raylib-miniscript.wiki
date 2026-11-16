@@ -1,4 +1,4 @@
-GetMonitorName
+Get the human-readable name of a monitor ("" on web)
 
 ## Parameters
 

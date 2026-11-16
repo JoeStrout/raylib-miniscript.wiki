@@ -1,4 +1,4 @@
-GetFileName
+Get the file name at the end of a path
 
 ## Parameters
 

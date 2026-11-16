@@ -1,4 +1,4 @@
-Compute mesh bounding box limits NOTE: minVertex and maxVertex should be transformed by model transform matrix
+Compute mesh bounding box limits, in the mesh's own coordinates (not transformed by any model transform)
 
 ## Parameters
 

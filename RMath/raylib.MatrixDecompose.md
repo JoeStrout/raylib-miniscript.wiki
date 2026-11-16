@@ -1,4 +1,4 @@
-Decompose a transformation matrix into its rotational, translational and scaling components and remove shear TODO: WARNING: Following raymath convention and make the function self-contained
+Decompose a transformation matrix into translation, rotation and scale (removing any shear); returns a map with keys translation (Vector3), rotation (Quaternion) and scale (Vector3)
 
 ## Parameters
 

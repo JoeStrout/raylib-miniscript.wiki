@@ -1,4 +1,4 @@
-Set monitor for the current window
+Set monitor for the current window. Not supported on web
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get snake case notation version of provided string WARNING: Limited functionality, only basic characters set
+Get snake_case version of provided string.  Only basic (ASCII) characters are handled; result is limited to 1023 bytes
 
 ## Parameters
 

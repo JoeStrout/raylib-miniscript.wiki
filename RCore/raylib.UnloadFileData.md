@@ -1,4 +1,4 @@
-Unload file data allocated by LoadFileData()
+Release the buffer of a RawData from LoadFileData(), leaving it empty. Not needed: the RawData is freed automatically. Not supported on web
 
 ## Parameters
 

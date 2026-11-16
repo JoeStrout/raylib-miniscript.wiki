@@ -1,4 +1,4 @@
-Unload file text data allocated by LoadFileText()
+Does nothing; LoadFileText() returns an ordinary string, which needs no unloading
 
 ## Parameters
 

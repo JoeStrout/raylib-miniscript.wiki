@@ -1,11 +1,11 @@
-Load shader from code strings and bind default locations
+Load shader from code strings and bind default locations. If a code string is empty, the default vertex/fragment shader is used. Returns null on failure
 
 ## Parameters
 
 |Parameter | Default Value | Note |
 |-----|------------|---------|
-|vsCode | String() | |
-|fsCode | String() | |
+|vsCode | "" | |
+|fsCode | "" | |
 
 ## Return value
 

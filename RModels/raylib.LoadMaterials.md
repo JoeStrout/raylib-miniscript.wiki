@@ -1,4 +1,4 @@
-Load materials from model file
+Load materials from a model file. Returns a list of materials, or null on failure
 
 ## Parameters
 

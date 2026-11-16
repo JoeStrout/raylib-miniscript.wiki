@@ -1,4 +1,4 @@
-Get HSV values for a Color NOTE: Hue is returned as degrees [0..360]
+Get HSV values for a color, as a map: x=hue in degrees [0..360], y=saturation and z=value in [0..1]
 
 ## Parameters
 

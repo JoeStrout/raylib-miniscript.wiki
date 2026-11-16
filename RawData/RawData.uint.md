@@ -1,4 +1,4 @@
-get unsigned 32-bit integer at the given byte offset
+get unsigned 32-bit integer (0-4294967295) at the given byte offset
 
 ## Parameters
 

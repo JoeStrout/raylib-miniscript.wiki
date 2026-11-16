@@ -1,4 +1,4 @@
-Get the quaternion equivalent to Euler angles NOTE: Rotation order is ZYX
+Get the quaternion equivalent to Euler angles (in radians): pitch (about X), yaw (about Y) and roll (about Z). Rotation order is ZYX
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Move Vector towards target
+Move vector v towards target by at most maxDistance
 
 ## Parameters
 

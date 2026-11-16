@@ -1,4 +1,4 @@
-SetMaterialShaderValueTexture
+Set a sampler2D uniform in a material's shader to a texture
 
 ## Parameters
 

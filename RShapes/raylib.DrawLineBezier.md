@@ -1,4 +1,4 @@
-Draw line using cubic-bezier spline, in-out interpolation, no control points
+Draw a line using cubic-bezier ease-in-out interpolation (no control points needed)
 
 ## Parameters
 

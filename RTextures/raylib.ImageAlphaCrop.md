@@ -1,4 +1,4 @@
-Crop image depending on alpha value NOTE: Threshold is defined as a percentage: 0.0f -> 1.0f
+Crop image (in place) to its non-transparent area; threshold is an alpha level from 0.0 to 1.0
 
 ## Parameters
 

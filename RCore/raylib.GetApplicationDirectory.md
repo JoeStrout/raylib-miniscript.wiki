@@ -1,4 +1,4 @@
-GetApplicationDirectory
+Get the directory of the running application ("" once sandboxed, and on web)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Draw a model (with texture if set)
+Draw a model (with texture if set) at a position and uniform scale
 
 ## Parameters
 

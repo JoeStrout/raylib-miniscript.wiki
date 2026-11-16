@@ -1,4 +1,4 @@
-Moves the camera target in its current right direction
+Moves the camera in its current right direction (in the world plane if moveInWorldPlane is true). Updates the camera map in place
 
 ## Parameters
 

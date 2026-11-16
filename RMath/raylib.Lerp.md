@@ -1,4 +1,4 @@
-Calculate linear interpolation between two floats
+Linearly interpolate between start and end; amount 0 gives start, 1 gives end
 
 ## Parameters
 

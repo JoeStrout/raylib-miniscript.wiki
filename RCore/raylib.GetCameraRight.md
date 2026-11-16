@@ -1,4 +1,4 @@
-Returns the cameras right vector (normalized)
+Returns the camera's right vector (normalized)
 
 ## Parameters
 

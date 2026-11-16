@@ -1,4 +1,4 @@
-GetPrevDirectoryPath
+Get the parent of a directory path
 
 ## Parameters
 

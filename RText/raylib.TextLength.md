@@ -1,4 +1,4 @@
-TextLength
+Get the length of a string in bytes (of UTF-8), not characters
 
 ## Parameters
 

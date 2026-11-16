@@ -1,4 +1,4 @@
-Set window focused
+Set window focused. Not supported on web
 
 ## Parameters
 

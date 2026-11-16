@@ -1,4 +1,4 @@
-Check if one specific window flag is enabled
+Check if one specific window flag (FLAG_*) is enabled. Not supported on web
 
 ## Parameters
 

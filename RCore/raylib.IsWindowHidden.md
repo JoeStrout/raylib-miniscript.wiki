@@ -1,4 +1,4 @@
-Check if window is currently hidden
+Check if window is currently hidden. Not supported on web
 
 ## Parameters
 

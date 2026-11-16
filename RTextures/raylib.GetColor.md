@@ -1,4 +1,4 @@
-Get a Color struct from hexadecimal value
+Get a color from a 32-bit integer value (0xRRGGBBAA)
 
 ## Parameters
 

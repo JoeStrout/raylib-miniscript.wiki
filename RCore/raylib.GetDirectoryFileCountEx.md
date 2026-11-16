@@ -1,4 +1,4 @@
-GetDirectoryFileCountEx
+Count the files in a directory with the given extensions (e.g. ".png;.jpg"; include "DIR" to count directories too), optionally searching subdirectories. Returns 0 once sandboxed, and on web
 
 ## Parameters
 

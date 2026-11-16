@@ -1,4 +1,4 @@
-Load and run a MiniScript file in the current interpreter context
+Load and run a MiniScript file, replacing the current program but keeping its globals
 
 ## Parameters
 

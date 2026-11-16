@@ -1,4 +1,4 @@
-Get file length in bytes NOTE: GetFileSize() conflicts with windows.h
+Get file length in bytes. Not supported on web
 
 ## Parameters
 

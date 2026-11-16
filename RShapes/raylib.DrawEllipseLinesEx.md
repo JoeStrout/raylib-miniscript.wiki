@@ -1,4 +1,4 @@
-Draw ellipse outline with thickness
+Draw ellipse outline with line thickness
 
 ## Parameters
 

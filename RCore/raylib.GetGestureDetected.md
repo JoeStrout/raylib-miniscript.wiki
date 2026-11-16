@@ -1,4 +1,4 @@
-Get latest detected gesture
+Get latest detected gesture (a GESTURE_* constant)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Check if file path (file or directory) is hidden by OS
+Check if file path (file or directory) is hidden by OS. Not supported on web
 
 ## Parameters
 

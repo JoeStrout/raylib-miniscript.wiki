@@ -1,4 +1,4 @@
-Get color with brightness correction, brightness factor goes from -1.0f to 1.0f
+Get color with brightness correction, brightness factor goes from -1.0 to 1.0
 
 ## Parameters
 

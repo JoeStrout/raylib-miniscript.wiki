@@ -1,4 +1,4 @@
-Get selected monitor height (currently used by monitor)
+Get selected monitor's current video mode height. Not supported on web
 
 ## Parameters
 

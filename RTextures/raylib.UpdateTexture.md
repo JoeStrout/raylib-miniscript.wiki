@@ -1,4 +1,4 @@
-Update GPU texture with new data NOTE 1: pixels data must match texture.format NOTE 2: pixels data must contain at least as many pixels as texture
+Update GPU texture with new pixel data from a RawData. NOTE: pixels must match the texture's format and contain at least as many pixels as the texture
 
 ## Parameters
 

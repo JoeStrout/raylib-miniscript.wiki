@@ -1,4 +1,4 @@
-Compute barycenter coordinates (u, v, w) for point p with respect to triangle (a, b, c) NOTE: Assumes P is on the plane of the triangle
+Compute barycentric coordinates (u, v, w), returned as {x, y, z}, for point p with respect to triangle (a, b, c). Assumes p lies in the plane of the triangle
 
 ## Parameters
 

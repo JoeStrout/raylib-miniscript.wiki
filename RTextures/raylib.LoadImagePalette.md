@@ -1,4 +1,4 @@
-Load colors palette from image as a Color array (RGBA - 32bit) NOTE: Memory allocated should be freed using UnloadImagePalette()
+Get the distinct colors used in an image, as a list of up to colorCount colors
 
 ## Parameters
 

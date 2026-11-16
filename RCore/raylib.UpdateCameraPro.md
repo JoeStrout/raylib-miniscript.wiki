@@ -1,4 +1,4 @@
-Update camera movement, movement/rotation values should be provided by user
+Update camera by the given movement and rotation (Vector3s) and zoom, all provided by the caller. Updates the camera map in place
 
 ## Parameters
 

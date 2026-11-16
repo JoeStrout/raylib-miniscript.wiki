@@ -1,4 +1,4 @@
-Get current FPS NOTE: Calculating an average framerate
+Get current FPS (averaged over recent frames)
 
 ## Parameters
 

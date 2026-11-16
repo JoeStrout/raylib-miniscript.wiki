@@ -1,4 +1,4 @@
-Get mouse wheel movement X/Y as a vector
+Get mouse wheel movement X/Y, as a map with x and y
 
 ## Parameters
 

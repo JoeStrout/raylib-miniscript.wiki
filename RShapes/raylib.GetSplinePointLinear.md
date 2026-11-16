@@ -1,4 +1,4 @@
-Get spline point for a given t [0.0f .. 1.0f], Linear
+Get spline point (map with x, y) for a given t from 0 to 1: Linear
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Draw current FPS NOTE: Uses default font
+Draw current FPS, using the default font
 
 ## Parameters
 

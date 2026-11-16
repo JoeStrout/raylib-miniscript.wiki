@@ -1,4 +1,4 @@
-Multiply vector by vector
+Multiply two vectors component-wise
 
 ## Parameters
 

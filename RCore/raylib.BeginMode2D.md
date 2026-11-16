@@ -1,4 +1,4 @@
-Initialize 2D mode with custom camera (2D)
+Begin 2D mode with a custom camera: a map with offsetX, offsetY, targetX, targetY, rotation (default 0) and zoom (default 1)
 
 ## Parameters
 

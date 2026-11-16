@@ -1,4 +1,4 @@
-Draw text using Font and pro parameters (rotation)
+Draw text using Font, rotated (in degrees) around origin
 
 ## Parameters
 

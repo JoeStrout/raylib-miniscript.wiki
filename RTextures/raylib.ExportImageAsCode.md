@@ -1,4 +1,4 @@
-Export image as code file (.h) defining an array of bytes
+Export image as a C code file (.h) defining an array of bytes. Returns true on success
 
 ## Parameters
 

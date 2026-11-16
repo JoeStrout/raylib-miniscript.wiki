@@ -1,4 +1,4 @@
-Unload animation array data
+Unload the list of animations LoadModelAnimations returned (passing any one of them unloads them all)
 
 ## Parameters
 

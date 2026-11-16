@@ -1,4 +1,4 @@
-Draw text (default font) within an image (destination)
+Draw text (default font) within an image
 
 ## Parameters
 

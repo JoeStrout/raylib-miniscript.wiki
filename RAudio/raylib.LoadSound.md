@@ -1,4 +1,4 @@
-Load sound from file NOTE: The entire file is loaded to memory to be played (no-streaming)
+Load sound from file.  The entire file is loaded into memory (no streaming).  Returns null on failure
 
 ## Parameters
 

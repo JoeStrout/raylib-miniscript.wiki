@@ -1,4 +1,4 @@
-Rotates a vector around an axis
+Rotate vector v around axis by angle (in radians)
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Draw a triangle strip defined by points
+Draw a triangle strip defined by a list of points (at least 3)
 
 ## Parameters
 

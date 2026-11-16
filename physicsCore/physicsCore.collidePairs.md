@@ -1,4 +1,4 @@
-Collide shape pairs into a contact matrix (one row per point), warm-started from prevContacts
+Collide shape pairs into the contacts matrix (one row per point), warm-started from prevContacts (or null); returns how many pairs are touching
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Get y-rotation matrix NOTE: Angle must be provided in radians
+Get rotation matrix about the Y axis; angle is in radians
 
 ## Parameters
 

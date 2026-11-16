@@ -1,4 +1,4 @@
-Unload sound
+Unload sound and its sample data
 
 ## Parameters
 

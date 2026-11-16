@@ -1,4 +1,4 @@
-Draw a piece of a circle outlines
+Draw the outline of a piece of a circle
 
 ## Parameters
 

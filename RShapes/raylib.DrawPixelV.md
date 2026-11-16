@@ -1,4 +1,4 @@
-Draw a pixel (Vector version)
+Draw a pixel at a Vector2 position
 
 ## Parameters
 

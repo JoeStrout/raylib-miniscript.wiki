@@ -1,4 +1,4 @@
-Set custom file text data saver
+Set custom file text data saver: a function(fileName, text) that returns true on success; or null to clear. Refused once sandboxed; not supported on web
 
 ## Parameters
 

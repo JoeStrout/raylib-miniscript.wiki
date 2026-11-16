@@ -1,4 +1,4 @@
-Draw spline: linear, minimum 2 points
+Draw spline through a list of points: Linear, minimum 2 points
 
 ## Parameters
 

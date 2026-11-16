@@ -1,4 +1,4 @@
-SetMaterialShader
+Set the shader a material uses.  The material takes ownership of it: UnloadMaterial unloads it
 
 ## Parameters
 

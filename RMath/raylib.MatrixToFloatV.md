@@ -1,4 +1,4 @@
-Get float array of matrix data
+Get matrix data as a flat list of 16 numbers, in column-major order
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Set pan for music
+Set pan for music (-1.0 left, 0.0 center, 1.0 right)
 
 ## Parameters
 

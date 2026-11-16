@@ -1,4 +1,4 @@
-Insert text in a specific position, moves all text forward WARNING: Allocated memory must be manually freed
+Insert text at a byte position, moving the rest forward.  Result is limited to 1023 bytes; use TextInsertAlloc for longer text
 
 ## Parameters
 

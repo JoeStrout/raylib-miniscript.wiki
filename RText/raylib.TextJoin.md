@@ -1,4 +1,4 @@
-Join text strings with delimiter REQUIRES: memset(), memcpy()
+Join a list of strings with delimiter.  Result is limited to 1023 bytes
 
 ## Parameters
 

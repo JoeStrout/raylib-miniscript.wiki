@@ -1,4 +1,4 @@
-Load sound alias, clone sound from existing sound data, clone does not own wave data NOTE: Wave data must be unallocated manually and will be shared across all clones
+Load a sound alias: a clone of source that shares its sample data, so it can play at the same time.  The alias keeps source alive; unload it with UnloadSoundAlias
 
 ## Parameters
 

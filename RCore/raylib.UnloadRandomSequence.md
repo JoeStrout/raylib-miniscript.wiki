@@ -1,4 +1,4 @@
-Unload random values sequence
+Does nothing; LoadRandomSequence returns an ordinary list, which needs no unloading
 
 ## Parameters
 

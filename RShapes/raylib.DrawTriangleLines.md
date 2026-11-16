@@ -1,4 +1,4 @@
-Draw a triangle using lines NOTE: Vertex must be provided in counter-clockwise order
+Draw a triangle outline
 
 ## Parameters
 

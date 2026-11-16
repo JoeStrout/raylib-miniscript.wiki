@@ -1,4 +1,4 @@
-Enable waiting for events on EndDrawing(), no automatic event polling
+Enable waiting for events on EndDrawing(), no automatic event polling. Not supported on web
 
 ## Parameters
 

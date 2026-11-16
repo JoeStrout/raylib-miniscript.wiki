@@ -1,4 +1,4 @@
-Clear alpha channel to desired color NOTE: Threshold defines the alpha limit, 0.0f to 1.0f
+Replace pixels with alpha at or below threshold (0.0 to 1.0) with the given color
 
 ## Parameters
 

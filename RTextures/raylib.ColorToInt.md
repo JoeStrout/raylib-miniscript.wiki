@@ -1,4 +1,4 @@
-Get hexadecimal value for a Color
+Get a color as a 32-bit integer (0xRRGGBBAA); may be negative when red >= 128
 
 ## Parameters
 

@@ -1,4 +1,4 @@
-Check if window has been minimized
+Check if window has been minimized. Not supported on web
 
 ## Parameters
 

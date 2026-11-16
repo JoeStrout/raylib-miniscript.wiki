@@ -1,4 +1,4 @@
-Draw a triangle fan defined by points NOTE: First vertex provided is the center, shared by all triangles By default, following vertex should be provided in counter-clockwise order
+Draw a triangle fan defined by a list of points (minimum 3). The first point is the center, shared by all triangles; the following points should be in counter-clockwise order
 
 ## Parameters
 

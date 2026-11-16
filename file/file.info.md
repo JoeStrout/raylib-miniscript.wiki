@@ -1,4 +1,4 @@
-Get a map of info (path, isDirectory, size, date) about the given path
+Get a map of info (path, isDirectory, size, date) about the given path (default: the current directory), or null if it does not exist
 
 ## Parameters
 

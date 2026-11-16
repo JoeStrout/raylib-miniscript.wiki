@@ -1,4 +1,4 @@
-Generate image: grayscale image from text data
+Generate image: text drawn in the default font (same as ImageText)
 
 ## Parameters
 

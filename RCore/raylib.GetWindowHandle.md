@@ -1,4 +1,4 @@
-Get native window handle
+Get native window handle, as a number (for display/identification only). Not supported on web
 
 ## Parameters
 

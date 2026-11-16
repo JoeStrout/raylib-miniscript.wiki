@@ -1,4 +1,4 @@
-Get integer value from text NOTE: This function replaces atoi() [stdlib.h]
+Get integer value from text
 
 ## Parameters
 
