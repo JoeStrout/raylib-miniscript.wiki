@@ -1,4 +1,4 @@
-Set custom trace log handler: a function(logLevel, text), or null to restore default logging. Not supported on web
+Set custom trace log handler: a function(logLevel, text), or null to restore default logging. Refused once sandboxed, and an earlier handler stops receiving messages then; not supported on web
 
 ## Parameters
 

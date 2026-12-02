@@ -1,4 +1,4 @@
-Forget the dropped files (the next drop clears them anyway)
+Forget the dropped files (the next drop clears them anyway).  Removed by enterSandbox
 
 ## Parameters
 

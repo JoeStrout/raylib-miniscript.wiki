@@ -4,6 +4,7 @@
 |-----|------------|---------|
 |[import](global.import) |**libname**="" |Import a MiniScript library by name, searching MS_IMPORT_PATH; stores the module under that name and returns it |
 |[exit](global.exit) |**resultCode** |Exit the program with the given result code (default 0) |
+|[restart](global.restart) | |Start the program over: tear down everything it made and run the boot script again from the top, keeping only the window (its size and position) and the audio device |
 |[env](global.env) | |Get a map of all environment variables |
 |[shellArgs](global.shellArgs) | |Get a list of the script path and the command-line arguments following it |
 |[run](global.run) |**path**="" |Load and run a MiniScript file, replacing the current program but keeping its globals |

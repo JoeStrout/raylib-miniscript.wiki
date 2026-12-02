@@ -230,6 +230,6 @@
 |[LoadRandomSequence](raylib.LoadRandomSequence) |**count**, **min**, **max** |Get a list of count random integers between min and max (inclusive), with no values repeated |
 |[UnloadRandomSequence](raylib.UnloadRandomSequence) |**sequence**=null |Does nothing; LoadRandomSequence returns an ordinary list, which needs no unloading |
 |[SetTraceLogLevel](raylib.SetTraceLogLevel) |**logLevel** |Set the lowest level of raylib log message to print: LOG_ALL, LOG_TRACE, LOG_DEBUG, LOG_INFO (the default), LOG_WARNING, LOG_ERROR, LOG_FATAL or LOG_NONE |
-|[SetTraceLogCallback](raylib.SetTraceLogCallback) |**callback**=null |Set custom trace log handler: a function(logLevel, text), or null to restore default logging. Not supported on web |
+|[SetTraceLogCallback](raylib.SetTraceLogCallback) |**callback**=null |Set custom trace log handler: a function(logLevel, text), or null to restore default logging. Refused once sandboxed, and an earlier handler stops receiving messages then; not supported on web |
 |[TraceLog](raylib.TraceLog) |**logLevel**, **text** |Log a message at the given level (LOG_INFO, LOG_WARNING, LOG_ERROR, LOG_DEBUG...) |
 

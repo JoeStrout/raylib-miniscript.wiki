@@ -21,12 +21,15 @@
 |[loadRaw](file.loadRaw) |**path** |Load a binary file, returning a RawData object (or null on failure) |
 |[saveRaw](file.saveRaw) |**path**, **data** |Save a RawData object to a binary file.  Returns null on success, or an error. |
 |[enterSandbox](file.enterSandbox) | |Enter sandbox mode (one-way; there is no way back) |
-|[mountAppData](file.mountAppData) |**mountName**="usr", **folderName** |Mount a folder of this application's own data as /usr or /usr2; returns true on success |
-|[unmount](file.unmount) |**mountName**="usr" |Unmount /usr or /usr2; returns true on success |
+|[mountAppData](file.mountAppData) |**mountName**="usr", **folderName** |Mount a folder of this application's own data as /usr or /usr2; returns true on success.  Removed by enterSandbox |
+|[mountHost](file.mountHost) |**hostPath**="", **mountName**="usr" |Mount a host folder or zip archive as /usr or /usr2, and remember it; returns true on success.  Only the trusted interpreter may call this |
+|[mountBytes](file.mountBytes) |**data**, **mountName**="usr" |Mount a zip archive held in a RawData as /usr or /usr2, read-only; returns true on success.  Only the trusted interpreter may call this |
+|[isMounted](file.isMounted) |**mountName**="usr" |Whether a disk is mounted as /usr or /usr2 |
+|[unmount](file.unmount) |**mountName**="usr" |Unmount /usr or /usr2; returns true on success.  Removed by enterSandbox |
 |[droppedFiles](file.droppedFiles) | |Files the user has dropped on the window: [{name, isDirectory}] |
 |[dropPosition](file.dropPosition) | |Where in the window the last drop landed: {x, y} |
-|[mountDropped](file.mountDropped) |**index**=0, **mountName**="usr" |Mount one of the dropped files (by index into droppedFiles) as /usr or /usr2; returns true on success |
-|[clearDroppedFiles](file.clearDroppedFiles) | |Forget the dropped files (the next drop clears them anyway) |
+|[mountDropped](file.mountDropped) |**index**=0, **mountName**="usr" |Mount one of the dropped files (by index into droppedFiles) as /usr or /usr2; returns true on success.  Removed by enterSandbox |
+|[clearDroppedFiles](file.clearDroppedFiles) | |Forget the dropped files (the next drop clears them anyway).  Removed by enterSandbox |
 
 Once [enterSandbox](file.enterSandbox) has been called, paths are virtual: they
 are always `/`-separated, name one of the mounted disks, and reach nothing else.
