@@ -156,7 +156,7 @@
 |[UnloadVrStereoConfig](raylib.UnloadVrStereoConfig) |**config** |Unload VR stereo config properties. Not supported on web |
 |[OpenURL](raylib.OpenURL) |**url** |Open a URL in the default browser. Refused (does nothing) once sandboxed |
 |[SetClipboardText](raylib.SetClipboardText) |**text** |Set clipboard text content |
-|[GetClipboardText](raylib.GetClipboardText) | |Get the clipboard's text content |
+|[GetClipboardText](raylib.GetClipboardText) | |Get the clipboard's text content, or null if it holds no text |
 |[EnableEventWaiting](raylib.EnableEventWaiting) | |Enable waiting for events on EndDrawing(), no automatic event polling. Not supported on web |
 |[DisableEventWaiting](raylib.DisableEventWaiting) | |Disable waiting for events on EndDrawing(), automatic events polling. Not supported on web |
 |[GetClipboardImage](raylib.GetClipboardImage) | |Get clipboard image (desktop only) |

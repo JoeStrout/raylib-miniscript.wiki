@@ -1,4 +1,4 @@
-Get the clipboard's text content
+Get the clipboard's text content, or null if it holds no text
 
 ## Parameters
 

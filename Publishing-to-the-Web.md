@@ -8,7 +8,7 @@ You need the [Emscripten SDK](https://emscripten.org/docs/getting_started/downlo
 scripts/build-web.sh
 ```
 
-This produces a `build-web` folder containing:
+This produces a `build/web` folder containing:
 
 | File | What it is |
 |---|---|
@@ -22,7 +22,7 @@ This produces a `build-web` folder containing:
 Browsers won't run the page straight from your disk (a `file://` URL); it has to come from a web server.  Python's built-in one is fine for testing:
 
 ```
-cd build-web
+cd build/web
 python3 -m http.server 8000
 ```
 
@@ -34,7 +34,7 @@ The engine always starts by running `assets/main.ms`.  There are two ways to get
 
 ### Loose files (the default)
 
-The page fetches each file from the server when the game first asks for it: the main script, each `import`, and each image, sound, font or shader.  To publish, upload the whole `build-web` folder, including the files in `assets/`.  Since `build-web/assets` is a link, copy the folder in a way that follows it, such as `cp -RL build-web mygame` or `rsync -aL build-web/ server:mygame/`; plain `cp -R`, `rsync -a` and most zip tools copy only the link itself, which won't work on the server.
+The page fetches each file from the server when the game first asks for it: the main script, each `import`, and each image, sound, font or shader.  To publish, upload the whole `build/web` folder, including the files in `assets/`.  Since `build/web/assets` is a link, copy the folder in a way that follows it, such as `cp -RL build/web mygame` or `rsync -aL build/web/ server:mygame/`; plain `cp -R`, `rsync -a` and most zip tools copy only the link itself, which won't work on the server.
 
 That's one network request per file.  `import` is the costly part: it looks for a module in each folder on the import path in turn (by default, the main script's folder and then its `lib` folder), and each place it isn't found is a wasted request that returns "404 Not Found".  A game with dozens of modules can make hundreds of requests before its title screen appears.  Each request is fast on your own machine, but over the internet they add up.
 
@@ -67,8 +67,8 @@ scripts/package-web.sh
 
 This:
 
-1. packages your `assets` folder into `build-web/game.data` and `build-web/game.data.js` (skipping hidden files such as `.DS_Store`);
-2. adds the line `<script src="game.data.js"></script>` to `build-web/raylib-miniscript.html`, just before the engine's script tag.
+1. packages your `assets` folder into `build/web/game.data` and `build/web/game.data.js` (skipping hidden files such as `.DS_Store`);
+2. adds the line `<script src="game.data.js"></script>` to `build/web/raylib-miniscript.html`, just before the engine's script tag.
 
 To package a different folder, or write the package somewhere else, give their paths:
 

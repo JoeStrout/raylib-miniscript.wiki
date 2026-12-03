@@ -7,7 +7,7 @@ Profiling works in the desktop build only.
 Run your script with `--profile` and a name for the results:
 
 ```
-build/raylib-miniscript --profile myprofile path/to/game.ms
+build/mac-arm64/raylib-miniscript --profile myprofile path/to/game.ms
 ```
 
 The script runs as usual, just a little slower (see [Accuracy and overhead](#accuracy-and-overhead)).  Play through the part you want to measure, then close the window, let the script end, or press Ctrl-C.  Three files are written:
@@ -76,7 +76,7 @@ Some entries aren't MiniScript functions:
 raylib-miniscript comes with a profile viewer, written in MiniScript:
 
 ```
-build/raylib-miniscript tools/profview.ms myprofile.speedscope.json
+build/mac-arm64/raylib-miniscript tools/profview.ms myprofile.speedscope.json
 ```
 
 It shows a **flame graph** above a **table of functions**.
@@ -111,7 +111,7 @@ These go after the file name:
 For example, to open a profile already zoomed in on a function called `update`:
 
 ```
-build/raylib-miniscript tools/profview.ms myprofile.speedscope.json --zoom update
+build/mac-arm64/raylib-miniscript tools/profview.ms myprofile.speedscope.json --zoom update
 ```
 
 ### Other viewers
