@@ -1,4 +1,4 @@
-Get the number of buttons the given joystick reports (0 if none is connected); on desktop this includes 4 per hat (D-pad)
+Get the number of buttons the given joystick reports (0 if none is connected)
 
 ## Parameters
 
