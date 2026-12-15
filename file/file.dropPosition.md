@@ -8,7 +8,7 @@ None.
 
 |Condition |Return Value|
 |------|------|
-|(always) |number|
+|(always) |map|
 
 ## Notes
 

@@ -19,7 +19,12 @@
 
 ## Extensions
 
+- [file](file)
+- [FileHandle](FileHandle)
 - [globals](globals)
 - [http](http)
+- [Interp](Interp)
+- [joystick](joystick)
 - [Matrix](Matrix)
+- [physicsCore](physicsCore)
 - [RawData](RawData)

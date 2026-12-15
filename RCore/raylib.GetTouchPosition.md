@@ -10,7 +10,7 @@ Get touch position for a touch point index (relative to screen size), as a map w
 
 |Condition |Return Value|
 |------|------|
-|(always) |number|
+|(always) |map|
 
 ## Notes
 

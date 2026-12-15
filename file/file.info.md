@@ -10,7 +10,7 @@ Get a map of info (path, isDirectory, size, date) about the given path (default:
 
 |Condition |Return Value|
 |------|------|
-|(always) |number|
+|(always) |map|
 
 ## Notes
 
